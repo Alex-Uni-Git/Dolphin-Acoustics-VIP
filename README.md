@@ -1,2 +1,2 @@
 # dolphin-acoustics-vip-SCHOLARS
-A general dipository for all staff and students contributing to the Dolphin Acoustics VIP
+A general depository for all staff and students contributing to the Dolphin Acoustics VIP
