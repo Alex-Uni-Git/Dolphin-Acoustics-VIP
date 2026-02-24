@@ -1,0 +1,63 @@
+---
+title: | 
+    |  MT5765 Medical Statistics 
+    |  Practical 1.
+author: "Alex Barton"
+date: "Semester 2 2026"
+output: 
+  pdf_document 
+#bibliography: prac1.bib
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+library(knitr)
+```
+
+
+# Declaration
+
+I hereby declare that this is my own work and that I have not reproduced, without acknowledgement, the work of another.
+
+
+# ANSWERS TO PART 1
+
+**1950 Paper**
+
+  1. This paper is presenting a Case-Control Study.
+  
+  2. For each cancer patient interviewed, the almoners were instructed to   interview an additional patient in the same hospital of the same sex within the same 5 year age group at roughly the same time. When such a person wasn't available a cancer patient was matched with a patient interviewed as part of the cancer group, but who had been later found out not to have cancer.
+  
+  3. There was no calculation for sample size conducted in this paper. Out of 2,370 notified patients in 20 London hospital (locations selected mainly for ease of travel), as many were interviewed as possible. Due to the time between notification and interview 408 could not be interviewed. After patients with other cancers or diseases were discounted, 709 patients with lung cancer were interviewed. This was matched with and equal number of controls to minimise differences between the groups to make a total number of 1418. This seems to be accurate as this lead to results of statistical significance.
+  
+**1954 Paper**
+
+  1. This is a Cohort study as two groups were taken, one exposed to risk factor and one not, and a follow up was conducted 29 months later. This study is more convincing than the 1950 paper in the fact that it is a Cohort study, as compared to Case-Control, so we can inference causality in relation to smoking and lung cancer, rather than just association. However, the 1950 study is more convincing exploring the relationship between smoking and the presence of lung cancer, as the 1954 only records death due to lung cancer which does not capture of the full picture of the development of lung cancer since the initial survey.
+  
+  2. 36 were found to have died of lung cancer out of 21,296 smokers which results in a death rate of 1.69 (2d.p) per 1000. 
+  
+  3. 21305 doctors out of 24398 smoked which is 87.68% (2d.p)
+  
+# ANSWERS TO PART 2
+
+
+
+```{r}
+library(meta)
+
+studies <- data.frame(title = c("Mueller 1939", "Schrek 1950", "Wynder & Graham 1950", "Doll & Hill 1950"), 
+                      A = c(56, 70, 310, 688),
+                      B = c(31, 397, 168, 650),
+                      C = c(3, 12, 8, 21),
+                      D = c(14, 125, 129, 59))
+
+m <- metabin(event.e = A, n.e = A + B, event.c = C, n.c = C + D, studlab = title, data = studies, sm = "OR")
+m
+
+forest(m,layout="JAMA")
+
+baujat(m)
+```
+
+
+
