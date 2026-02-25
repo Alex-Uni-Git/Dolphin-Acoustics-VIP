@@ -1,14 +1,14 @@
 --- 
-title: "Dolphin Acoustics at the Interface of Biology and Computer Science"
-author: "Alex Barton"
-date: "`r Sys.Date()`"
+title: "Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook"
+author: "Alex Barton & Many Others"
+date: "Semester 2 2026"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib, packages.bib]
 # url: your book url like https://bookdown.org/yihui/bookdown
 # cover-image: path to the social sharing image like images/cover.jpg
 description: |
-  This is a handbook for all staff and students working of the Dolphin VIP.
+  This is a handbook for all staff and students working on the Dolphin VIP.
 link-citations: yes
 github-repo: rstudio/bookdown-demo
 ---
