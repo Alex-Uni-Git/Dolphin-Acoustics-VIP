@@ -1,6 +1,6 @@
 --- 
 title: "Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook"
-author: "Alex Barton & Many Others"
+author: "Many Many People"
 date: "Semester 2 2026"
 site: bookdown::bookdown_site
 documentclass: book

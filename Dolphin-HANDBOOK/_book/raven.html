@@ -20,7 +20,7 @@
   <meta name="twitter:description" content="This is a handbook for all staff and students working on the Dolphin VIP." />
   
 
-<meta name="author" content="Alex Barton &amp; Many Others" />
+<meta name="author" content="Many Many People" />
 
 
 
@@ -224,10 +224,8 @@ Figure 3.1: Raven Lite Interface
 <li>Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.</li>
 <li>For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
 <ul>
-<li>&lt;20 milliseconds we count this as one whistle</li>
-<li><blockquote>
-<p>20 milliseconds we count this as two whistles</p>
-</blockquote></li>
+<li><span class="math inline">\(&lt;\)</span> 20 milliseconds we count this as one whistle</li>
+<li><span class="math inline">\(&gt;\)</span> 20 milliseconds we count this as two whistles</li>
 </ul></li>
 <li>For whistles with steps (sudden jumps in frequency) present we will use these parameters:
 <ul>
@@ -239,10 +237,100 @@ Figure 3.1: Raven Lite Interface
 <ul>
 <li>Yes - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box.
 <span style="color: red;">MORE UP TO DATE IMAGE?</span></li>
-<li>No - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).</li>
+<li>No - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).
+<span style="color: red;">MORE UP TO DATE IMAGE?</span></li>
+<li>Maybe- A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
+<span style="color: red;">MORE UP TO DATE IMAGE?</span></li>
+</ul></li>
+<li>Now go to File and click ‘Save Selection Table ‘Table 1’ As…’
+<ul>
+<li>Firstly, change the location the clips will save to by changing the directory.
+<ul>
+<li>I suggest saving it to a folder in your documents or desktop for your VIP data.</li>
+<li>Probably best to create a subfolder for Raven output, and by encounter and recording</li>
+<li>ONLY FOLLOW THESE STEPS IF YOU USED RECORDINGS FROM OCEAN (e.g. all current VIP students)</li>
+</ul></li>
+<li>The format will be ‘ocean recording name’.Table.1.selections.txt</li>
+<li>The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’
+<ul>
+<li>Change the full stops to underscores for all apart from the last one.</li>
+</ul></li>
+</ul></li>
+<li>ONLY FOLLOW THESE STEPS IF YOU DID NOT USE RECORDINGS FROM OCEAN
+<ul>
+<li>Change the format to <span class="math inline">\(&lt;\)</span>yy<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ll<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>dd<span class="math inline">\(&gt;\)</span>_<span class="math inline">\(&lt;\)</span>hh<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>mm<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ss<span class="math inline">\(&gt;\)</span>_Table_1_selections.txt
+<ul>
+<li>yy – year (we always use 4 numbers and not two, i.e. 2025 not 25)</li>
+<li>ll – month</li>
+<li>dd – day</li>
+<li>hh – hour</li>
+<li>mm – minute</li>
+<li>ss - second</li>
+</ul></li>
+<li>Fill in the date and time from the name of the wav file you are analysing
+<ul>
+<li>For example: ‘20170912_170751_Table_1_selections.txt’</li>
+</ul></li>
+</ul></li>
+<li>Next go to file and click ‘Save All Selections in Current Table As’
+<ul>
+<li>A dialog box will appear.</li>
+<li>For file format settings:
+<ul>
+<li>Keep file format as WAVE</li>
+<li>Keep sample size as 16 bits</li>
+<li>For channels to save - click ‘Channels Containing Selection’
+<ul>
+<li>This is very important!</li>
+</ul></li>
+</ul></li>
+<li>Go to the tab labelled “File Names”.
+<ul>
+<li>Again, change the location the clips will save to by changing the directory.
+<ul>
+<li>I suggest saving it to the same folder in your documents or desktop for your VIP data.</li>
+<li>Probably best to create a subfolder for Raven output, and by encounter and recording for selections.</li>
+</ul></li>
+<li>Then change the names of the clips (in Sound Files) created by changing the sound file:
+<ul>
+<li>Remove all the full stops as PAMGuard does not accept them. Change to underscores (_).</li>
+<li>The default settings for sound files is ‘sel.<span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span>.ch<span class="math inline">\(&lt;\)</span>cc<span class="math inline">\(&gt;\)</span>.<span class="math inline">\(&lt;\)</span>yy<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ll<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>dd<span class="math inline">\(&gt;\)</span>.<span class="math inline">\(&lt;\)</span>hh<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>mm<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ss.ss<span class="math inline">\(&gt;\)</span>.<span class="math inline">\(&lt;\)</span>a<span class="math inline">\(&gt;\)</span>.wav’</li>
+<li>Change the format to <span class="math inline">\(&lt;\)</span>yy<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ll<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>dd<span class="math inline">\(&gt;\)</span>_<span class="math inline">\(&lt;\)</span>hh<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>mm<span class="math inline">\(&gt;\)</span><span class="math inline">\(&lt;\)</span>ss<span class="math inline">\(&gt;\)</span><em>sel</em><span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span>.wav
+<ul>
+<li>The ‘<span class="math inline">\(&lt;&gt;\)</span>’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘<span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span>’</li>
+<li>Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel_<span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span>.wav</li>
+<li>What each character represents:
+<ul>
+<li><span class="math inline">\(&lt;\)</span>yy<span class="math inline">\(&gt;\)</span> – year</li>
+<li><span class="math inline">\(&lt;\)</span>ll<span class="math inline">\(&gt;\)</span> – month</li>
+<li><span class="math inline">\(&lt;\)</span>dd<span class="math inline">\(&gt;\)</span> – day</li>
+<li><span class="math inline">\(&lt;\)</span>hh<span class="math inline">\(&gt;\)</span> – hour</li>
+<li><span class="math inline">\(&lt;\)</span>mm<span class="math inline">\(&gt;\)</span> – minute</li>
+<li><span class="math inline">\(&lt;\)</span>ss.ss<span class="math inline">\(&gt;\)</span> - seconds.milliseconds</li>
+<li>Ch<span class="math inline">\(&lt;\)</span>cc<span class="math inline">\(&gt;\)</span> - channel<character></li>
+<li>Sel.<span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span> - selection.number</li>
+<li><span class="math inline">\(&lt;\)</span>a<span class="math inline">\(&gt;\)</span> - annotation</li>
+</ul></li>
+<li>Save this preset to your designated folder so you can use this format repeatedly</li>
+</ul></li>
+<li>Leave <span class="math inline">\(&lt;\)</span>ii<span class="math inline">\(&gt;\)</span> as this, raven will save each selection number for each file</li>
+<li>PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops.</li>
+<li>IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:unnamed-chunk-2"></span>
+<img src="ErrorRaven.png" alt="Directory Name Error" width="50%" height="50%" />
+<p class="caption">
+Figure 3.2: Directory Name Error
+</p>
+</div>
+<ul>
+<li>Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)</li>
+<li>Save raven selection clips to this new folder</li>
+<li>You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.</li>
+</ul></li>
+</ul></li>
+</ul></li>
 </ul></li>
 </ol>
-<p>wjenfi</p>
 
 </div>
 </div>
@@ -306,6 +394,20 @@ gitbook.start({
 });
 </script>
 
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    var src = "true";
+    if (src === "" || src === "true") src = "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/latest.js?config=TeX-MML-AM_CHTML";
+    if (location.protocol !== "file:")
+      if (/^https?:/.test(src))
+        src = src.replace(/^https?:/, '');
+    script.src = src;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
 </body>
 
 </html>

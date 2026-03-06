@@ -49,8 +49,8 @@ You should now have a single channel open in raven.
 4.	IMPORTANT INFORMATION FOR WHISTLE SELECTIONS:
     -	Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
     -	For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
-        -	<20 milliseconds we count this as one whistle
-        -	>20 milliseconds we count this as two whistles
+        -	$<$ 20 milliseconds we count this as one whistle
+        -	$>$ 20 milliseconds we count this as two whistles
     -	For whistles with steps (sudden jumps in frequency) present we will use these parameters:
         -	Max time between steps is 20 milliseconds (same as gap duration)
         -	Max overlap between steps is 10 milliseconds[EM2.1]
@@ -58,8 +58,69 @@ You should now have a single channel open in raven.
     -	Yes - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box. 
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
     - No - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).
-    
-    
+<span style="color: red;">MORE UP TO DATE IMAGE?</span>
+    - Maybe- A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
+<span style="color: red;">MORE UP TO DATE IMAGE?</span>
+
+6.	Now go to File and click ‘Save Selection Table ‘Table 1’ As...’ 
+    -	Firstly, change the location the clips will save to by changing the directory. 
+        -	I suggest saving it to a folder in your documents or desktop for your VIP data. 
+        -	Probably best to create a subfolder for Raven output, and by encounter and recording 
+        -	ONLY FOLLOW THESE STEPS IF YOU USED RECORDINGS FROM OCEAN (e.g. all current VIP students)
+    -	The format will be ‘ocean recording name’.Table.1.selections.txt
+    -	The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’
+        -	Change the full stops to underscores for all apart from the last one. 
+7.	ONLY FOLLOW THESE STEPS IF YOU DID NOT USE RECORDINGS FROM OCEAN
+    -	Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_Table_1_selections.txt
+        -	yy – year (we always use 4 numbers and not two, i.e. 2025 not 25)
+        -	ll – month
+        -	dd – day
+        -	hh – hour
+        -	mm – minute
+        -	ss - second
+    -	Fill in the date and time from the name of the wav file you are analysing
+        -	For example: ‘20170912_170751_Table_1_selections.txt’
+
+8.	Next go to file and click ‘Save All Selections in Current Table As’ 
+    -	A dialog box will appear. 
+    -	For file format settings:
+        -	Keep file format as WAVE
+        -	Keep sample size as 16 bits
+        -	For channels to save - click ‘Channels Containing Selection’
+            -	This is very important!
+    -	Go to the tab labelled “File Names”. 
+        -	Again, change the location the clips will save to by changing the directory. 
+            -	I suggest saving it to the same folder in your documents or desktop for your VIP data. 
+            -	Probably best to create a subfolder for Raven output, and by encounter and recording for selections. 
+        -	Then change the names of the clips (in Sound Files) created by changing the sound file: 
+            -	Remove all the full stops as PAMGuard does not accept them. Change to underscores (_).
+            -	The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
+            -	Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_sel_$<$ii$>$.wav
+                -	The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
+                -	Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel_$<$ii$>$.wav
+                -	What each character represents:
+                    -	$<$yy$>$ – year
+                    -	$<$ll$>$ – month
+                    -	$<$dd$>$ – day
+                    -	$<$hh$>$ – hour
+                    -	$<$mm$>$ – minute
+                    -	$<$ss.ss$>$ - seconds.milliseconds
+                    -	Ch$<$cc$>$ - channel<character>
+                    -	Sel.$<$ii$>$ - selection.number
+                    -	$<$a$>$ - annotation
+                -	Save this preset to your designated folder so you can use this format repeatedly
+            -	Leave $<$ii$>$ as this, raven will save each selection number for each file
+            -	PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops. 
+            - IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+```{r echo=FALSE, fig.cap='Directory Name Error', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("ErrorRaven.png") 
+
+```
+            
+            
+                -	Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
+                -	Save raven selection clips to this new folder
+                -	You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers. 
 
 
 
