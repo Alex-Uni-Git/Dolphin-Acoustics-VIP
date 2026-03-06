@@ -201,34 +201,34 @@ All chapter sections start with a second-level (\texttt{\#\#}) or higher heading
 
 Chapters and sections are numbered by default. To un-number a heading, add a \texttt{\{.unnumbered\}} or the shorter \texttt{\{-\}} at the end of the heading, like in this section.
 
-\chapter{Cross-references}\label{cross}
+\chapter{Raven}\label{raven}
 
-Cross-references make it easier for your readers to find and link to elements in your book.
+RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms (Cornell Laboratory of Ornithology, NY) and is also able to record and recognise sounds (Charif et al., 2010). For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard.
 
-\section{Chapters and sub-chapters}\label{chapters-and-sub-chapters}
-
-There are two steps to cross-reference any heading:
+\section{Installing and Launching Raven}\label{installing-and-launching-raven}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  Label the heading: \texttt{\#\ Hello\ world\ \{\#nice-label\}}.
+  To access the RavenLite program go to the following link - \url{http://ravensoundsoftware.com/raven-pricing/\#raven-lite-license}
+\item
+  Follow the instructions on the screen. The site will ask you to `purchase' the program, however it will not ask you for any payment information as RavenLite is free.
 
   \begin{itemize}
   \tightlist
   \item
-    Leave the label off if you like the automated heading generated based on your heading title: for example, \texttt{\#\ Hello\ world} = \texttt{\#\ Hello\ world\ \{\#hello-world\}}.
-  \item
-    To label an un-numbered heading, use: \texttt{\#\ Hello\ world\ \{-\#nice-label\}} or \texttt{\{\#\ Hello\ world\ .unnumbered\}}.
+    The free license login will be sent to the email address with which you `purchased' the program.
   \end{itemize}
 \item
-  Next, reference the labeled heading anywhere in the text using \texttt{\textbackslash{}@ref(nice-label)}; for example, please see Chapter \ref{cross}.
+  Once the program has been downloaded, install it and follow the instructions on screen.
+\item
+  Log in with the details you were given.
 
   \begin{itemize}
   \tightlist
   \item
-    If you prefer text as the link instead of a numbered reference use: \hyperref[cross]{any text you want can go here}.
+    The window should look like this:
   \end{itemize}
 \end{enumerate}
 

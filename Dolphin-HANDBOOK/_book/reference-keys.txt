@@ -7,8 +7,8 @@ render-book
 preview-book
 hello-bookdown
 a-section
-cross
-chapters-and-sub-chapters
+raven
+installing-and-launching-raven
 captioned-figures-and-tables
 parts
 footnotes-and-citations
@@ -22,3 +22,7 @@ sharing-your-book
 publishing
 pages
 metadata-for-sharing
+url-your-book-url-like-httpsbookdown.orgyihuibookdown
+fig:unnamed-chunk-1
+analysing-for-.wav-files-that-have-multiple-channels
+whistle-selection

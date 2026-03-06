@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Chapter 3 Raven | Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook</title>
+  <meta name="description" content="This is a handbook for all staff and students working on the Dolphin VIP." />
+  <meta name="generator" content="bookdown 0.46 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Chapter 3 Raven | Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="This is a handbook for all staff and students working on the Dolphin VIP." />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Chapter 3 Raven | Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook" />
+  
+  <meta name="twitter:description" content="This is a handbook for all staff and students working on the Dolphin VIP." />
+  
+
+<meta name="author" content="Alex Barton &amp; Many Others" />
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="hello-bookdown.html"/>
+<link rel="next" href="parts.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+<style type="text/css">
+/* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">A Minimal Book Example</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="1" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i><b>1</b> url: your book url like https://bookdown.org/yihui/bookdown</a>
+<ul>
+<li class="chapter" data-level="1.1" data-path="index.html"><a href="index.html#usage"><i class="fa fa-check"></i><b>1.1</b> Usage</a></li>
+<li class="chapter" data-level="1.2" data-path="index.html"><a href="index.html#render-book"><i class="fa fa-check"></i><b>1.2</b> Render book</a></li>
+<li class="chapter" data-level="1.3" data-path="index.html"><a href="index.html#preview-book"><i class="fa fa-check"></i><b>1.3</b> Preview book</a></li>
+</ul></li>
+<li class="chapter" data-level="2" data-path="hello-bookdown.html"><a href="hello-bookdown.html"><i class="fa fa-check"></i><b>2</b> Hello bookdown</a>
+<ul>
+<li class="chapter" data-level="2.1" data-path="hello-bookdown.html"><a href="hello-bookdown.html#a-section"><i class="fa fa-check"></i><b>2.1</b> A section</a>
+<ul>
+<li class="chapter" data-level="" data-path="hello-bookdown.html"><a href="hello-bookdown.html#an-unnumbered-section"><i class="fa fa-check"></i>An unnumbered section</a></li>
+</ul></li>
+</ul></li>
+<li class="chapter" data-level="3" data-path="raven.html"><a href="raven.html"><i class="fa fa-check"></i><b>3</b> Raven</a>
+<ul>
+<li class="chapter" data-level="3.1" data-path="raven.html"><a href="raven.html#installing-and-launching-raven"><i class="fa fa-check"></i><b>3.1</b> Installing and Launching Raven</a></li>
+<li class="chapter" data-level="3.2" data-path="raven.html"><a href="raven.html#analysing-for-.wav-files-that-have-multiple-channels"><i class="fa fa-check"></i><b>3.2</b> Analysing for .wav Files that Have Multiple Channels</a></li>
+<li class="chapter" data-level="3.3" data-path="raven.html"><a href="raven.html#whistle-selection"><i class="fa fa-check"></i><b>3.3</b> Whistle Selection</a></li>
+</ul></li>
+<li class="chapter" data-level="4" data-path="parts.html"><a href="parts.html"><i class="fa fa-check"></i><b>4</b> Parts</a></li>
+<li class="chapter" data-level="5" data-path="footnotes-and-citations.html"><a href="footnotes-and-citations.html"><i class="fa fa-check"></i><b>5</b> Footnotes and citations</a>
+<ul>
+<li class="chapter" data-level="5.1" data-path="footnotes-and-citations.html"><a href="footnotes-and-citations.html#footnotes"><i class="fa fa-check"></i><b>5.1</b> Footnotes</a></li>
+<li class="chapter" data-level="5.2" data-path="footnotes-and-citations.html"><a href="footnotes-and-citations.html#citations"><i class="fa fa-check"></i><b>5.2</b> Citations</a></li>
+</ul></li>
+<li class="chapter" data-level="6" data-path="blocks.html"><a href="blocks.html"><i class="fa fa-check"></i><b>6</b> Blocks</a>
+<ul>
+<li class="chapter" data-level="6.1" data-path="blocks.html"><a href="blocks.html#equations"><i class="fa fa-check"></i><b>6.1</b> Equations</a></li>
+<li class="chapter" data-level="6.2" data-path="blocks.html"><a href="blocks.html#theorems-and-proofs"><i class="fa fa-check"></i><b>6.2</b> Theorems and proofs</a></li>
+<li class="chapter" data-level="6.3" data-path="blocks.html"><a href="blocks.html#callout-blocks"><i class="fa fa-check"></i><b>6.3</b> Callout blocks</a></li>
+</ul></li>
+<li class="chapter" data-level="7" data-path="sharing-your-book.html"><a href="sharing-your-book.html"><i class="fa fa-check"></i><b>7</b> Sharing your book</a>
+<ul>
+<li class="chapter" data-level="7.1" data-path="sharing-your-book.html"><a href="sharing-your-book.html#publishing"><i class="fa fa-check"></i><b>7.1</b> Publishing</a></li>
+<li class="chapter" data-level="7.2" data-path="sharing-your-book.html"><a href="sharing-your-book.html#pages"><i class="fa fa-check"></i><b>7.2</b> 404 pages</a></li>
+<li class="chapter" data-level="7.3" data-path="sharing-your-book.html"><a href="sharing-your-book.html#metadata-for-sharing"><i class="fa fa-check"></i><b>7.3</b> Metadata for sharing</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Dolphin Acoustics at the Interface of Biology and Computer Science General Handbook</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="raven" class="section level1 hasAnchor" number="3">
+<h1><span class="header-section-number">Chapter 3</span> Raven<a href="raven.html#raven" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms (Cornell Laboratory of Ornithology, NY) and is also able to record and recognise sounds (Charif et al., 2010). For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard.</p>
+<div id="installing-and-launching-raven" class="section level2 hasAnchor" number="3.1">
+<h2><span class="header-section-number">3.1</span> Installing and Launching Raven<a href="raven.html#installing-and-launching-raven" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>To access the RavenLite program go to the following link
+<ul>
+<li><a href="http://ravensoundsoftware.com/raven-pricing/#raven-lite-license" class="uri">http://ravensoundsoftware.com/raven-pricing/#raven-lite-license</a></li>
+</ul></li>
+<li>Follow the instructions on the screen. The site will ask you to ‘purchase’ the program, however it will not ask you for any payment information as RavenLite is free.
+<ul>
+<li>The free license login will be sent to the email address with which you ‘purchased’ the program.</li>
+</ul></li>
+<li>Once the program has been downloaded, install it and follow the instructions on screen.</li>
+<li>Log in with the details you were given.
+<ul>
+<li>The window should look like this:</li>
+</ul></li>
+</ol>
+<div class="figure" style="text-align: center"><span style="display:block;" id="fig:unnamed-chunk-1"></span>
+<img src="RavenHome.png" alt="Raven Lite Interface" width="200%" height="200%" />
+<p class="caption">
+Figure 3.1: Raven Lite Interface
+</p>
+</div>
+</div>
+<div id="analysing-for-.wav-files-that-have-multiple-channels" class="section level2 hasAnchor" number="3.2">
+<h2><span class="header-section-number">3.2</span> Analysing for .wav Files that Have Multiple Channels<a href="raven.html#analysing-for-.wav-files-that-have-multiple-channels" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<ol style="list-style-type: decimal">
+<li>File -&gt; open Sound files</li>
+<li>First open the multiple channel wav file:
+<ul>
+<li>Choose the wav file you would like to open.</li>
+<li>Take note of the sampling rate.</li>
+<li>Click open and ignore the pop-up box.</li>
+<li>Click OK</li>
+</ul></li>
+<li>Untick the waveform option on the left-hand side of the screen.</li>
+<li>Change the y-axis to 20kHz and x-axis to show 10 seconds by using the zoom buttons on the right bottom corners of the spectrogram view.
+<ul>
+<li>Alternatively, right click on the x-axis and click on ‘Configure View Axes…’
+<ul>
+<li>For Time change the ‘Scale’ to 10.000 seconds/Line</li>
+<li>For Frequency change the ‘Scale’ to 20000.0 Hertz/Line</li>
+</ul></li>
+<li>Keep position as 0 for both time and frequency</li>
+</ul></li>
+<li>Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
+<ul>
+<li>Look for the channel with the least background noise and the clearest whistles.</li>
+<li>Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.</li>
+<li>Once you have picked the best channel – deselect all other channels in the left-hand panel.</li>
+</ul></li>
+</ol>
+</div>
+<div id="whistle-selection" class="section level2 hasAnchor" number="3.3">
+<h2><span class="header-section-number">3.3</span> Whistle Selection<a href="raven.html#whistle-selection" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>You should now have a single channel open in raven.</p>
+<ol style="list-style-type: decimal">
+<li>Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.</li>
+<li>Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.</li>
+<li>Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them.</li>
+<li>IMPORTANT INFORMATION FOR WHISTLE SELECTIONS:
+<ul>
+<li>Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.</li>
+<li>For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+<ul>
+<li>&lt;20 milliseconds we count this as one whistle</li>
+<li><blockquote>
+<p>20 milliseconds we count this as two whistles</p>
+</blockquote></li>
+</ul></li>
+<li>For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+<ul>
+<li>Max time between steps is 20 milliseconds (same as gap duration)</li>
+<li>Max overlap between steps is 10 milliseconds[EM2.1]</li>
+</ul></li>
+</ul></li>
+<li>For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
+<ul>
+<li>Yes - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box.
+<span style="color: red;">MORE UP TO DATE IMAGE?</span></li>
+<li>No - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).</li>
+</ul></li>
+</ol>
+<p>wjenfi</p>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="hello-bookdown.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="parts.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/USERNAME/REPO/edit/BRANCH/02-Raven.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["_main.pdf", "_main.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>
