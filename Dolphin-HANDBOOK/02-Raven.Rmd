@@ -19,7 +19,10 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
   knitr::include_graphics("RavenHome.png") 
 ```
 
-## Analysing for .wav Files that Have Multiple Channels
+
+## Whistle Selection Using Raven
+
+### Analysing for .wav Files that Have Multiple Channels
 
 1.	File -> open Sound files
 2.  First open the multiple channel wav file: 
@@ -39,21 +42,27 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     -	Once you have picked the best channel – deselect all other channels in the left-hand panel.
 
 
-## Whistle Selection
+### Selecting Whistles
 
 You should now have a single channel open in raven.
 
 1.	Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
 2.	Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
 3.	Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them. 
-4.	IMPORTANT INFORMATION FOR WHISTLE SELECTIONS:
-    -	Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
-    -	For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
-        -	$<$ 20 milliseconds we count this as one whistle
-        -	$>$ 20 milliseconds we count this as two whistles
-    -	For whistles with steps (sudden jumps in frequency) present we will use these parameters:
-        -	Max time between steps is 20 milliseconds (same as gap duration)
-        -	Max overlap between steps is 10 milliseconds[EM2.1]
+
+__IMPORTANT INFORMATION FOR WHISTLE SELECTIONS__
+
+Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
+
+For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+    -	$<$ 20 milliseconds we count this as one whistle
+    -	$>$ 20 milliseconds we count this as two whistles
+
+For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+    -	Max time between steps is 20 milliseconds (same as gap duration)
+    -	Max overlap between steps is 10 milliseconds[EM2.1]
+    
+    
 5.	For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard. 
     -	Yes - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box. 
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
@@ -61,6 +70,9 @@ You should now have a single channel open in raven.
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
     - Maybe- A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
+
+
+### Saving Whistles
 
 6.	Now go to File and click ‘Save Selection Table ‘Table 1’ As...’ 
     -	Firstly, change the location the clips will save to by changing the directory. 
