@@ -2,8 +2,8 @@
 
 RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms (Cornell Laboratory of Ornithology, NY) and is also able to record and recognise sounds (Charif et al., 2010). For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard.
 
-## Installing and Launching Raven
 
+## Installing and Launching Raven
 
 1. To access the RavenLite program go to the following link
     - http://ravensoundsoftware.com/raven-pricing/#raven-lite-license 
@@ -36,7 +36,8 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
         -	For Time change the ‘Scale’ to 10.000 seconds/Line
         -	For Frequency change the ‘Scale’ to 20000.0 Hertz/Line
     -	Keep position as 0 for both time and frequency
-5.	Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
+5.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+6.	Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
     -	Look for the channel with the least background noise and the clearest whistles. 
     -	Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.
     -	Once you have picked the best channel – deselect all other channels in the left-hand panel.
@@ -50,25 +51,35 @@ You should now have a single channel open in raven.
 2.	Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
 3.	Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them. 
 
-__IMPORTANT INFORMATION FOR WHISTLE SELECTIONS__
+
+### Important Information for Whistle Selections
 
 Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
 
 For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
-    -	$<$ 20 milliseconds we count this as one whistle
-    -	$>$ 20 milliseconds we count this as two whistles
+
+-	$<$ 20 milliseconds we count this as one whistle
+-	$>$ 20 milliseconds we count this as two whistles
 
 For whistles with steps (sudden jumps in frequency) present we will use these parameters:
-    -	Max time between steps is 20 milliseconds (same as gap duration)
-    -	Max overlap between steps is 10 milliseconds[EM2.1]
+
+-	Max time between steps is 20 milliseconds (same as gap duration)
+-	Max overlap between steps is 10 milliseconds[EM2.1]
     
-    
-5.	For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard. 
-    -	Yes - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box. 
+
+
+### Labelling Whistles
+
+For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
+
+YES - A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. An example is below outlined in the blue box. 
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
-    - No - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).
+
+NO - part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. Below is an example of an unmeasurable whistle as some of the whistle has been cut off (within the blue box).
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
-    - Maybe- A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
+
+
+MAYBE - A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
 
 

@@ -249,7 +249,9 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
 \caption{Raven Lite Interface}\label{fig:unnamed-chunk-4}
 \end{figure}
 
-\section{Analysing for .wav Files that Have Multiple Channels}\label{analysing-for-.wav-files-that-have-multiple-channels}
+\section{Whistle Selection Using Raven}\label{whistle-selection-using-raven}
+
+\subsection{Analysing for .wav Files that Have Multiple Channels}\label{analysing-for-.wav-files-that-have-multiple-channels}
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
@@ -291,6 +293,8 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     Keep position as 0 for both time and frequency
   \end{itemize}
 \item
+  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+\item
   Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
 
   \begin{itemize}
@@ -304,7 +308,7 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
   \end{itemize}
 \end{enumerate}
 
-\section{Whistle Selection}\label{whistle-selection}
+\subsection{Selecting Whistles}\label{selecting-whistles}
 
 You should now have a single channel open in raven.
 
@@ -317,34 +321,24 @@ You should now have a single channel open in raven.
   Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
 \item
   Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them.
-\item
-  IMPORTANT INFORMATION FOR WHISTLE SELECTIONS:
+\end{enumerate}
 
-  \begin{itemize}
-  \tightlist
-  \item
-    Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
-  \item
-    For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+\textbf{IMPORTANT INFORMATION FOR WHISTLE SELECTIONS}
 
-    \begin{itemize}
-    \tightlist
-    \item
-      \(<\) 20 milliseconds we count this as one whistle
-    \item
-      \(>\) 20 milliseconds we count this as two whistles
-    \end{itemize}
-  \item
-    For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
 
-    \begin{itemize}
-    \tightlist
-    \item
-      Max time between steps is 20 milliseconds (same as gap duration)
-    \item
-      Max overlap between steps is 10 milliseconds{[}EM2.1{]}
-    \end{itemize}
-  \end{itemize}
+For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+- \(<\) 20 milliseconds we count this as one whistle
+- \(>\) 20 milliseconds we count this as two whistles
+
+For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+- Max time between steps is 20 milliseconds (same as gap duration)
+- Max overlap between steps is 10 milliseconds{[}EM2.1{]}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\tightlist
 \item
   For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
 
@@ -360,6 +354,14 @@ You should now have a single channel open in raven.
     Maybe- A potentially clear whistle with some points of uncertainty. Below in the blue box is an example of a maybe whistle.
     {MORE UP TO DATE IMAGE?}
   \end{itemize}
+\end{enumerate}
+
+\subsection{Saving Whistles}\label{saving-whistles}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\tightlist
 \item
   Now go to File and click `Save Selection Table `Table 1' As\ldots'
 

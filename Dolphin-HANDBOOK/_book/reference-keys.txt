@@ -8,8 +8,12 @@ hello-bookdown
 a-section
 raven
 installing-and-launching-raven
+whistle-selection-using-raven
 analysing-for-.wav-files-that-have-multiple-channels
-whistle-selection
+selecting-whistles
+important-information-for-whistle-selections
+labelling-whistles
+saving-whistles
 parts
 footnotes-and-citations
 footnotes
@@ -22,6 +26,3 @@ sharing-your-book
 publishing
 pages
 metadata-for-sharing
-whistle-selection-using-raven
-selecting-whistles
-saving-whistles
