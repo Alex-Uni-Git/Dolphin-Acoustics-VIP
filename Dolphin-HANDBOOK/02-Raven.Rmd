@@ -1,3 +1,8 @@
+```{r panel-setup, include = FALSE}
+xaringanExtra::use_panelset()
+xaringanExtra::style_panelset_tabs(font_family = "inherit")
+```
+
 # Raven {#raven}
 
 RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms (Cornell Laboratory of Ornithology, NY) and is also able to record and recognise sounds (Charif et al., 2010). For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard.
@@ -20,9 +25,8 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
 ```
 
 
-## Whistle Selection Using Raven
 
-### Analysing for .wav Files that Have Multiple Channels
+## Analysing for .wav Files that Have Multiple Channels
 
 1.	File -> open Sound files
 2.  First open the multiple channel wav file: 
@@ -43,7 +47,7 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     -	Once you have picked the best channel – deselect all other channels in the left-hand panel.
 
 
-### Selecting Whistles
+## Selecting Whistles
 
 You should now have a single channel open in raven.
 
@@ -52,7 +56,7 @@ You should now have a single channel open in raven.
 3.	Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them. 
 
 
-### Important Information for Whistle Selections
+## Important Information for Whistle Selections
 
 Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
 
@@ -68,7 +72,7 @@ For whistles with steps (sudden jumps in frequency) present we will use these pa
     
 
 
-### Labelling Whistles
+## Labelling Whistles
 
 For each selection label the annotations as Y(Yes), N(no) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
 
@@ -83,18 +87,23 @@ MAYBE - A potentially clear whistle with some points of uncertainty. Below in th
 <span style="color: red;">MORE UP TO DATE IMAGE?</span>
 
 
-### Saving Whistles
+## Saving Whistles
 
-6.	Now go to File and click ‘Save Selection Table ‘Table 1’ As...’ 
-    -	Firstly, change the location the clips will save to by changing the directory. 
-        -	I suggest saving it to a folder in your documents or desktop for your VIP data. 
-        -	Probably best to create a subfolder for Raven output, and by encounter and recording 
-        -	ONLY FOLLOW THESE STEPS IF YOU USED RECORDINGS FROM OCEAN (e.g. all current VIP students)
-    -	The format will be ‘ocean recording name’.Table.1.selections.txt
-    -	The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’
-        -	Change the full stops to underscores for all apart from the last one. 
-7.	ONLY FOLLOW THESE STEPS IF YOU DID NOT USE RECORDINGS FROM OCEAN
-    -	Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_Table_1_selections.txt
+Go to File and click ‘Save Selection Table ‘Table 1’ As...’ 
+
+Firstly, change the location the clips will save to by changing the directory. I suggest saving it to a folder in your documents or desktop for your VIP data. It is best to create a subfolder for Raven output, and by encounter and recording 
+
+## Naming the Table {.panelset}
+
+### Using Recordings from OCEAN 
+
+The format will be ‘ocean recording name’.Table.1.selections.txt
+The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’
+Change the full stops to underscores for all apart from the last one. 
+        
+### Recordings NOT from OCEAN
+
+Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_Table_1_selections.txt
         -	yy – year (we always use 4 numbers and not two, i.e. 2025 not 25)
         -	ll – month
         -	dd – day
@@ -104,7 +113,10 @@ MAYBE - A potentially clear whistle with some points of uncertainty. Below in th
     -	Fill in the date and time from the name of the wav file you are analysing
         -	For example: ‘20170912_170751_Table_1_selections.txt’
 
-8.	Next go to file and click ‘Save All Selections in Current Table As’ 
+
+## WAH {-}
+
+Next go to file and click ‘Save All Selections in Current Table As’ 
     -	A dialog box will appear. 
     -	For file format settings:
         -	Keep file format as WAVE

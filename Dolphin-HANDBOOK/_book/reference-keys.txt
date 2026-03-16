@@ -26,3 +26,12 @@ sharing-your-book
 publishing
 pages
 metadata-for-sharing
+naming-the-table--
+recordings-not-from-ocean
+next
+naming-the-table
+using-recordings-from-ocean
+panel
+panel-1
+panel-2
+end
