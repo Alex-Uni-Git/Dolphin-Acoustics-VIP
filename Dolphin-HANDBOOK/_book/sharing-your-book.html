@@ -51,6 +51,8 @@
 <link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
 <link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
 <script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<link href="libs/panelset-0.3.0/panelset.css" rel="stylesheet" />
+<script src="libs/panelset-0.3.0/panelset.js"></script>
 
 
 <style type="text/css">
@@ -179,12 +181,17 @@ div.csl-indent {
 <li class="chapter" data-level="3" data-path="raven.html"><a href="raven.html"><i class="fa fa-check"></i><b>3</b> Raven</a>
 <ul>
 <li class="chapter" data-level="3.1" data-path="raven.html"><a href="raven.html#installing-and-launching-raven"><i class="fa fa-check"></i><b>3.1</b> Installing and Launching Raven</a></li>
-<li class="chapter" data-level="3.2" data-path="raven.html"><a href="raven.html#whistle-selection-using-raven"><i class="fa fa-check"></i><b>3.2</b> Whistle Selection Using Raven</a>
+<li class="chapter" data-level="3.2" data-path="raven.html"><a href="raven.html#analysing-for-.wav-files-that-have-multiple-channels"><i class="fa fa-check"></i><b>3.2</b> Analysing for .wav Files that Have Multiple Channels</a></li>
+<li class="chapter" data-level="3.3" data-path="raven.html"><a href="raven.html#selecting-whistles"><i class="fa fa-check"></i><b>3.3</b> Selecting Whistles</a></li>
+<li class="chapter" data-level="3.4" data-path="raven.html"><a href="raven.html#important-information-for-whistle-selections"><i class="fa fa-check"></i><b>3.4</b> Important Information for Whistle Selections</a></li>
+<li class="chapter" data-level="3.5" data-path="raven.html"><a href="raven.html#labelling-whistles"><i class="fa fa-check"></i><b>3.5</b> Labelling Whistles</a></li>
+<li class="chapter" data-level="3.6" data-path="raven.html"><a href="raven.html#saving-whistles"><i class="fa fa-check"></i><b>3.6</b> Saving Whistles</a></li>
+<li class="chapter" data-level="3.7" data-path="raven.html"><a href="raven.html#naming-the-table"><i class="fa fa-check"></i><b>3.7</b> Naming the Table</a>
 <ul>
-<li class="chapter" data-level="3.2.1" data-path="raven.html"><a href="raven.html#analysing-for-.wav-files-that-have-multiple-channels"><i class="fa fa-check"></i><b>3.2.1</b> Analysing for .wav Files that Have Multiple Channels</a></li>
-<li class="chapter" data-level="3.2.2" data-path="raven.html"><a href="raven.html#selecting-whistles"><i class="fa fa-check"></i><b>3.2.2</b> Selecting Whistles</a></li>
-<li class="chapter" data-level="3.2.3" data-path="raven.html"><a href="raven.html#saving-whistles"><i class="fa fa-check"></i><b>3.2.3</b> Saving Whistles</a></li>
+<li class="chapter" data-level="3.7.1" data-path="raven.html"><a href="raven.html#using-recordings-from-ocean"><i class="fa fa-check"></i><b>3.7.1</b> Using Recordings from OCEAN</a></li>
+<li class="chapter" data-level="3.7.2" data-path="raven.html"><a href="raven.html#recordings-not-from-ocean"><i class="fa fa-check"></i><b>3.7.2</b> Recordings NOT from OCEAN</a></li>
 </ul></li>
+<li class="chapter" data-level="" data-path="raven.html"><a href="raven.html#wah"><i class="fa fa-check"></i>WAH</a></li>
 </ul></li>
 <li class="chapter" data-level="4" data-path="parts.html"><a href="parts.html"><i class="fa fa-check"></i><b>4</b> Parts</a></li>
 <li class="chapter" data-level="5" data-path="footnotes-and-citations.html"><a href="footnotes-and-citations.html"><i class="fa fa-check"></i><b>5</b> Footnotes and citations</a>
@@ -205,6 +212,12 @@ div.csl-indent {
 <li class="chapter" data-level="7.3" data-path="sharing-your-book.html"><a href="sharing-your-book.html#metadata-for-sharing"><i class="fa fa-check"></i><b>7.3</b> Metadata for sharing</a></li>
 </ul></li>
 <li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+<li class="chapter" data-level="8" data-path="title.html"><a href="title.html"><i class="fa fa-check"></i><b>8</b> Title</a>
+<ul>
+<li class="chapter" data-level="8.1" data-path="title.html"><a href="title.html#number-1"><i class="fa fa-check"></i><b>8.1</b> Number 1</a></li>
+<li class="chapter" data-level="8.2" data-path="title.html"><a href="title.html#number-2"><i class="fa fa-check"></i><b>8.2</b> Number 2</a></li>
+</ul></li>
+<li><a href="section.html#section" id="toc-section"></a></li>
 <li class="divider"></li>
 <li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
 
@@ -243,7 +256,7 @@ div.csl-indent {
 <p>Read more about the features of this output format here:</p>
 <p><a href="https://pkgs.rstudio.com/bookdown/reference/gitbook.html" class="uri">https://pkgs.rstudio.com/bookdown/reference/gitbook.html</a></p>
 <p>Or use:</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb3-1"><a href="sharing-your-book.html#cb3-1" tabindex="-1"></a>?bookdown<span class="sc">::</span>gitbook</span></code></pre></div>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="sharing-your-book.html#cb4-1" tabindex="-1"></a>?bookdown<span class="sc">::</span>gitbook</span></code></pre></div>
 
 </div>
 </div>
