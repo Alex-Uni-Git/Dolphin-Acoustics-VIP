@@ -35,3 +35,9 @@ panel
 panel-1
 panel-2
 end
+r-markdown
+including-plots
+title
+number-1
+number-2
+about

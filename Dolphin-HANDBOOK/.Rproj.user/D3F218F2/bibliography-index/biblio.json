@@ -34,7 +34,7 @@
             "issued": {
                 "date-parts": [
                     [
-                        2024
+                        2026
                     ]
                 ]
             },
@@ -138,11 +138,11 @@
             "issued": {
                 "date-parts": [
                     [
-                        2024
+                        2025
                     ]
                 ]
             },
-            "note": "R package version 2.28",
+            "note": "R package version 2.30",
             "title": "Rmarkdown: Dynamic documents for r",
             "title-short": "Rmarkdown",
             "type": "book"
