@@ -1,6 +1,6 @@
 # Raven {#raven}
 
-RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds [@Charifetal2010]. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in \@ref(pamguard).
+RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds [@Charifetal2010]. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard \@ref(pamguard).
 
 
 
@@ -29,17 +29,40 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     - Take note of the sampling rate.
     -	Click open and ignore the pop-up box. 
     - Click OK
+    
+```{r echo=FALSE, fig.cap='Spectogram and Waveforms for All 6 Channels will Open', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("OpenedRavenFile.png") 
+```
+
+
 3.	Untick the waveform option on the left-hand side of the screen. 
 4. 	Change the y-axis to 20kHz and x-axis to show 10 seconds by using the zoom buttons on the right bottom corners of the spectrogram view.
     - Alternatively, right click on the x-axis and click on ‘Configure View Axes...’
         -	For Time change the ‘Scale’ to 10.000 seconds/Line
         -	For Frequency change the ‘Scale’ to 20000.0 Hertz/Line
     -	Keep position as 0 for both time and frequency
+    
+```{r echo=FALSE, fig.cap='Box that Appears When Configure View Axes', fig.align='center'}
+  knitr::include_graphics("ConfigureViewAxes.png") 
+```
+    
+    
 5.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+
+```{r echo=FALSE, fig.cap='6 Hydrophone Channels Once Variables Adjusted', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("6Channels.png") 
+```
+
+
 6.	Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
     -	Look for the channel with the least background noise and the clearest whistles. 
     -	Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.
     -	Once you have picked the best channel – deselect all other channels in the left-hand panel.
+    
+```{r echo=FALSE, fig.cap='Example of a Clear Channel', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("BestChannel.png") 
+```
+
 
 
 ## Selecting Whistles
@@ -123,7 +146,7 @@ Change the full stops to underscores for all apart from the last one.
         
 ### Recordings NOT from OCEAN
 
-Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_Table_1_selections.txt
+Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_Table_1_selections.txt (see \@ref(tab:code-tab)))
 
 Fill in the date and time from the name of the wav file you are analysing
     -	For example: ‘20170912_170751_Table_1_selections.txt’
@@ -131,47 +154,38 @@ Fill in the date and time from the name of the wav file you are analysing
 
 
 
+Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear. 
 
-Next go to file and click ‘Save All Selections in Current Table As’ 
-    -	A dialog box will appear. 
-    -	For file format settings:
-        -	Keep file format as WAVE
-        -	Keep sample size as 16 bits
-        -	For channels to save - click ‘Channels Containing Selection’
-            -	This is very important!
-    -	Go to the tab labelled “File Names”. 
-        -	Again, change the location the clips will save to by changing the directory. 
-            -	I suggest saving it to the same folder in your documents or desktop for your VIP data. 
-            -	Probably best to create a subfolder for Raven output, and by encounter and recording for selections. 
-        -	Then change the names of the clips (in Sound Files) created by changing the sound file: 
-            -	Remove all the full stops as PAMGuard does not accept them. Change to underscores (_).
-            -	The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
-            -	Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_sel_$<$ii$>$.wav
-                -	The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
-                -	Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel_$<$ii$>$.wav
-                -	What each character represents:
-                    -	$<$yy$>$ – year
-                    -	$<$ll$>$ – month
-                    -	$<$dd$>$ – day
-                    -	$<$hh$>$ – hour
-                    -	$<$mm$>$ – minute
-                    -	$<$ss.ss$>$ - seconds.milliseconds
-                    -	Ch$<$cc$>$ - channel<character>
-                    -	Sel.$<$ii$>$ - selection.number
-                    -	$<$a$>$ - annotation
-                -	Save this preset to your designated folder so you can use this format repeatedly
-            -	Leave $<$ii$>$ as this, raven will save each selection number for each file
-            -	PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops. 
-            - IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+For file format setting:
+
+-	Keep file format as WAVE
+-	Keep sample size as 16 bits
+-	For channels to save - click ‘Channels Containing Selection’
+    -	This is very important!
+-	Go to the tab labelled “File Names”. 
+-	Again, change the location the clips will save to by changing the directory. I suggest saving it to the same folder in your documents or desktop for your VIP data. It is probably best to create a subfolder for Raven output, and by encounter and recording for selections. 
+-	Then change the names of the clips (in Sound Files) created by changing the sound file
+-	Remove all the full stops as PAMGuard does not accept them. Change to underscores (_).
+-	The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
+-	Change the format to $<$yy$>$$<$ll$>$$<$dd$>$_$<$hh$>$$<$mm$>$$<$ss$>$_sel_$<$ii$>$.wav
+-	The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
+               
+-	Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel_$<$ii$>$.wav
+                
+-	Save this preset to your designated folder so you can use this format repeatedly
+-	Leave $<$ii$>$ as this, raven will save each selection number for each file
+-	PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops. 
+    
+IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
 ```{r echo=FALSE, fig.cap='Directory Name Error', fig.align='center', out.height="50%", out.width="50%"}
   knitr::include_graphics("ErrorRaven.png") 
 
 ```
             
             
-                -	Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
-                -	Save raven selection clips to this new folder
-                -	You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers. 
+  - Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
+  -	Save raven selection clips to this new folder
+  -	You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers. 
 
 
 

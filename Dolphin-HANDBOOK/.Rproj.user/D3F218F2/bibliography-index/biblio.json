@@ -24,6 +24,112 @@
             "type": "book"
         },
         {
+            "URL": "https://www.ravensoundsoftware.com/wp-content/uploads/2017/11/Raven14UsersManual.pdf",
+            "author": [
+                {
+                    "family": "Charif",
+                    "given": "R. A."
+                },
+                {
+                    "family": "Waack",
+                    "given": "A. M."
+                },
+                {
+                    "family": "Strickman",
+                    "given": "L. M."
+                }
+            ],
+            "id": "Charifetal2010",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "publisher-place": "Ithaca, NY",
+            "title": "Raven pro 1.4 user’s manual",
+            "type": "book"
+        },
+        {
+            "URL": "https://research-portal.st-andrews.ac.uk/en/publications/pamguard-semiautomated-open-source-software-for-real-time-acousti/",
+            "author": [
+                {
+                    "family": "Gillespie",
+                    "given": "D."
+                },
+                {
+                    "family": "Mellinger",
+                    "given": "D. K."
+                },
+                {
+                    "family": "Gordon",
+                    "given": "J."
+                },
+                {
+                    "family": "McLaren",
+                    "given": "D."
+                },
+                {
+                    "family": "Redmond",
+                    "given": "P."
+                },
+                {
+                    "family": "McHugh",
+                    "given": "Ronald"
+                },
+                {
+                    "family": "Trinder",
+                    "given": "P. W."
+                },
+                {
+                    "family": "Deng",
+                    "given": "X. Y"
+                },
+                {
+                    "family": "Thode",
+                    "given": "A."
+                }
+            ],
+            "id": "Gillespieetal2008",
+            "issued": {
+                "date-parts": [
+                    [
+                        2008
+                    ]
+                ]
+            },
+            "publisher": "Curran Associates",
+            "publisher-place": "Red Hook, NY, USA",
+            "title": "PAMGUARD: Semiautomated, open source software for real- time acoustic detection and localisation of cetaceans",
+            "title-short": "PAMGUARD",
+            "type": "book"
+        },
+        {
+            "URL": "https://manuals.plus/wp-content/sideloads/rocca-user-s-manual-optimized.pdf",
+            "author": [
+                {
+                    "family": "Oswald",
+                    "given": "J. N."
+                },
+                {
+                    "family": "Oswald",
+                    "given": "M"
+                }
+            ],
+            "id": "JOswaldOswald2013",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "publisher-place": "Norfolk, Virginia",
+            "title": "ROCCA (real-time odontocete call classification algorithm) user’s manual",
+            "type": "book"
+        },
+        {
             "URL": "https://www.R-project.org/",
             "author": [
                 {
