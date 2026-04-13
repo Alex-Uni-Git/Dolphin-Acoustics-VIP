@@ -1,0 +1,200 @@
+# Raven {#raven}
+
+```{r echo=FALSE, fig.cap='Raven Lite 2', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("RAVENLITE.png") 
+```
+
+RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds [@Charifetal2010]. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard (see \@ref(pamguard)).
+
+## Installing and Launching Raven
+
+1.  To access the RavenLite program go to the following link
+    -   <http://ravensoundsoftware.com/raven-pricing/#raven-lite-license>
+2.  Follow the instructions on the screen. The site will ask you to ‘purchase’ the program, however it will not ask you for any payment information as RavenLite is free.
+    -   The free license login will be sent to the email address with which you ‘purchased’ the program.
+3.  Once the program has been downloaded, install it and follow the instructions on screen.
+4.  Log in with the details you were given.
+    -   The window should look like this:
+
+\hfill\break
+
+```{r echo=FALSE, fig.cap='Raven Lite Interface', fig.align='center'}
+  knitr::include_graphics("RavenHome.png") 
+```
+
+## Analysing for .wav Files that Have Multiple Channels
+
+1.  File -\> open Sound files
+2.  First open the multiple channel wav file:
+    -   Choose the wav file you would like to open.
+    -   Take note of the sampling rate.
+    -   Click open and ignore the pop-up box.
+    -   Click OK
+
+```{r echo=FALSE, fig.cap='Spectogram and Waveforms for All 6 Channels will Open', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("OpenedRavenFile.png") 
+```
+
+3.  Untick the waveform option on the left-hand side of the screen.
+4.  Change the y-axis to 20kHz and x-axis to show 10 seconds by using the zoom buttons on the right bottom corners of the spectrogram view.
+    -   Alternatively, right click on the x-axis and click on ‘Configure View Axes...’
+        -   For Time change the ‘Scale’ to 10.000 seconds/Line
+        -   For Frequency change the ‘Scale’ to 20000.0 Hertz/Line
+    -   Keep position as 0 for both time and frequency
+
+```{r echo=FALSE, fig.cap='Box that Appears When Configure View Axes', fig.align='center'}
+  knitr::include_graphics("ConfigureViewAxes.png") 
+```
+
+5.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+
+```{r echo=FALSE, fig.cap='6 Hydrophone Channels Once Variables Adjusted', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("6Channels.png") 
+```
+
+6.  Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
+    -   Look for the channel with the least background noise and the clearest whistles.
+    -   Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.
+    -   Once you have picked the best channel – deselect all other channels in the left-hand panel.
+
+```{r echo=FALSE, fig.cap='Example of a Clear Channel', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("BestChannel.png") 
+```
+
+## Selecting Whistles
+
+You should now have a single channel open in raven.
+
+1.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+2.  Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
+3.  Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them.
+
+## Important Information for Whistle Selections
+
+Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
+
+For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+
+-   $<$ 20 milliseconds we count this as one whistle
+-   $>$ 20 milliseconds we count this as two whistles
+
+For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+
+-   Max time between steps is 20 milliseconds (same as gap duration)
+-   Max overlap between steps is 10 milliseconds[EM2.1]
+
+```{r echo=FALSE, fig.cap='Click and drag to draw a box round a whistle', fig.align='center'}
+  knitr::include_graphics("BoxedWhistle.png") 
+```
+
+## Labelling Whistles
+
+For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
+
+```{r echo=FALSE, fig.cap='Enter Y, N, M into the Annotation Box', fig.align='center'}
+  knitr::include_graphics("AnnotationBox.png") 
+```
+
+| **Annotation** | **Description** |
+|------------------------------------|------------------------------------|
+| Y - YES | A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. |
+| N - NO | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. |
+| M - MAYBE | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard |
+
+```{r echo=FALSE, fig.cap='Y - A Very Clear Whistle', fig.align='center'}
+  knitr::include_graphics("RavenYES.png") 
+```
+
+```{r echo=FALSE, fig.cap='N - Whistle Cut Off at Beginning', fig.align='center'}
+  knitr::include_graphics("RavenNO.png") 
+```
+
+```{r echo=FALSE, fig.cap='M - Whistle is Unclear', fig.align='center'}
+  knitr::include_graphics("RavenMAYBE.png") 
+```
+
+Scrolling down from the spectrogram, you can find a table of all your current boxed whistles, you can use this to duration of a whistle, an see/change your annotation.
+
+```{r echo=FALSE, fig.cap='Example of Boxed Whistles', fig.align='center'}
+  knitr::include_graphics("WhistleTable.png") 
+```
+
+## Saving Whistles
+
+Go to File and click ‘Save Selection Table ‘Table 1’ As...’
+
+Firstly, change the location the clips will save to by changing the directory. I suggest saving it to a folder in your documents or desktop for your VIP data. It is best to create a subfolder for Raven output, and by encounter and recording
+
+```{r echo=FALSE}
+code <- c("$<$yy$>$","$<$ll$>$","$<$dd$>$","$<$hh$>$","$<$mm$>$","$<$ss$>$", "$<$ss.ss$>$", "ch$<$cc$>$", "sel.$<$ii$>$", "$<$a$>$")
+key <- c("year", "month", "day", "hour", "minute", "second", "seconds.milliseconds", "channel<character>", "selection.number", "annotation")
+df <- data.frame(code, key)
+```
+
+```{r code-tab, echo=FALSE}
+knitr::kable(
+  df, caption = 'Key to recording format codes',
+  booktabs = TRUE
+)
+```
+
+### Using Recordings from OCEAN
+
+The format will be ‘ocean recording name’.Table.1.selections.txt The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’ Change the full stops to underscores for all apart from the last one.
+
+### Recordings NOT from OCEAN
+
+Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$\_Table_1_selections.txt (see \@ref(tab:code-tab)))
+
+Fill in the date and time from the name of the wav file you are analysing - For example: ‘20170912_170751_Table_1_selections.txt’
+
+Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear.
+
+```{r echo=FALSE, fig.cap='Save All Seelctions Dialog Box', fig.align='center'}
+  knitr::include_graphics("SaveSelectionsAs.png") 
+```
+
+For file format setting:
+
+-   Keep file format as WAVE
+
+-   Keep sample size as 16 bits
+
+-   For channels to save - click ‘Channels Containing Selection’
+
+    -   This is very important!
+
+-   Go to the tab labelled “File Names”.
+
+-   Again, change the location the clips will save to by changing the directory. I suggest saving it to the same folder in your documents or desktop for your VIP data. It is probably best to create a subfolder for Raven output, and by encounter and recording for selections.
+
+-   Then change the names of the clips (in Sound Files) created by changing the sound file
+
+-   Remove all the full stops as PAMGuard does not accept them. Change to underscores (\_).
+
+-   The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
+
+-   Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$*sel*$<$ii$>$.wav
+
+-   The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
+
+-   Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel\_$<$ii$>$.wav
+
+```{r echo=FALSE, fig.cap='Example of a Dialog Box once Names Changed', fig.align='center'}
+  knitr::include_graphics("ChangedFileName.png") 
+```
+
+-   Save this preset to your designated folder so you can use this format repeatedly
+-   Leave $<$ii$>$ as this, raven will save each selection number for each file
+-   PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops.
+
+IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+
+```{r echo=FALSE, fig.cap='Directory Name Error', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("ErrorRaven.png") 
+
+```
+
+-   Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
+-   Save raven selection clips to this new folder
+-   You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.

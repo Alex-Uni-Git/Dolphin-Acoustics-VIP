@@ -1,29 +1,6 @@
 {
     "sources": [
         {
-            "URL": "http://yihui.name/knitr/",
-            "author": [
-                {
-                    "family": "Xie",
-                    "given": "Yihui"
-                }
-            ],
-            "edition": "2nd",
-            "id": "xie2015",
-            "issued": {
-                "date-parts": [
-                    [
-                        2015
-                    ]
-                ]
-            },
-            "note": "ISBN 978-1498716963",
-            "publisher": "Chapman; Hall/CRC",
-            "publisher-place": "Boca Raton, Florida",
-            "title": "Dynamic documents with R and knitr",
-            "type": "book"
-        },
-        {
             "URL": "https://www.ravensoundsoftware.com/wp-content/uploads/2017/11/Raven14UsersManual.pdf",
             "author": [
                 {
@@ -244,11 +221,11 @@
             "issued": {
                 "date-parts": [
                     [
-                        2025
+                        2026
                     ]
                 ]
             },
-            "note": "R package version 2.30",
+            "note": "R package version 2.31",
             "title": "Rmarkdown: Dynamic documents for r",
             "title-short": "Rmarkdown",
             "type": "book"
@@ -337,7 +314,7 @@
         },
         {
             "ISBN": "9781138359338",
-            "URL": "https://bookdown.org/yihui/rmarkdown",
+            "URL": "https://yihui.org/rmarkdown/",
             "author": [
                 {
                     "family": "Xie",
@@ -368,7 +345,7 @@
         },
         {
             "ISBN": "9780367563837",
-            "URL": "https://bookdown.org/yihui/rmarkdown-cookbook",
+            "URL": "https://yihui.org/rmarkdown-cookbook",
             "author": [
                 {
                     "family": "Xie",

@@ -1,0 +1,548 @@
+--- 
+title: "Dolphin Acoustics at the Interface of Biology and Computer Science"
+author: ""
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+output: bookdown::gitbook
+documentclass: book
+bibliography: [book.bib, packages.bib]
+biblio-style: apalike
+link-citations: yes
+github-repo: rstudio/bookdown-demo
+description: "This is a handbook for all sections of the Dolphin Acoustics VIP that covers all main software used"
+---
+
+
+```{r include=FALSE}
+# automatically create a bib database for R packages
+knitr::write_bib(c(
+  .packages(), 'bookdown', 'knitr', 'rmarkdown'
+), 'packages.bib')
+```
+
+# {-}
+
+```{r echo=FALSE, out.height="75%", out.width="75%"}
+  knitr::include_graphics("DolphinLogo.png") 
+```
+
+## Handbook Description {-}
+
+
+
+```{r eval=FALSE}
+install.packages("bookdown")
+# or the development version
+# devtools::install_github("rstudio/bookdown")
+```
+
+
+<!--chapter:end:index.Rmd-->
+
+# OCEAN
+
+<!--chapter:end:OCEAN.Rmd-->
+
+# Raven {#raven}
+
+```{r echo=FALSE, fig.cap='Raven Lite 2', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("RAVENLITE.png") 
+```
+
+RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds [@Charifetal2010]. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard (see \@ref(pamguard)).
+
+## Installing and Launching Raven
+
+1.  To access the RavenLite program go to the following link
+    -   <http://ravensoundsoftware.com/raven-pricing/#raven-lite-license>
+2.  Follow the instructions on the screen. The site will ask you to ‘purchase’ the program, however it will not ask you for any payment information as RavenLite is free.
+    -   The free license login will be sent to the email address with which you ‘purchased’ the program.
+3.  Once the program has been downloaded, install it and follow the instructions on screen.
+4.  Log in with the details you were given.
+    -   The window should look like this:
+
+\hfill\break
+
+```{r echo=FALSE, fig.cap='Raven Lite Interface', fig.align='center'}
+  knitr::include_graphics("RavenHome.png") 
+```
+
+## Analysing for .wav Files that Have Multiple Channels
+
+1.  File -\> open Sound files
+2.  First open the multiple channel wav file:
+    -   Choose the wav file you would like to open.
+    -   Take note of the sampling rate.
+    -   Click open and ignore the pop-up box.
+    -   Click OK
+
+```{r echo=FALSE, fig.cap='Spectogram and Waveforms for All 6 Channels will Open', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("OpenedRavenFile.png") 
+```
+
+3.  Untick the waveform option on the left-hand side of the screen.
+4.  Change the y-axis to 20kHz and x-axis to show 10 seconds by using the zoom buttons on the right bottom corners of the spectrogram view.
+    -   Alternatively, right click on the x-axis and click on ‘Configure View Axes...’
+        -   For Time change the ‘Scale’ to 10.000 seconds/Line
+        -   For Frequency change the ‘Scale’ to 20000.0 Hertz/Line
+    -   Keep position as 0 for both time and frequency
+
+```{r echo=FALSE, fig.cap='Box that Appears When Configure View Axes', fig.align='center'}
+  knitr::include_graphics("ConfigureViewAxes.png") 
+```
+
+5.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+
+```{r echo=FALSE, fig.cap='6 Hydrophone Channels Once Variables Adjusted', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("6Channels.png") 
+```
+
+6.  Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
+    -   Look for the channel with the least background noise and the clearest whistles.
+    -   Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.
+    -   Once you have picked the best channel – deselect all other channels in the left-hand panel.
+
+```{r echo=FALSE, fig.cap='Example of a Clear Channel', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("BestChannel.png") 
+```
+
+## Selecting Whistles
+
+You should now have a single channel open in raven.
+
+1.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+2.  Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
+3.  Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them.
+
+## Important Information for Whistle Selections
+
+Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
+
+For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+
+-   $<$ 20 milliseconds we count this as one whistle
+-   $>$ 20 milliseconds we count this as two whistles
+
+For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+
+-   Max time between steps is 20 milliseconds (same as gap duration)
+-   Max overlap between steps is 10 milliseconds[EM2.1]
+
+```{r echo=FALSE, fig.cap='Click and drag to draw a box round a whistle', fig.align='center', }
+  knitr::include_graphics("BoxedWhistle.png") 
+```
+
+## Labelling Whistles
+
+For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
+
+```{r echo=FALSE, fig.cap='Enter Y, N, M into the Annotation Box', fig.align='center'}
+  knitr::include_graphics("AnnotationBox.png") 
+```
+
+| **Annotation** | **Description** |
+|------------------------------------|------------------------------------|
+| Y - YES | A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. |
+| N - NO | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. |
+| M - MAYBE | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard |
+
+```{r echo=FALSE, fig.cap='Y - A Very Clear Whistle', fig.align='center'}
+  knitr::include_graphics("RavenYES.png") 
+```
+
+```{r echo=FALSE, fig.cap='N - Whistle Cut Off at Beginning', fig.align='center'}
+  knitr::include_graphics("RavenNO.png") 
+```
+
+```{r echo=FALSE, fig.cap='M - Whistle is Unclear', fig.align='center'}
+  knitr::include_graphics("RavenMAYBE.png") 
+```
+
+Scrolling down from the spectrogram, you can find a table of all your current boxed whistles, you can use this to duration of a whistle, an see/change your annotation.
+
+```{r echo=FALSE, fig.cap='Example of Boxed Whistles', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("WhistleTable.png") 
+```
+
+## Saving Whistles
+
+Go to File and click ‘Save Selection Table ‘Table 1’ As...’
+
+Firstly, change the location the clips will save to by changing the directory. I suggest saving it to a folder in your documents or desktop for your VIP data. It is best to create a subfolder for Raven output, and by encounter and recording
+
+```{r echo=FALSE}
+code <- c("$<$yy$>$","$<$ll$>$","$<$dd$>$","$<$hh$>$","$<$mm$>$","$<$ss$>$", "$<$ss.ss$>$", "ch$<$cc$>$", "sel.$<$ii$>$", "$<$a$>$")
+key <- c("year", "month", "day", "hour", "minute", "second", "seconds.milliseconds", "channel<character>", "selection.number", "annotation")
+df <- data.frame(code, key)
+```
+
+```{r code-tab, echo=FALSE}
+knitr::kable(
+  df, caption = 'Key to recording format codes',
+  booktabs = TRUE
+)
+```
+
+### Using Recordings from OCEAN
+
+The format will be ‘ocean recording name’.Table.1.selections.txt The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’ Change the full stops to underscores for all apart from the last one.
+
+### Recordings NOT from OCEAN
+
+Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$\_Table_1_selections.txt (see \@ref(tab:code-tab)))
+
+Fill in the date and time from the name of the wav file you are analysing - For example: ‘20170912_170751_Table_1_selections.txt’
+
+Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear.
+
+```{r echo=FALSE, fig.cap='Save All Seelctions Dialog Box', fig.align='center'}
+  knitr::include_graphics("SaveSelectionsAs.png") 
+```
+
+For file format setting:
+
+-   Keep file format as WAVE
+
+-   Keep sample size as 16 bits
+
+-   For channels to save - click ‘Channels Containing Selection’
+
+    -   This is very important!
+
+-   Go to the tab labelled “File Names”.
+
+-   Again, change the location the clips will save to by changing the directory. I suggest saving it to the same folder in your documents or desktop for your VIP data. It is probably best to create a subfolder for Raven output, and by encounter and recording for selections.
+
+-   Then change the names of the clips (in Sound Files) created by changing the sound file
+
+-   Remove all the full stops as PAMGuard does not accept them. Change to underscores (\_).
+
+-   The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
+
+-   Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$*sel*$<$ii$>$.wav
+
+-   The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
+
+-   Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel\_$<$ii$>$.wav
+
+```{r echo=FALSE, fig.cap='Example of a Dialog Box once Names Changed', fig.align='center'}
+  knitr::include_graphics("ChangedFileName.png") 
+```
+
+-   Save this preset to your designated folder so you can use this format repeatedly
+-   Leave $<$ii$>$ as this, raven will save each selection number for each file
+-   PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops.
+
+IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+
+```{r echo=FALSE, fig.cap='Directory Name Error', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("ErrorRaven.png") 
+
+```
+
+-   Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
+-   Save raven selection clips to this new folder
+-   You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.
+
+<!--chapter:end:01-Raven.Rmd-->
+
+# PAMGuard {#pamguard}
+
+PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution [@Gillespieetal2008]. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species [@JOswaldOswald2013].   
+
+## Installation and First Opening
+
+Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard version 2.02.15 (Mac) from the PAMGuard website. Download the ROCCA_Tutorial.psf and the TropPac.model from the VIP Dolphin Acoustics Moodle page.
+
+PAMGuard version 2.02.17: https://www.pamguard.org/releases/V2_02_17.html 
+PAMGuard version 2.02.15: https://www.pamguard.org/releases/V2_02_15.html
+
+When Pamguard is opened this box will pop up:
+
+
+```{r echo=FALSE, fig.cap='This Box will Appear on First Time Opening PAMGuard', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("PAMGuardOpeningBox.png") 
+```
+   
+
+Click Browse/Create new and load the ROCCA_Tutorial.psf configuration file from where it is saved on your computer. This will set up the ROCCA classifier, the spectrogram and user display.
+
+The main PAMGuard window will now open with an empty spectrogram. 
+
+
+## Setting the Configuration
+
+1. Go to settings -> ROCCA parameters. A window will open with various tabs at the top. 
+
+2. Go to the Contour/Classifier tab and click the select whistle classifier and load the TropPac.model that was downloaded earlier. Do not alter any of the other settings in this tab. 
+
+3. Go to the Filename Template and change the file name to: "species_%f_%n_location"
+
+```{r echo=FALSE}
+code <- c("species", "%f", "%n", "location")
+key <- c("species name (eg pc for Pseudorca crassidens or sl for Stenella longirostris)", "name of source, the filename of the whistle – including the date, time and selection number", "encounter number – name of encounter (which you will set in pamguard in a later step)", "location of files (eg Hawaii)")
+df <- data.frame(code, key)
+```
+
+
+
+4. Go to the Output tab and set the output directory to where you would like the encounter stats and the contour stats file to save. I recommend you make a separate folder called ‘PAMGuard output’ within your VIP folder, for each encounter.
+
+5. Go to the Source Data table and check that the Use FFT Source is clicked and nothing else is. 
+
+
+```{r echo=FALSE, fig.cap='Source Data Tables', fig.align='center', out.height="25%", out.width="25%"}
+  knitr::include_graphics("RoccaParameters.png") 
+```
+
+Once all the above steps are followed, click ok. 
+
+6. Go to settings -> FFT (spectrogram) Engine settings
+Alter the FFT length (to 4096 for Hawaii Pseudorca, to 1024 for Spinner Dolphins). Check that the FFT hop is set correctly (to 2048 Hawaii Pseudorca, to 512 for Spinner Dolphins). Hop size is always 50% of the fft length)
+Click okay. To check FFT is set correctly, check the blue bar above the spectrogram marked “Spectrogram Display:”
+
+7. Now right click on the spectrogram window and click “settings”:
+
+```{r echo=FALSE, fig.cap='Spectrogram settings', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("SpectrogramDisplay.png") 
+```
+
+Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear. 
+
+8. Go to the Mark Observers tab and make sure that the **ROCCA box is selected** then click OK - **this is very important. If you do not do this, ROCCA will not trace whistles.**
+
+PAMGuard is now ready to measure and capture whistles, this process will only need to be done once and all these setting should remain in place when you next open PAMGuard. Go to File and select **‘Save Configuration’** which will save ROCCA_tutorial as a .psfx file. Now when you next open PAMGuard the configuration file will be **ROCCA_tutorial.psfx**.
+
+## Measuring Whistles
+
+•	Open PAMGuard 
+•	Click ok when the recent configuration box pops up. 
+•	If you have already been measuring to this file location, when the main window opens the box below will appear. 
+
+```{r echo=FALSE, fig.cap='Box when resuming file', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("SightingStats.png") 
+```
+
+•	ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
+•	Go to setting -> sound acquisition. 
+
+```{r echo=FALSE, fig.cap='Sound Aquisition', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("AudioDataAquisition.png") 
+```
+
+•	Go to select sound file -> select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. 
+•	Do not change any other settings. 
+•	Click Okay
+•	Now at the top left corner there is a red circle.
+
+```{r echo=FALSE, fig.cap='Red circle', fig.align='center', out.height="50%", out.width="50%"}
+  knitr::include_graphics("RedCircle.png") 
+```
+
+o	Click this and the spectrogram will load. 
+•	To make a new encounter click “New Encounter” and input the Encounter folder name which contains all the ~1min wav files.
+o	Hit Okay
+o	The encounter name will now appear under “Encounter Number” in the top left
+
+```{r echo=FALSE, fig.cap='Encounter Number', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("EncounterNumber.png") 
+```
+
+•	To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram. 
+
+
+```{r echo=FALSE, fig.cap='Amplitude Sliding Bar', fig.align='center', out.height="25%", out.width="25%"}
+  knitr::include_graphics("Amplitude.png") 
+```
+
+o	To see the effect, press the red circle again. 
+o	You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
+
+```{r echo=FALSE, fig.cap='Scrolling Encounter Numbers', fig.align='center', out.height="25%", out.width="25%"}
+  knitr::include_graphics("EncounterNumberBox.png") 
+```
+
+	PAMGuard will automatically rename the spectrogram was “AutoEvent #” when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened. 
+•	Identify the whistle visually.  
+•	Draw a red box around the whistle you would like to measure, and the following box will open as a separate window.
+o	It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
+
+```{r echo=FALSE, fig.cap='Boxed Whistle', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("SeparateWindow.png") 
+```
+
+
+•	Alter the zoom of the window using the magnifying glasses at the top left of the window. 
+•	Alter the brightness and contrast using the 4 buttons after the reset button to see the whistle clearly. 
+•	IMPORTANT REMINDER FOR WHISTLE TRACING:
+o	Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. 
+o	For whistles with gaps present you need to check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and follow these rules:
+	<20 milliseconds we count this as one whistle
+	>20 milliseconds we count this as two whistles
+o	For whistles with steps (sudden jumps in frequency) present we will use these rules:
+	Max time between steps is 20 milliseconds (same as gap duration)
+	Max overlap between steps is 10 milliseconds. If the overlap is greater than this, the two contours should be considered separate whistles.
+•	If the whistle is determined to be measurable: 
+o	It is measurable if it has a clear beginning and ending, and the contour of the whistle is clear. 
+
+
+```{r echo=FALSE, fig.cap='Measureable Whistle', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("MeasureableWhistle.png") 
+```
+
+
+```{r echo=FALSE, fig.cap='Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("UnmeasurableWhistle.png") 
+```
+
+
+•	If the whistle is determined to be measurable click “Select Contour Start” and click on the spectrogram where the whistle begins. 
+•	The “Select Contour End” will automatically light up and click on the spectrogram where the whistle ends.
+•	Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing. 
+•	Click on the “Pick Points” button and then go along the whistle clicking points at intervals to trace the contour.
+•	Click pick points again and a contour will show up joining the points together. 
+•	Click classify and ROCCA will predict what cetacean species the whistle comes from (a full list of the species ROCCA identifies can be found in the ROCCA handbook on the moodle page)
+•	To save the contour click “Save as encounter”.
+•	For each whistle contour that is saved, a line will be added to the contour stats file in your ROCCA output folder and a .csv file will also be created for each contour. 
+•	The encounter stats file in the ROCCA output folders keeps track of how each encounter is classified by ROCCA.
+•	As you trace the whistles in an encounter in ROCCA, the output files (i.e., contourstats, encounter stats, .csv files and wav files) need to stay in the same ROCCA output folder and shouldn’t be separated by each selection[JO7.1] as this creates a new contour file for each individual contour instead of creating one big file for the whole encounter. 
+o	When you finish tracing whistles in one encounter click “Save Encounter ...”
+	Do this when you finish tracing any whistles and you are stopping for any length of time, especially when you are closing PAMGuard or your laptop. It is good practice to click “Save Encounter ...” as often as possible to make sure it is always saved. 
+
+•	Important note – never close the spectrogram window in PAMGuard – by clicking the cross! Always keep this open! 
+
+
+## Uploading Data to OCEAN
+
+A good organizational system is vital to this project as it is important to know exactly where each part of your analysis is saved. 
+For this module you will want to create a ‘VIP Dolphin Acoustics’ folder in your Documents or on your Desktop, whatever suits you best. Within this folder make a subfolder for each encounter you analyse. Within each encounter folder you will need a series of subfolders for each group of data produced. 
+For Raven output: Firstly, make a folder for ‘selection tables’, this is where you will save all raven selection tables. Then make another folder labelled ‘Raven selections’, this is where you will save all Raven selections. Within this same folder make a subfolder for each 1-minute file as this will help later when uploading files to OCEAN. 
+For PAMGuard output: Firstly, you will have made a folder for the ROCCA output to be saved, name this folder ‘PAMGuard output’. In this folder for each ENCOUNTER there will be a csv and wav file for each selection you have traced, a ROCCA contour stats file and an encounter stats file. 
+
+
+```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("EncounterFolder.png") 
+```
+
+## Uploading Data to OCEAN
+
+Firstly, you will go back to the recording that you were assigned and have been working with and click on the view selections. 
+
+```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("OCEANSelections.png") 
+```
+
+This will then take you to this window, scroll down to see the below. 
+
+```{r echo=FALSE, fig.cap='Selections Window', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("SelectionsPage.png") 
+```
+
+You will upload selections or the selection table first, the order of this does not matter, but one of these must be uploaded before contours can be uploaded. 
+To upload the selection table click choose file under the selection table button. And then navigate to your selection table folder and select the correct selection table. Once this selected it will appear int the choose file selection, as shown below.
+
+
+```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("UploadedSelections.png") 
+```
+
+Next, we will upload selections. Click the ‘add selections’ button and then it will allow you to choose which files to upload. 
+
+```{r echo=FALSE, fig.cap='Add Selections', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("AddSelections.png") 
+```
+
+Select all files like so:
+
+```{r echo=FALSE, fig.cap='Select All Files', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("SelectFiles.png") 
+```
+
+This will then appear as so, make sure there are no warnings in red, and there is a text that says ‘all entries are valid’ in green. Also, double check that all selection numbers match with the filename. If all of these are correct select ‘upload’.
+
+```{r echo=FALSE, fig.cap='Check Warnings', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("CheckWarnings.png") 
+```
+
+These selections should then appear like so:
+
+```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("UploadedPAMGuard.png") 
+```
+
+
+Make sure to not flag the encounter as complete until all contours are uploaded. 
+
+These next steps are how you then upload pamguard contours (csvs). Follow the same steps as uploading selections. Once they are uploaded it should appear in the contour column. 
+
+```{r echo=FALSE, fig.cap='Uploaded Contours', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("UploadedContours.png") 
+```
+
+
+You can click ‘show plots’ as a method of quality control. 
+
+
+```{r echo=FALSE, fig.cap='Show Plots', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("ShowPlots.png") 
+```
+
+If any of these do not look the same as each other, then either flag it in the notes if you don’t know what the problem is and notify Emily. 
+If all of these are okay; Then click confirm no file upload for all whistles you have not traced if they are not suitable to be traced. If you have reached the quota of the number of whistles which need to be traced per encounter, then instead deactivate these selections, as shown below by selection the whistles and then clicking the ‘deactivate selected’ button at the bottom of the page. This allows for the whistles to be reactivated at a later stage of needed.
+
+
+
+```{r echo=FALSE, fig.cap='Deactivate Panel', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("DeactivatePanel.png") 
+```
+
+
+Once all of this is down you can then click ‘flag as complete’ near the top of the page.
+
+
+```{r echo=FALSE, fig.cap='Flag as Complete', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("FlagAsComplete.png") 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--chapter:end:02-PAMGuard.Rmd-->
+
+# Glossary
+
+
+
+<!--chapter:end:04-Glossary.Rmd-->
+
+# Updating this Handbook
+
+
+
+<!--chapter:end:05-This-Handbook.Rmd-->
+
+`r if (knitr:::is_html_output()) '
+# References {-}
+'`
+
+<!--chapter:end:06-references.Rmd-->
+
