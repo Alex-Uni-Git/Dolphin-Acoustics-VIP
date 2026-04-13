@@ -11,10 +11,13 @@
 \contentsline {subsection}{\numberline {2.6.1}Using Recordings from OCEAN}{18}{subsection.2.6.1}%
 \contentsline {subsection}{\numberline {2.6.2}Recordings NOT from OCEAN}{18}{subsection.2.6.2}%
 \contentsline {chapter}{\numberline {3}PAMGuard}{27}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Installation and First Opening}{27}{section.3.1}%
+\contentsline {section}{\numberline {3.1}Installation and First Opening}{29}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Setting the Configuration}{29}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Measuring Whistles}{31}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{40}{section.3.4}%
-\contentsline {section}{\numberline {3.5}Uploading Data to OCEAN}{40}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Glossary}{55}{chapter.4}%
-\contentsline {chapter}{\numberline {5}Updating this Handbook}{57}{chapter.5}%
+\contentsline {section}{\numberline {3.3}Measuring Whistles}{32}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{41}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Uploading Data to OCEAN}{41}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Discovery Curves}{55}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Setting Up in R}{55}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Saving DATA results From Run 1}{55}{section.4.2}%
+\contentsline {chapter}{\numberline {5}Glossary}{59}{chapter.5}%
+\contentsline {chapter}{\numberline {6}Updating this Handbook}{61}{chapter.6}%

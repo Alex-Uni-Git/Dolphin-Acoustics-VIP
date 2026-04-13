@@ -1,0 +1,56 @@
+# Discovery Curves {#curves}
+
+```{r echo=FALSE, fig.cap='Discovery Curves for Insular, Northwestern and Pelagic Populations made in Semester 2 2026', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("Curves2026.jpg") 
+```
+
+
+## Setting Up in R
+
+First we want to sure we have all the necessary packages installed. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.
+
+```{r eval=FALSE}
+# This only needs to be done once
+install.packages("R.matlab")
+install.packages("tidyverse")
+install.packages("writexl")
+install.packages("writecsv")
+```
+
+Then we need to set the working directory to somewhere sensible and load all the necessary libraries.
+
+```{r eval=FALSE}
+library(R.matlab)
+library(tidyverse)
+library(writexl)
+library(writecsv)
+
+# You choose the location for the code
+setwd("C:/Users/Example/Documents/ARTwarp/artwarp-stable-1")
+```
+
+## Saving DATA results From Run 1
+
+```{r eval=FALSE}
+#Read table
+MATLABoutput <- readMat("ARTwarp95FINAL-DTW3-1800-contours.mat")
+str(MATLABoutput)
+
+#Extract DATA
+DATA <- MATLABoutput$DATA
+
+#Convert into an R data frame
+DATA <- as.data.frame(MATLABoutput$DATA)
+
+#Transpose table
+DATA_transposed <- as.data.frame(t(DATA))
+
+### convert list columns to chatacters
+DATA_transposed[] <- lapply(DATA_transposed, function(x) {
+  if (is.list(x)) sapply(x, toString) else x
+})
+
+### save as a csv
+write.csv(DATA_transposed, "Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv")
+```
+

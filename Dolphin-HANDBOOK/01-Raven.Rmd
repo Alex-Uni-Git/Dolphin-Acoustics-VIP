@@ -150,7 +150,7 @@ Fill in the date and time from the name of the wav file you are analysing - For 
 
 Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear.
 
-```{r echo=FALSE, fig.cap='Save All Seelctions Dialog Box', fig.align='center'}
+```{r echo=FALSE, fig.cap='Save All Seelctions Dialog Box', fig.align='center', out.height="100%", out.width="100%"}
   knitr::include_graphics("SaveSelectionsAs.png") 
 ```
 
@@ -180,7 +180,7 @@ For file format setting:
 
 -   Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel\_$<$ii$>$.wav
 
-```{r echo=FALSE, fig.cap='Example of a Dialog Box once Names Changed', fig.align='center'}
+```{r echo=FALSE, fig.cap='Example of a Dialog Box once Names Changed', fig.align='center', out.height="100%", out.width="100%"}
   knitr::include_graphics("ChangedFileName.png") 
 ```
 

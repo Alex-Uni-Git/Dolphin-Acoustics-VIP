@@ -1,5 +1,10 @@
 # PAMGuard {#pamguard}
 
+```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("PAMGuard_icon_fullname.png") 
+```
+   
+
 PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution [@Gillespieetal2008]. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species [@JOswaldOswald2013].   
 
 ## Installation and First Opening

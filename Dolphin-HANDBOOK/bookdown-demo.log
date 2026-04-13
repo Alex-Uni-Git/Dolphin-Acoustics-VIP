@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  13 APR 2026 14:52
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  13 APR 2026 15:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1218,58 +1218,63 @@ File: ErrorRaven.png Graphic file (type bmp)
 
 ]
 Chapter 3.
+File: PAMGuard_icon_fullname.png Graphic file (type bmp)
+<PAMGuard_icon_fullname.png>
 
-Underfull \hbox (badness 1303) in paragraph at lines 568--569
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[27]
+Overfull \vbox (206.06071pt too high) has occurred while \output is active []
+
+[28]
+Underfull \hbox (badness 1303) in paragraph at lines 570--571
 \TU/lmr/m/n/10 Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard
  []
 
 
-Underfull \hbox (badness 3229) in paragraph at lines 568--569
+Underfull \hbox (badness 3229) in paragraph at lines 570--571
 \TU/lmr/m/n/10 version 2.02.15 (Mac) from the PAMGuard website. Download the
  []
 
 File: PAMGuardOpeningBox.png Graphic file (type bmp)
 <PAMGuardOpeningBox.png>
 
-Underfull \vbox (badness 1769) has occurred while \output is active []
-
-[27] [28]
-Overfull \hbox (50.26503pt too wide) in paragraph at lines 597--599
+Overfull \hbox (50.26503pt too wide) in paragraph at lines 599--601
 []\TU/lmr/m/n/10 Go to the Filename Template and change the file name to: “spec
 ies_%f_%n_location” 
  []
 
 File: RoccaParameters.png Graphic file (type bmp)
 <RoccaParameters.png>
+[29] [30]
 File: SpectrogramDisplay.png Graphic file (type bmp)
 <SpectrogramDisplay.png>
-[29] [30]
+[31]
 File: SightingStats.png Graphic file (type bmp)
 <SightingStats.png>
 File: AudioDataAquisition.png Graphic file (type bmp)
 <AudioDataAquisition.png>
 
-LaTeX Warning: Float too large for page by 24.14342pt on input line 672.
+LaTeX Warning: Float too large for page by 24.14342pt on input line 674.
 
-[31] [32]
 File: RedCircle.png Graphic file (type bmp)
 <RedCircle.png>
 File: EncounterNumber.png Graphic file (type bmp)
 <EncounterNumber.png>
 
-LaTeX Warning: Float too large for page by 24.10207pt on input line 700.
+LaTeX Warning: Float too large for page by 24.10207pt on input line 702.
 
+[32] [33] [34]
 File: Amplitude.png Graphic file (type bmp)
 <Amplitude.png>
 File: EncounterNumberBox.png Graphic file (type bmp)
 <EncounterNumberBox.png>
 Missing character: There is no  (U+F0A7) in font [lmroman10-regular]:mapping=t
 ex-text;!
-[33] [34] [35]
 File: SeparateWindow.png Graphic file (type bmp)
 <SeparateWindow.png>
 
-LaTeX Warning: Float too large for page by 24.10626pt on input line 737.
+LaTeX Warning: Float too large for page by 24.10626pt on input line 739.
 
 Missing character: There is no  (U+F0A7) in font [lmroman10-regular]:mapping=t
 ex-text;!
@@ -1282,103 +1287,113 @@ ex-text;!
 File: MeasureableWhistle.png Graphic file (type bmp)
 <MeasureableWhistle.png>
 
-LaTeX Warning: Float too large for page by 24.21376pt on input line 759.
+LaTeX Warning: Float too large for page by 24.21376pt on input line 761.
 
 File: UnmeasurableWhistle.png Graphic file (type bmp)
 <UnmeasurableWhistle.png>
 
-LaTeX Warning: Float too large for page by 70.11975pt on input line 768.
+LaTeX Warning: Float too large for page by 70.11975pt on input line 770.
 
 Missing character: There is no  (U+F0A7) in font [lmroman10-regular]:mapping=t
 ex-text;!
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-[36] [37] [38] [39]
+[35] [36] [37] [38] [39] [40]
 File: EncounterFolder.png Graphic file (type bmp)
 <EncounterFolder.png>
 
-LaTeX Warning: Float too large for page by 24.18437pt on input line 799.
+LaTeX Warning: Float too large for page by 24.18437pt on input line 801.
 
 File: OCEANSelections.png Graphic file (type bmp)
 <OCEANSelections.png>
 
-LaTeX Warning: Float too large for page by 24.47946pt on input line 812.
+LaTeX Warning: Float too large for page by 24.47946pt on input line 814.
 
 File: SelectionsPage.png Graphic file (type bmp)
 <SelectionsPage.png>
 
-LaTeX Warning: Float too large for page by 24.1302pt on input line 823.
+LaTeX Warning: Float too large for page by 24.1302pt on input line 825.
 
 File: UploadedSelections.png Graphic file (type bmp)
 <UploadedSelections.png>
 
-LaTeX Warning: Float too large for page by 24.20277pt on input line 835.
+LaTeX Warning: Float too large for page by 24.20277pt on input line 837.
 
 File: AddSelections.png Graphic file (type bmp)
 <AddSelections.png>
 
-LaTeX Warning: Float too large for page by 24.71727pt on input line 846.
+LaTeX Warning: Float too large for page by 24.71727pt on input line 848.
 
 File: SelectFiles.png Graphic file (type bmp)
 <SelectFiles.png>
 
-LaTeX Warning: Float too large for page by 24.0783pt on input line 857.
+LaTeX Warning: Float too large for page by 24.0783pt on input line 859.
 
+[41] [42] [43] [44] [45] [46] [47]
 File: CheckWarnings.png Graphic file (type bmp)
 <CheckWarnings.png>
 
-LaTeX Warning: Float too large for page by 24.09012pt on input line 868.
+LaTeX Warning: Float too large for page by 24.09012pt on input line 870.
 
 File: UploadedPAMGuard.png Graphic file (type bmp)
 <UploadedPAMGuard.png>
 
-LaTeX Warning: Float too large for page by 24.09688pt on input line 879.
+LaTeX Warning: Float too large for page by 24.09688pt on input line 881.
 
 File: UploadedContours.png Graphic file (type bmp)
 <UploadedContours.png>
 
-LaTeX Warning: Float too large for page by 24.3633pt on input line 892.
+LaTeX Warning: Float too large for page by 24.3633pt on input line 894.
 
 File: ShowPlots.png Graphic file (type bmp)
 <ShowPlots.png>
 
-LaTeX Warning: Float too large for page by 24.11484pt on input line 903.
+LaTeX Warning: Float too large for page by 24.11484pt on input line 905.
 
-[40] [41] [42] [43] [44] [45] [46] [47] [48] [49] [50]
 File: DeactivatePanel.png Graphic file (type bmp)
 <DeactivatePanel.png>
 
-LaTeX Warning: Float too large for page by 24.28694pt on input line 915.
+LaTeX Warning: Float too large for page by 24.28694pt on input line 917.
 
 File: FlagAsComplete.png Graphic file (type bmp)
 <FlagAsComplete.png>
 
-LaTeX Warning: Float too large for page by 24.23302pt on input line 926.
+LaTeX Warning: Float too large for page by 24.23302pt on input line 928.
 
-[51] [52] [53] [54
-
-]
+[48] [49] [50] [51] [52] [53] [54]
 Chapter 4.
-[55] [56
+File: Curves2026.jpg Graphic file (type bmp)
+<Curves2026.jpg>
+
+LaTeX Warning: Float too large for page by 34.27966pt on input line 939.
+
+
+LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
+(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 986.
+
+[55
+
+] [56] [57] [58
 
 ]
 Chapter 5.
-(./bookdown-demo.bbl [57] [58
+[59] [60
 
-]) [59] (./bookdown-demo.aux)
+]
+Chapter 6.
+(./bookdown-demo.bbl [61] [62
+
+]) [63] (./bookdown-demo.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 20172 strings out of 468219
- 369298 string characters out of 5437898
- 943252 words of memory out of 5000000
- 48581 multiletter control sequences out of 15000+600000
- 634196 words of font info for 96 fonts, out of 8000000 for 9000
+ 20225 strings out of 468219
+ 370505 string characters out of 5437898
+ 943510 words of memory out of 5000000
+ 48631 multiletter control sequences out of 15000+600000
+ 634204 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  90i,8n,114p,1010b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on bookdown-demo.pdf (59 pages).
+Output written on bookdown-demo.pdf (63 pages).

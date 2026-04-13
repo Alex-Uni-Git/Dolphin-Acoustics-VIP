@@ -6,7 +6,8 @@ delete_merged_file: true
 rmd_files: ["index.Rmd", 
             "OCEAN.Rmd",
             "01-Raven.Rmd", 
-            "02-PAMGuard.Rmd", 
+            "02-PAMGuard.Rmd",
+            "DiscoveryCurves.Rmd",
             "04-Glossary.Rmd",
             "05-This-Handbook.Rmd",
             "06-references.Rmd"
