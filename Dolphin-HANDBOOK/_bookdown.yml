@@ -3,7 +3,7 @@ language:
   ui:
     chapter_name: "Chapter "
 delete_merged_file: true
-rmd_files: ["index.Rmd", 
+rmd_files: ["index.Rmd", # name this more consistently
             "OCEAN.Rmd",
             "01-Raven.Rmd", 
             "02-PAMGuard.Rmd",

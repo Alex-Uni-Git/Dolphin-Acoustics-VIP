@@ -28,11 +28,4 @@ knitr::write_bib(c(
 
 ## Handbook Description {-}
 
-
-
-```{r eval=FALSE}
-install.packages("bookdown")
-# or the development version
-# devtools::install_github("rstudio/bookdown")
-```
-
+Write one of these Alex

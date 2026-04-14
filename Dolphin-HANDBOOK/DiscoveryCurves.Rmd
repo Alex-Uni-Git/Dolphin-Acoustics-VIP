@@ -54,3 +54,19 @@ DATA_transposed[] <- lapply(DATA_transposed, function(x) {
 write.csv(DATA_transposed, "Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv")
 ```
 
+
+
+
+
+
+
+
+
+
+Alex!
+Write/find intro to discovery curves
+Finish putting in code
+Add credits
+
+
+

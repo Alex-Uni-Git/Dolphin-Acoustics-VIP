@@ -56,3 +56,16 @@ ARTwarp 1st release: https://github.com/dolphin-acoustics-vip/artwarp/releases
 ARTwarp is allowed to make during analysis. This should be set to be the same as the number of contours that are loaded to analyse. 
 
 **Maximum Number of Iterations:** This determines the maximum number of times ARTwarp can analyse the contours. Resample Contours: This should be set if you have contours with different temporal resolutions. We suggest 10.00ms as a resample value. 
+
+
+
+
+
+
+
+
+Alex!
+Break up intro paragraphs.
+cite intro stuff.
+copy in the rest of Rosie DR's page
+Add her credit at bottom.

@@ -198,3 +198,18 @@ IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
 -   Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
 -   Save raven selection clips to this new folder
 -   You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.
+
+
+
+
+
+
+
+
+
+
+
+Alex!
+Sort out formatting of bottom half, make look nicer.
+
+
