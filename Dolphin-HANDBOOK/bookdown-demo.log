@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  13 APR 2026 16:31
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  14 APR 2026 11:34
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1076,10 +1076,7 @@ File: images/DolphinLogo.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[5]
-LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 146.
-[6]
+[5] [6]
 Chapter 1.
 [7
 
@@ -1090,17 +1087,17 @@ Chapter 2.
 File: images/RAVENLITE.png Graphic file (type bmp)
 <images/RAVENLITE.png>
 
-LaTeX Warning: Float too large for page by 24.21921pt on input line 163.
+LaTeX Warning: Float too large for page by 24.21921pt on input line 160.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 200--201
+Underfull \hbox (badness 10000) in paragraph at lines 197--198
 
  []
 
 File: images/RavenHome.png Graphic file (type bmp)
 <images/RavenHome.png>
 
-Overfull \hbox (124.81943pt too wide) in paragraph at lines 204--205
+Overfull \hbox (124.81943pt too wide) in paragraph at lines 201--202
  [][] 
  []
 
@@ -1114,24 +1111,24 @@ lmr/m/n/10 11
 File: images/OpenedRavenFile.png Graphic file (type bmp)
 <images/OpenedRavenFile.png>
 
-LaTeX Warning: Float too large for page by 24.08955pt on input line 241.
+LaTeX Warning: Float too large for page by 24.08955pt on input line 238.
 
 File: images/ConfigureViewAxes.png Graphic file (type bmp)
 <images/ConfigureViewAxes.png>
 
-Overfull \hbox (14.14081pt too wide) in paragraph at lines 271--272
+Overfull \hbox (14.14081pt too wide) in paragraph at lines 268--269
  [][] 
  []
 
 File: images/6Channels.png Graphic file (type bmp)
 <images/6Channels.png>
 
-LaTeX Warning: Float too large for page by 24.1267pt on input line 293.
+LaTeX Warning: Float too large for page by 24.1267pt on input line 290.
 
 File: images/BestChannel.png Graphic file (type bmp)
 <images/BestChannel.png>
 
-LaTeX Warning: Float too large for page by 24.06297pt on input line 320.
+LaTeX Warning: Float too large for page by 24.06297pt on input line 317.
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1149,43 +1146,43 @@ ignored error: Infinite glue shrinkage found in box being split [17]
 File: images/RavenYES.png Graphic file (type bmp)
 <images/RavenYES.png>
 
-Overfull \hbox (16.39955pt too wide) in paragraph at lines 403--404
+Overfull \hbox (16.39955pt too wide) in paragraph at lines 400--401
  [][] 
  []
 
 File: images/RavenNO.png Graphic file (type bmp)
 <images/RavenNO.png>
 
-Overfull \hbox (51.78659pt too wide) in paragraph at lines 412--413
+Overfull \hbox (51.78659pt too wide) in paragraph at lines 409--410
  [][] 
  []
 
 File: images/RavenMAYBE.png Graphic file (type bmp)
 <images/RavenMAYBE.png>
 
-Overfull \hbox (99.22028pt too wide) in paragraph at lines 421--422
+Overfull \hbox (99.22028pt too wide) in paragraph at lines 418--419
  [][] 
  []
 
 File: images/WhistleTable.png Graphic file (type bmp)
 <images/WhistleTable.png>
 
-LaTeX Warning: Float too large for page by 24.24586pt on input line 437.
+LaTeX Warning: Float too large for page by 24.24586pt on input line 434.
 
 
-Underfull \hbox (badness 2689) in paragraph at lines 470--471
+Underfull \hbox (badness 2689) in paragraph at lines 467--468
 \TU/lmr/m/n/10 should be changed to for example: ‘Rec-Pseudorca_craissidens-Haw
 aii-
  []
 
 
-Underfull \hbox (badness 2951) in paragraph at lines 470--471
+Underfull \hbox (badness 2951) in paragraph at lines 467--468
 \TU/lmr/m/n/10 Sette_AC_338-20171008T213043_Table_1_selections.txt’ Change the 
 full
  []
 
 
-Overfull \hbox (20.84998pt too wide) in paragraph at lines 474--475
+Overfull \hbox (20.84998pt too wide) in paragraph at lines 471--472
 \TU/lmr/m/n/10 Change the format to $[]$yy$[]$$[]$ll$[]$$[]$dd$[]$_$[]$hh$[]$$[
 ]$mm$[]$$[]$ss$[]$_Table_1_selections.txt
  []
@@ -1193,10 +1190,10 @@ Overfull \hbox (20.84998pt too wide) in paragraph at lines 474--475
 File: images/SaveSelectionsAs.png Graphic file (type bmp)
 <images/SaveSelectionsAs.png>
 
-LaTeX Warning: Float too large for page by 24.15916pt on input line 487.
+LaTeX Warning: Float too large for page by 24.15916pt on input line 484.
 
 [18] [19] [20]
-Overfull \hbox (129.15999pt too wide) in paragraph at lines 513--515
+Overfull \hbox (129.15999pt too wide) in paragraph at lines 510--512
 []\TU/lmr/m/n/10 The default settings for sound files is ‘sel.$[]$ii$[]$.ch$[]$
 cc$[]$.$[]$yy$[]$$[]$ll$[]$$[]$dd$[]$.$[]$hh$[]$$[]$mm$[]$$[]$ss.ss$[]$.$[]$a$[
 ]$.wav’ 
@@ -1205,7 +1202,7 @@ cc$[]$.$[]$yy$[]$$[]$ll$[]$$[]$dd$[]$.$[]$hh$[]$$[]$mm$[]$$[]$ss.ss$[]$.$[]$a$[
 File: images/ChangedFileName.png Graphic file (type bmp)
 <images/ChangedFileName.png>
 
-LaTeX Warning: Float too large for page by 24.06474pt on input line 529.
+LaTeX Warning: Float too large for page by 24.06474pt on input line 526.
 
 [21] [22] [23] [24]
 File: images/ErrorRaven.png Graphic file (type bmp)
@@ -1387,11 +1384,13 @@ Chapter 5.
 File: images/Curves2026.jpg Graphic file (type bmp)
 <images/Curves2026.jpg>
 
-LaTeX Warning: Float too large for page by 34.27966pt on input line 1008.
+LaTeX Warning: Float too large for page by 34.27966pt on input line 1018.
 
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1027.
 
 LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1055.
+(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1065.
 
 
 [65
@@ -1414,7 +1413,7 @@ L3 programming layer <2025-10-24>
  ) 
 Here is how much of TeX's memory you used:
  20348 strings out of 468219
- 378559 string characters out of 5437898
+ 378558 string characters out of 5437898
  943599 words of memory out of 5000000
  48707 multiletter control sequences out of 15000+600000
  634204 words of font info for 97 fonts, out of 8000000 for 9000
