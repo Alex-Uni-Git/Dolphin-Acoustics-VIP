@@ -23,7 +23,7 @@ knitr::write_bib(c(
 # {-}
 
 ```{r echo=FALSE, out.height="75%", out.width="75%"}
-  knitr::include_graphics("DolphinLogo.png") 
+  knitr::include_graphics("images/DolphinLogo.png") 
 ```
 
 ## Handbook Description {-}

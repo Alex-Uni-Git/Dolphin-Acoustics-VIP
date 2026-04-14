@@ -16,8 +16,10 @@
 \contentsline {section}{\numberline {3.3}Measuring Whistles}{32}{section.3.3}%
 \contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{41}{section.3.4}%
 \contentsline {section}{\numberline {3.5}Uploading Data to OCEAN}{41}{section.3.5}%
-\contentsline {chapter}{\numberline {4}Discovery Curves}{55}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Setting Up in R}{55}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Saving DATA results From Run 1}{55}{section.4.2}%
-\contentsline {chapter}{\numberline {5}Glossary}{59}{chapter.5}%
-\contentsline {chapter}{\numberline {6}Updating this Handbook}{61}{chapter.6}%
+\contentsline {chapter}{\numberline {4}ARTwarp}{55}{chapter.4}%
+\contentsline {section}{\numberline {4.1}ARTwarp Whistle Categorisation}{56}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Discovery Curves}{65}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Setting Up in R}{65}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Saving DATA results From Run 1}{65}{section.5.2}%
+\contentsline {chapter}{\numberline {6}Glossary}{69}{chapter.6}%
+\contentsline {chapter}{\numberline {7}Updating this Handbook}{71}{chapter.7}%

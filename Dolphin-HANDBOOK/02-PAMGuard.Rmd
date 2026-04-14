@@ -1,7 +1,7 @@
 # PAMGuard {#pamguard}
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("PAMGuard_icon_fullname.png") 
+  knitr::include_graphics("images/PAMGuard_icon_fullname.png") 
 ```
    
 
@@ -18,7 +18,7 @@ When Pamguard is opened this box will pop up:
 
 
 ```{r echo=FALSE, fig.cap='This Box will Appear on First Time Opening PAMGuard', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("PAMGuardOpeningBox.png") 
+  knitr::include_graphics("images/PAMGuardOpeningBox.png") 
 ```
    
 
@@ -49,7 +49,7 @@ df <- data.frame(code, key)
 
 
 ```{r echo=FALSE, fig.cap='Source Data Tables', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("RoccaParameters.png") 
+  knitr::include_graphics("images/RoccaParameters.png") 
 ```
 
 Once all the above steps are followed, click ok. 
@@ -61,7 +61,7 @@ Click okay. To check FFT is set correctly, check the blue bar above the spectrog
 7. Now right click on the spectrogram window and click “settings”:
 
 ```{r echo=FALSE, fig.cap='Spectrogram settings', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("SpectrogramDisplay.png") 
+  knitr::include_graphics("images/SpectrogramDisplay.png") 
 ```
 
 Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear. 
@@ -77,14 +77,14 @@ PAMGuard is now ready to measure and capture whistles, this process will only ne
 •	If you have already been measuring to this file location, when the main window opens the box below will appear. 
 
 ```{r echo=FALSE, fig.cap='Box when resuming file', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("SightingStats.png") 
+  knitr::include_graphics("images/SightingStats.png") 
 ```
 
 •	ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
 •	Go to setting -> sound acquisition. 
 
 ```{r echo=FALSE, fig.cap='Sound Aquisition', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("AudioDataAquisition.png") 
+  knitr::include_graphics("images/AudioDataAquisition.png") 
 ```
 
 •	Go to select sound file -> select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. 
@@ -93,7 +93,7 @@ PAMGuard is now ready to measure and capture whistles, this process will only ne
 •	Now at the top left corner there is a red circle.
 
 ```{r echo=FALSE, fig.cap='Red circle', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("RedCircle.png") 
+  knitr::include_graphics("images/RedCircle.png") 
 ```
 
 o	Click this and the spectrogram will load. 
@@ -102,21 +102,21 @@ o	Hit Okay
 o	The encounter name will now appear under “Encounter Number” in the top left
 
 ```{r echo=FALSE, fig.cap='Encounter Number', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("EncounterNumber.png") 
+  knitr::include_graphics("images/EncounterNumber.png") 
 ```
 
 •	To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram. 
 
 
 ```{r echo=FALSE, fig.cap='Amplitude Sliding Bar', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("Amplitude.png") 
+  knitr::include_graphics("images/Amplitude.png") 
 ```
 
 o	To see the effect, press the red circle again. 
 o	You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
 
 ```{r echo=FALSE, fig.cap='Scrolling Encounter Numbers', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("EncounterNumberBox.png") 
+  knitr::include_graphics("images/EncounterNumberBox.png") 
 ```
 
 	PAMGuard will automatically rename the spectrogram was “AutoEvent #” when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened. 
@@ -125,7 +125,7 @@ o	You can scroll through encounters using the buttons under the encounter name w
 o	It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
 
 ```{r echo=FALSE, fig.cap='Boxed Whistle', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("SeparateWindow.png") 
+  knitr::include_graphics("images/SeparateWindow.png") 
 ```
 
 
@@ -144,12 +144,12 @@ o	It is measurable if it has a clear beginning and ending, and the contour of th
 
 
 ```{r echo=FALSE, fig.cap='Measureable Whistle', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("MeasureableWhistle.png") 
+  knitr::include_graphics("images/MeasureableWhistle.png") 
 ```
 
 
 ```{r echo=FALSE, fig.cap='Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("UnmeasurableWhistle.png") 
+  knitr::include_graphics("images/UnmeasurableWhistle.png") 
 ```
 
 
@@ -178,7 +178,7 @@ For PAMGuard output: Firstly, you will have made a folder for the ROCCA output t
 
 
 ```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("EncounterFolder.png") 
+  knitr::include_graphics("images/EncounterFolder.png") 
 ```
 
 ## Uploading Data to OCEAN
@@ -186,13 +186,13 @@ For PAMGuard output: Firstly, you will have made a folder for the ROCCA output t
 Firstly, you will go back to the recording that you were assigned and have been working with and click on the view selections. 
 
 ```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("OCEANSelections.png") 
+  knitr::include_graphics("images/OCEANSelections.png") 
 ```
 
 This will then take you to this window, scroll down to see the below. 
 
 ```{r echo=FALSE, fig.cap='Selections Window', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("SelectionsPage.png") 
+  knitr::include_graphics("images/SelectionsPage.png") 
 ```
 
 You will upload selections or the selection table first, the order of this does not matter, but one of these must be uploaded before contours can be uploaded. 
@@ -200,31 +200,31 @@ To upload the selection table click choose file under the selection table button
 
 
 ```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("UploadedSelections.png") 
+  knitr::include_graphics("images/UploadedSelections.png") 
 ```
 
 Next, we will upload selections. Click the ‘add selections’ button and then it will allow you to choose which files to upload. 
 
 ```{r echo=FALSE, fig.cap='Add Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("AddSelections.png") 
+  knitr::include_graphics("images/AddSelections.png") 
 ```
 
 Select all files like so:
 
 ```{r echo=FALSE, fig.cap='Select All Files', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("SelectFiles.png") 
+  knitr::include_graphics("images/SelectFiles.png") 
 ```
 
 This will then appear as so, make sure there are no warnings in red, and there is a text that says ‘all entries are valid’ in green. Also, double check that all selection numbers match with the filename. If all of these are correct select ‘upload’.
 
 ```{r echo=FALSE, fig.cap='Check Warnings', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("CheckWarnings.png") 
+  knitr::include_graphics("images/CheckWarnings.png") 
 ```
 
 These selections should then appear like so:
 
 ```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("UploadedPAMGuard.png") 
+  knitr::include_graphics("images/UploadedPAMGuard.png") 
 ```
 
 
@@ -233,7 +233,7 @@ Make sure to not flag the encounter as complete until all contours are uploaded.
 These next steps are how you then upload pamguard contours (csvs). Follow the same steps as uploading selections. Once they are uploaded it should appear in the contour column. 
 
 ```{r echo=FALSE, fig.cap='Uploaded Contours', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("UploadedContours.png") 
+  knitr::include_graphics("images/UploadedContours.png") 
 ```
 
 
@@ -241,7 +241,7 @@ You can click ‘show plots’ as a method of quality control.
 
 
 ```{r echo=FALSE, fig.cap='Show Plots', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("ShowPlots.png") 
+  knitr::include_graphics("images/ShowPlots.png") 
 ```
 
 If any of these do not look the same as each other, then either flag it in the notes if you don’t know what the problem is and notify Emily. 
@@ -250,7 +250,7 @@ If all of these are okay; Then click confirm no file upload for all whistles you
 
 
 ```{r echo=FALSE, fig.cap='Deactivate Panel', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("DeactivatePanel.png") 
+  knitr::include_graphics("images/DeactivatePanel.png") 
 ```
 
 
@@ -258,7 +258,7 @@ Once all of this is down you can then click ‘flag as complete’ near the top 
 
 
 ```{r echo=FALSE, fig.cap='Flag as Complete', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("FlagAsComplete.png") 
+  knitr::include_graphics("images/FlagAsComplete.png") 
 ```
 
 

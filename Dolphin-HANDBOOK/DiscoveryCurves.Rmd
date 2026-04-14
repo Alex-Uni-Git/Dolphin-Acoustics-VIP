@@ -1,7 +1,7 @@
 # Discovery Curves {#curves}
 
 ```{r echo=FALSE, fig.cap='Discovery Curves for Insular, Northwestern and Pelagic Populations made in Semester 2 2026', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("Curves2026.jpg") 
+  knitr::include_graphics("images/Curves2026.jpg") 
 ```
 
 
