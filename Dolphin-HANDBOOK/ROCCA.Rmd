@@ -124,19 +124,44 @@ knitr::kable(
 )
 ```
 
+The whistles produced by short- and long-beaked common dolphins are very similar to each other so they are combined into a
+Delphinus class.
+
+The number beside each species indicates the number of whistles that have been classified as that
+species in the encounter.
+
+**School/Encounter classification:** the overall species classification for the current encounter number. This is based on the percentage of trees in the random forest that has voted for each species, tallied over all whistles analysed for that encounter. It is NOT based on the cumulative number of whistles
+classified as each species.
+
+**Encounter ID:** If for some reason you need to identify this encounter in some way in addition to the
+Encounter Number, you can enter a separate ID here. You can enter the sighting number here.
+
+**Known species:** If you know what the species identification is based on visual information, you can enter
+that here
+
+**Rename Encounter:** lets you rename the current encounter if you have made a mistake or the encounter number has changed for some reason. Any output files previously saved that use the old
+encounter number in the filename will be renamed with the new encounter number.
+
+**Classify Encounter:** Will classify the encounter based on all of the whistles you have analysed for the encounter so far. You won’t need to do this as we are just using ROCCA to measure whistles, not to classify them at this point.
+
+**Save Encounter:** overwrites the current School Stats file with the current list of detections and statistics. School statistics are also automatically saved every 5 minutes.
+
+**New Encounter:** create a new encounter number. All species tallies will reset to zero.
+
+**Whistle Start:** lists the time and frequency of the first user-selected point on the spectrogram.
+
+**Whistle End:** lists the time and frequency of the second user-selected point on the spectrogram.
 
 
 
+The last step is to right-click anywhere in the spectrogram window and select Settings. Go to the Mark Observers tab and make sure that there is a check mark beside Rocca. This tells the spectrogram to send data to the ROCCA module.
 
 
+```{r echo=FALSE, fig.cap='Spectogram Settings', fig.align='center', out.width="50%"}
+  knitr::include_graphics("images/ROCCA/Settings.png") 
+```
 
-
-
-
-
-
-
-
+Now that you have configured ROCCA, you can start capturing and analysing whistles.
 
 
 
