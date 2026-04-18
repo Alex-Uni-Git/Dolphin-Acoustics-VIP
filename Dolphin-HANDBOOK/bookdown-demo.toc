@@ -5,11 +5,11 @@
 \contentsline {section}{\numberline {2.1}Installing and Launching Raven}{9}{section.2.1}%
 \contentsline {section}{\numberline {2.2}Analysing for .wav Files that Have Multiple Channels}{9}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Selecting Whistles}{12}{section.2.3}%
-\contentsline {section}{\numberline {2.4}Important Information for Whistle Selections}{14}{section.2.4}%
+\contentsline {section}{\numberline {2.4}Important Information for Whistle Selections}{17}{section.2.4}%
 \contentsline {section}{\numberline {2.5}Labelling Whistles}{17}{section.2.5}%
 \contentsline {section}{\numberline {2.6}Saving Whistles}{18}{section.2.6}%
-\contentsline {subsection}{\numberline {2.6.1}Using Recordings from OCEAN}{18}{subsection.2.6.1}%
-\contentsline {subsection}{\numberline {2.6.2}Recordings NOT from OCEAN}{18}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.1}Using Recordings from OCEAN}{23}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Recordings NOT from OCEAN}{23}{subsection.2.6.2}%
 \contentsline {chapter}{\numberline {3}PAMGuard}{27}{chapter.3}%
 \contentsline {section}{\numberline {3.1}Installation and First Opening}{29}{section.3.1}%
 \contentsline {section}{\numberline {3.2}Setting the Configuration}{29}{section.3.2}%
@@ -17,9 +17,9 @@
 \contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{41}{section.3.4}%
 \contentsline {section}{\numberline {3.5}Uploading Data to OCEAN}{41}{section.3.5}%
 \contentsline {chapter}{\numberline {4}ARTwarp}{55}{chapter.4}%
-\contentsline {section}{\numberline {4.1}ARTwarp Whistle Categorisation}{56}{section.4.1}%
-\contentsline {chapter}{\numberline {5}Discovery Curves}{65}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Setting Up in R}{65}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Saving DATA results From Run 1}{65}{section.5.2}%
-\contentsline {chapter}{\numberline {6}Glossary}{69}{chapter.6}%
-\contentsline {chapter}{\numberline {7}Updating this Handbook}{71}{chapter.7}%
+\contentsline {section}{\numberline {4.1}ARTwarp Whistle Categorisation}{58}{section.4.1}%
+\contentsline {chapter}{\numberline {5}Discovery Curves}{75}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Setting Up in R}{75}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Saving DATA results From Run 1}{75}{section.5.2}%
+\contentsline {chapter}{\numberline {6}Glossary}{79}{chapter.6}%
+\contentsline {chapter}{\numberline {7}Updating this Handbook}{81}{chapter.7}%

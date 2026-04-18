@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  14 APR 2026 11:34
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  18 APR 2026 13:32
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1097,7 +1097,7 @@ Underfull \hbox (badness 10000) in paragraph at lines 197--198
 File: images/RavenHome.png Graphic file (type bmp)
 <images/RavenHome.png>
 
-Overfull \hbox (124.81943pt too wide) in paragraph at lines 201--202
+Overfull \hbox (281.58076pt too wide) in paragraph at lines 201--202
  [][] 
  []
 
@@ -1116,7 +1116,7 @@ LaTeX Warning: Float too large for page by 24.08955pt on input line 238.
 File: images/ConfigureViewAxes.png Graphic file (type bmp)
 <images/ConfigureViewAxes.png>
 
-Overfull \hbox (14.14081pt too wide) in paragraph at lines 268--269
+Overfull \hbox (133.42703pt too wide) in paragraph at lines 268--269
  [][] 
  []
 
@@ -1133,34 +1133,35 @@ LaTeX Warning: Float too large for page by 24.06297pt on input line 317.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[12] [13]
+[12] [13] [14] [15] [16]
 File: images/BoxedWhistle.png Graphic file (type bmp)
 <images/BoxedWhistle.png>
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-[14] [15] [16]
 File: images/AnnotationBox.png Graphic file (type bmp)
 <images/AnnotationBox.png>
-ignored error: Infinite glue shrinkage found in box being split [17]
+
+Overfull \hbox (66.21648pt too wide) in paragraph at lines 373--374
+ [][] 
+ []
+
+[17]
 File: images/RavenYES.png Graphic file (type bmp)
 <images/RavenYES.png>
 
-Overfull \hbox (16.39955pt too wide) in paragraph at lines 400--401
+Overfull \hbox (137.04076pt too wide) in paragraph at lines 400--401
  [][] 
  []
 
 File: images/RavenNO.png Graphic file (type bmp)
 <images/RavenNO.png>
 
-Overfull \hbox (51.78659pt too wide) in paragraph at lines 409--410
+Overfull \hbox (184.01692pt too wide) in paragraph at lines 409--410
  [][] 
  []
 
 File: images/RavenMAYBE.png Graphic file (type bmp)
 <images/RavenMAYBE.png>
 
-Overfull \hbox (99.22028pt too wide) in paragraph at lines 418--419
+Overfull \hbox (246.89146pt too wide) in paragraph at lines 418--419
  [][] 
  []
 
@@ -1181,7 +1182,7 @@ Underfull \hbox (badness 2951) in paragraph at lines 467--468
 full
  []
 
-
+[18] [19] [20] [21] [22]
 Overfull \hbox (20.84998pt too wide) in paragraph at lines 471--472
 \TU/lmr/m/n/10 Change the format to $[]$yy$[]$$[]$ll$[]$$[]$dd$[]$_$[]$hh$[]$$[
 ]$mm$[]$$[]$ss$[]$_Table_1_selections.txt
@@ -1192,7 +1193,7 @@ File: images/SaveSelectionsAs.png Graphic file (type bmp)
 
 LaTeX Warning: Float too large for page by 24.15916pt on input line 484.
 
-[18] [19] [20]
+
 Overfull \hbox (129.15999pt too wide) in paragraph at lines 510--512
 []\TU/lmr/m/n/10 The default settings for sound files is ‘sel.$[]$ii$[]$.ch$[]$
 cc$[]$.$[]$yy$[]$$[]$ll$[]$$[]$dd$[]$.$[]$hh$[]$$[]$mm$[]$$[]$ss.ss$[]$.$[]$a$[
@@ -1204,19 +1205,19 @@ File: images/ChangedFileName.png Graphic file (type bmp)
 
 LaTeX Warning: Float too large for page by 24.06474pt on input line 526.
 
-[21] [22] [23] [24]
+[23] [24] [25]
 File: images/ErrorRaven.png Graphic file (type bmp)
 <images/ErrorRaven.png>
-[25] [26
-
-]
+[26]
 Chapter 3.
 File: images/PAMGuard_icon_fullname.png Graphic file (type bmp)
 <images/PAMGuard_icon_fullname.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[27]
+[27
+
+]
 Overfull \vbox (206.06071pt too high) has occurred while \output is active []
 
 [28]
@@ -1353,71 +1354,111 @@ LaTeX Warning: Float too large for page by 24.23302pt on input line 928.
 
 [48] [49] [50] [51] [52] [53] [54]
 Chapter 4.
+File: images/MATLAB.png Graphic file (type bmp)
+<images/MATLAB.png>
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
 [55
 
 ]
+Overfull \vbox (198.8547pt too high) has occurred while \output is active []
+
+[56] [57]
 File: images/MATLABOpen.png Graphic file (type bmp)
 <images/MATLABOpen.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[56] [57]
+[58] [59]
 File: images/ARTwarpOpen.png Graphic file (type bmp)
 <images/ARTwarpOpen.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[58] [59]
+[60] [61]
 File: images/SelectCTRs.png Graphic file (type bmp)
 <images/SelectCTRs.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[60] [61]
+[62] [63]
 File: images/RunCategorisation.png Graphic file (type bmp)
 <images/RunCategorisation.png>
+[64]
+File: images/ARTwarpAnalysis.png Graphic file (type bmp)
+<images/ARTwarpAnalysis.png>
+
+LaTeX Warning: Float too large for page by 24.11165pt on input line 1023.
+
+File: images/PlotCategorisation.png Graphic file (type bmp)
+<images/PlotCategorisation.png>
+File: images/BusyPlots.png Graphic file (type bmp)
+<images/BusyPlots.png>
+
+LaTeX Warning: Float too large for page by 24.10704pt on input line 1055.
+
+File: images/PlotCategorisation2.png Graphic file (type bmp)
+<images/PlotCategorisation2.png>
+File: images/LessBusyPlots.png Graphic file (type bmp)
+<images/LessBusyPlots.png>
+
+LaTeX Warning: Float too large for page by 24.15274pt on input line 1078.
+
+File: images/ARTwarpOutput.png Graphic file (type bmp)
+<images/ARTwarpOutput.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[62] [63] [64]
+[65] [66] [67] [68] [69] [70]
+File: images/OutputInfo.png Graphic file (type bmp)
+<images/OutputInfo.png>
+File: images/DataTab.png Graphic file (type bmp)
+<images/DataTab.png>
+
+LaTeX Warning: Float too large for page by 24.14183pt on input line 1109.
+
+File: images/NetTab.png Graphic file (type bmp)
+<images/NetTab.png>
+[71] [72] [73] [74
+
+]
 Chapter 5.
 File: images/Curves2026.jpg Graphic file (type bmp)
 <images/Curves2026.jpg>
 
-LaTeX Warning: Float too large for page by 34.27966pt on input line 1018.
+LaTeX Warning: Float too large for page by 34.27966pt on input line 1140.
 
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1027.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1149.
 
 LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1065.
+(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1187.
 
 
-[65
-
-] [66] [67] [68
+[75] [76] [77] [78
 
 ]
 Chapter 6.
-[69] [70
+[79] [80
 
 ]
 Chapter 7.
-(./bookdown-demo.bbl [71] [72
+(./bookdown-demo.bbl [81] [82
 
-]) [73] (./bookdown-demo.aux)
+]) [83] (./bookdown-demo.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 20348 strings out of 468219
- 378558 string characters out of 5437898
- 943599 words of memory out of 5000000
- 48707 multiletter control sequences out of 15000+600000
+ 20562 strings out of 468219
+ 384324 string characters out of 5437898
+ 944148 words of memory out of 5000000
+ 48911 multiletter control sequences out of 15000+600000
  634204 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 90i,8n,114p,1411b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,8n,114p,1205b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on bookdown-demo.pdf (73 pages).
+Output written on bookdown-demo.pdf (83 pages).

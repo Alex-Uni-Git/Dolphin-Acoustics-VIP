@@ -107,6 +107,131 @@
             "type": "book"
         },
         {
+            "URL": "https://pubmed.ncbi.nlm.nih.gov/16454318/",
+            "author": [
+                {
+                    "family": "Deeke",
+                    "given": "Volker B."
+                },
+                {
+                    "family": "Janik",
+                    "given": "Vincent M"
+                }
+            ],
+            "id": "DeeckeJanik2006",
+            "issued": {
+                "date-parts": [
+                    [
+                        2006
+                    ]
+                ]
+            },
+            "publisher-place": "2202 Main Mall, Vancouver BC V6T 1Z4 Canada",
+            "title": "Automated categorization of bioacoustic signals: Avoiding perceptual pitfalls",
+            "title-short": "Automated categorization of bioacoustic signals",
+            "type": "book"
+        },
+        {
+            "URL": "https://sites.bu.edu/steveg/files/2016/06/CarGro1987AppliedOptics.pdf",
+            "author": [
+                {
+                    "family": "Carpenter",
+                    "given": "GA."
+                },
+                {
+                    "family": "Grossberg",
+                    "given": "S"
+                }
+            ],
+            "id": "CarpenterGrossberg1987",
+            "issued": {
+                "date-parts": [
+                    [
+                        1987
+                    ]
+                ]
+            },
+            "title": "ART 2: Self-organization of stable category recognition codes for analogue input patterns",
+            "title-short": "ART 2",
+            "type": "book"
+        },
+        {
+            "URL": "https://ieeexplore.ieee.org/document/1163164/authors",
+            "author": [
+                {
+                    "family": "Rabiner",
+                    "given": "L."
+                },
+                {
+                    "family": "Rosenberg",
+                    "given": "A."
+                },
+                {
+                    "family": "Levinson",
+                    "given": "S"
+                }
+            ],
+            "id": "Rabineretal1978",
+            "issued": {
+                "date-parts": [
+                    [
+                        1978
+                    ]
+                ]
+            },
+            "publisher-place": "Murray Hill, NJ, USA",
+            "title": "Considerations in dynamic time warping algorithms for discrete word recognition",
+            "type": "book"
+        },
+        {
+            "URL": "https://ieeexplore.ieee.org/document/1163055/authors",
+            "author": [
+                {
+                    "family": "Sakoe",
+                    "given": "H."
+                },
+                {
+                    "family": "Chiba",
+                    "given": "S"
+                }
+            ],
+            "id": "SakoeChiba1978",
+            "issued": {
+                "date-parts": [
+                    [
+                        1978
+                    ]
+                ]
+            },
+            "publisher-place": "Nippon Electric Company Limited, Japan",
+            "title": "Dynamic programming algorithm optimization for spoken word recognition",
+            "type": "book"
+        },
+        {
+            "URL": "https://pubmed.ncbi.nlm.nih.gov/8270729/",
+            "author": [
+                {
+                    "family": "Buck",
+                    "given": "JR."
+                },
+                {
+                    "family": "Tyack",
+                    "given": "PL"
+                }
+            ],
+            "id": "BuckandTyack1993",
+            "issued": {
+                "date-parts": [
+                    [
+                        1993
+                    ]
+                ]
+            },
+            "publisher-place": "MIT, Cambridge 02139-4207",
+            "title": "A quantitative measure of similarity for tursiops truncatus signature whistles",
+            "type": "book"
+        },
+        {
             "URL": "https://www.R-project.org/",
             "author": [
                 {
