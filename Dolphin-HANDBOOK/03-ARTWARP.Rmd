@@ -1,7 +1,7 @@
 # ARTwarp {#artwarp}
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/MATLAB.png") 
+  knitr::include_graphics("images/ARTwarp/MATLAB.png") 
 ```
 
 ARTwarp is an unsupervised neural network which categorises patterns and is a method of categorisation for bioacoustics signals [@DeeckeJanik2006], which combines an adaptive resonance theory algorithm and dynamic time warping. 
@@ -30,25 +30,25 @@ ARTwarp 1st release: https://github.com/dolphin-acoustics-vip/artwarp/releases
 
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/MATLABOpen.png") 
+  knitr::include_graphics("images/ARTwarp/MATLABOpen.png") 
 ```
 
 2.  Type ARTwarp_csv in the Command Window and press enter. The window shown below will appear.
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/ARTwarpOpen.png") 
+  knitr::include_graphics("images/ARTwarp/ARTwarpOpen.png") 
 ```
 
 3.  Click ‘File’ in the top left corner and then select “Load Frequency Contours (*.ctr)” (It does have the option to add .csv but this does not function). This will cause a window to appear where you can select the folder that contains the .ctrs you wish to analyse. 
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/SelectCTRs.png") 
+  knitr::include_graphics("images/ARTwarp/SelectCTRs.png") 
 ```
 
 4. Click ‘Analyse’ and then ‘Run Categorisation’ and the following menu will appear.
 
 ```{r echo=FALSE, fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/RunCategorisation.png") 
+  knitr::include_graphics("images/ARTwarp/RunCategorisation.png") 
 ```
 
 **Warp Factor Level:**  This determine how much time warping is done to the contour during analysis. Dynamic time warping will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. This can be set to a value between 1-3.
@@ -68,7 +68,7 @@ ARTwarp is allowed to make during analysis. This should be set to be the same as
 5. Click ‘OK’ to start the analysis. This window will appear.
 
 ```{r echo=FALSE, fig.cap='ARTwarp Analysis of Whistle Contours', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/ARTwarpAnalysis.png") 
+  knitr::include_graphics("images/ARTwarp/ARTwarpAnalysis.png") 
 ```
 
 The top left panel shows the contour currently being analysed in red. Match refers to show similar the contour is to the reference contour of the category it is placed in (The category into which the contour is placed is the Neuron where the contour is in red). It additionally displays the iterations ARTwarp is currently running, where it is within the group of contours it is being analysed, how many whistles have been reclassified, which refers to how many contours have been move from the category they were in at the start of the iteration to a new category to which their have a higher match.
@@ -80,52 +80,52 @@ therefore you cannot view the reference contours in this manner.
 7. Once the run has completed you can view the following results in the ARTwarp window by going to ‘Analyse’ and clicking ‘Plot Categorisation’
 
 ```{r echo=FALSE, fig.cap='Analyse -> Plot Categorisation', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/PlotCategorisation.png") 
+  knitr::include_graphics("images/ARTwarp/PlotCategorisation.png") 
 ```
 
 This will cause a new window to appear where you can see the reference contour for each category and the contours that are in each of the categories. However, when using larger datasets it is difficult to see the individual contours.
 
 ```{r echo=FALSE, fig.cap='Plots can become difficult to read', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/BusyPlots.png") 
+  knitr::include_graphics("images/ARTwarp/BusyPlots.png") 
 ```
 
 Once you have plotted the categorisation if you click on ‘Analyse’ again you will 
 have the following options:
 
 ```{r echo=FALSE, fig.cap='Select Plot Categorisation 2', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/PlotCategorisation2.png") 
+  knitr::include_graphics("images/ARTwarp/PlotCategorisation2.png") 
 ```
 
 Clicking on ‘Plot Categorisation 2’ will result in the categories being plotted again but in a different format. 
 
 ```{r echo=FALSE, fig.cap='2nd Plots Often Clearer', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/LessBusyPlots.png") 
+  knitr::include_graphics("images/ARTwarp/LessBusyPlots.png") 
 ```
 
 8. A MAT file containing the results will be produced for each iteration and for the final iteration and saved in the folder that contains the ARTwarp code. These can be opened in MATLAB by double-clicking. 
 
 ```{r echo=FALSE, fig.align='left', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/ARTwarpOutput.png") 
+  knitr::include_graphics("images/ARTwarp/ARTwarpOutput.png") 
 ```
 
 The following information is stored within this file.
 
 ```{r echo=FALSE, fig.align='left', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/OutputInfo.png") 
+  knitr::include_graphics("images/ARTwarp/OutputInfo.png") 
 ```
 
 
 9. Within the ‘Data’ tab the category and match for each contour analysed can be found.
 
 ```{r echo=FALSE, fig.cap='Data Tab', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/DataTab.png") 
+  knitr::include_graphics("images/ARTwarp/DataTab.png") 
 ```
 
 10. Within the ‘Net’ tab the contours for the reference contours for each category in the 
 ‘weight’ tab.
 
 ```{r echo=FALSE, fig.cap='Net Tab', fig.align='left', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/NetTab.png") 
+  knitr::include_graphics("images/ARTwarp/NetTab.png") 
 ```
 
 

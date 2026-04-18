@@ -1,7 +1,7 @@
 # Raven {#raven}
 
 ```{r echo=FALSE, fig.cap='Raven Lite 2', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/RAVENLITE.png") 
+  knitr::include_graphics("images/Raven/RAVENLITE.png") 
 ```
 
 RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds [@Charifetal2010]. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard (see \@ref(pamguard)).
@@ -19,7 +19,7 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
 \hfill\break
 
 ```{r echo=FALSE, fig.cap='Raven Lite Interface', fig.align='center'}
-  knitr::include_graphics("images/RavenHome.png") 
+  knitr::include_graphics("images/Raven/RavenHome.png") 
 ```
 
 ## Analysing for .wav Files that Have Multiple Channels
@@ -32,7 +32,7 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     -   Click OK
 
 ```{r echo=FALSE, fig.cap='Spectogram and Waveforms for All 6 Channels will Open', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/OpenedRavenFile.png") 
+  knitr::include_graphics("images/Raven/OpenedRavenFile.png") 
 ```
 
 3.  Untick the waveform option on the left-hand side of the screen.
@@ -43,13 +43,13 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     -   Keep position as 0 for both time and frequency
 
 ```{r echo=FALSE, fig.cap='Box that Appears When Configure View Axes', fig.align='center'}
-  knitr::include_graphics("images/ConfigureViewAxes.png") 
+  knitr::include_graphics("images/Raven/ConfigureViewAxes.png") 
 ```
 
 5.  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
 
 ```{r echo=FALSE, fig.cap='6 Hydrophone Channels Once Variables Adjusted', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/6Channels.png") 
+  knitr::include_graphics("images/Raven/6Channels.png") 
 ```
 
 6.  Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
@@ -58,7 +58,7 @@ RavenLite is free software developed by The Cornell Lab Center for Conservation 
     -   Once you have picked the best channel – deselect all other channels in the left-hand panel.
 
 ```{r echo=FALSE, fig.cap='Example of a Clear Channel', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/BestChannel.png") 
+  knitr::include_graphics("images/Raven/BestChannel.png") 
 ```
 
 ## Selecting Whistles
@@ -84,7 +84,7 @@ For whistles with steps (sudden jumps in frequency) present we will use these pa
 -   Max overlap between steps is 10 milliseconds[EM2.1]
 
 ```{r echo=FALSE, fig.cap='Click and drag to draw a box round a whistle', fig.align='center', }
-  knitr::include_graphics("images/BoxedWhistle.png") 
+  knitr::include_graphics("images/Raven/BoxedWhistle.png") 
 ```
 
 ## Labelling Whistles
@@ -92,7 +92,7 @@ For whistles with steps (sudden jumps in frequency) present we will use these pa
 For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
 
 ```{r echo=FALSE, fig.cap='Enter Y, N, M into the Annotation Box', fig.align='center'}
-  knitr::include_graphics("images/AnnotationBox.png") 
+  knitr::include_graphics("images/Raven/AnnotationBox.png") 
 ```
 
 | **Annotation** | **Description** |
@@ -102,21 +102,21 @@ For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending 
 | M - MAYBE | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard |
 
 ```{r echo=FALSE, fig.cap='Y - A Very Clear Whistle', fig.align='center'}
-  knitr::include_graphics("images/RavenYES.png") 
+  knitr::include_graphics("images/Raven/RavenYES.png") 
 ```
 
 ```{r echo=FALSE, fig.cap='N - Whistle Cut Off at Beginning', fig.align='center'}
-  knitr::include_graphics("images/RavenNO.png") 
+  knitr::include_graphics("images/Raven/RavenNO.png") 
 ```
 
 ```{r echo=FALSE, fig.cap='M - Whistle is Unclear', fig.align='center'}
-  knitr::include_graphics("images/RavenMAYBE.png") 
+  knitr::include_graphics("images/Raven/RavenMAYBE.png") 
 ```
 
 Scrolling down from the spectrogram, you can find a table of all your current boxed whistles, you can use this to duration of a whistle, an see/change your annotation.
 
 ```{r echo=FALSE, fig.cap='Example of Boxed Whistles', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/WhistleTable.png") 
+  knitr::include_graphics("images/Raven/WhistleTable.png") 
 ```
 
 ## Saving Whistles
@@ -151,7 +151,7 @@ Fill in the date and time from the name of the wav file you are analysing - For 
 Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear.
 
 ```{r echo=FALSE, fig.cap='Save All Seelctions Dialog Box', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/SaveSelectionsAs.png") 
+  knitr::include_graphics("images/Raven/SaveSelectionsAs.png") 
 ```
 
 For file format setting:
@@ -181,7 +181,7 @@ For file format setting:
 -   Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel\_$<$ii$>$.wav
 
 ```{r echo=FALSE, fig.cap='Example of a Dialog Box once Names Changed', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/ChangedFileName.png") 
+  knitr::include_graphics("images/Raven/ChangedFileName.png") 
 ```
 
 -   Save this preset to your designated folder so you can use this format repeatedly
@@ -191,7 +191,7 @@ For file format setting:
 IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
 
 ```{r echo=FALSE, fig.cap='Directory Name Error', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/ErrorRaven.png") 
+  knitr::include_graphics("images/Raven/ErrorRaven.png") 
 
 ```
 

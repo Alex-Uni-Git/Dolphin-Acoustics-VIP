@@ -1,7 +1,7 @@
 # PAMGuard {#pamguard}
 
 ```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/PAMGuard_icon_fullname.png") 
+  knitr::include_graphics("images/PAMGuard/PAMGuard_icon_fullname.png") 
 ```
    
 
@@ -18,7 +18,7 @@ When Pamguard is opened this box will pop up:
 
 
 ```{r echo=FALSE, fig.cap='This Box will Appear on First Time Opening PAMGuard', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/PAMGuardOpeningBox.png") 
+  knitr::include_graphics("images/PAMGuard/PAMGuardOpeningBox.png") 
 ```
    
 
@@ -49,7 +49,7 @@ df <- data.frame(code, key)
 
 
 ```{r echo=FALSE, fig.cap='Source Data Tables', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/RoccaParameters.png") 
+  knitr::include_graphics("images/PAMGuard/RoccaParameters.png") 
 ```
 
 Once all the above steps are followed, click ok. 
@@ -61,7 +61,7 @@ Click okay. To check FFT is set correctly, check the blue bar above the spectrog
 7. Now right click on the spectrogram window and click “settings”:
 
 ```{r echo=FALSE, fig.cap='Spectrogram settings', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/SpectrogramDisplay.png") 
+  knitr::include_graphics("images/PAMGuard/SpectrogramDisplay.png") 
 ```
 
 Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear. 
@@ -70,161 +70,159 @@ Make sure the window length (s) is set to the desired length to allow you to see
 
 PAMGuard is now ready to measure and capture whistles, this process will only need to be done once and all these setting should remain in place when you next open PAMGuard. Go to File and select **‘Save Configuration’** which will save ROCCA_tutorial as a .psfx file. Now when you next open PAMGuard the configuration file will be **ROCCA_tutorial.psfx**.
 
+For a more detailed explanation see ROCCA (\@ref(rocca))
+
 ## Measuring Whistles
 
-•	Open PAMGuard 
-•	Click ok when the recent configuration box pops up. 
-•	If you have already been measuring to this file location, when the main window opens the box below will appear. 
+1.	Open PAMGuard. Click ok when the recent configuration box pops up. If you have already been measuring to this file location, when the main window opens the box below will appear. 
 
 ```{r echo=FALSE, fig.cap='Box when resuming file', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/SightingStats.png") 
+  knitr::include_graphics("images/PAMGuard/SightingStats.png") 
 ```
 
-•	ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
-•	Go to setting -> sound acquisition. 
+	ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
+
+2. Go to setting -> sound acquisition. 
 
 ```{r echo=FALSE, fig.cap='Sound Aquisition', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/AudioDataAquisition.png") 
+  knitr::include_graphics("images/PAMGuard/AudioDataAquisition.png") 
 ```
 
-•	Go to select sound file -> select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. 
-•	Do not change any other settings. 
-•	Click Okay
-•	Now at the top left corner there is a red circle.
+3.	Go to select sound file -> select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. Do not change any other settings. Click Okay.
+
+4. Now at the top left corner there is a red circle.
 
 ```{r echo=FALSE, fig.cap='Red circle', fig.align='center', out.height="50%", out.width="50%"}
-  knitr::include_graphics("images/RedCircle.png") 
+  knitr::include_graphics("images/PAMGuard/RedCircle.png") 
 ```
 
-o	Click this and the spectrogram will load. 
-•	To make a new encounter click “New Encounter” and input the Encounter folder name which contains all the ~1min wav files.
-o	Hit Okay
-o	The encounter name will now appear under “Encounter Number” in the top left
+	Click this and the spectrogram will load. 
+
+5. To make a new encounter click “New Encounter” and input the Encounter folder name which contains all the ~1min wav files.	Hit Okay. The encounter name will now appear under “Encounter Number” in the top left.
 
 ```{r echo=FALSE, fig.cap='Encounter Number', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/EncounterNumber.png") 
+  knitr::include_graphics("images/PAMGuard/EncounterNumber.png") 
 ```
 
-•	To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram. 
+6.	To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram. 
 
 
 ```{r echo=FALSE, fig.cap='Amplitude Sliding Bar', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/Amplitude.png") 
+  knitr::include_graphics("images/PAMGuard/Amplitude.png") 
 ```
 
-o	To see the effect, press the red circle again. 
-o	You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
+	To see the effect, press the red circle again. You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
 
 ```{r echo=FALSE, fig.cap='Scrolling Encounter Numbers', fig.align='center', out.height="25%", out.width="25%"}
-  knitr::include_graphics("images/EncounterNumberBox.png") 
+  knitr::include_graphics("images/PAMGuard/EncounterNumberBox.png") 
 ```
 
-	PAMGuard will automatically rename the spectrogram was “AutoEvent #” when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened. 
-•	Identify the whistle visually.  
-•	Draw a red box around the whistle you would like to measure, and the following box will open as a separate window.
-o	It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
+6. PAMGuard will automatically rename the spectrogram was “AutoEvent #” when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened. 
+
+7.	Identify the whistle visually. Draw a red box around the whistle you would like to measure, and the following box will open as a separate window.	It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
 
 ```{r echo=FALSE, fig.cap='Boxed Whistle', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/SeparateWindow.png") 
+  knitr::include_graphics("images/PAMGuard/SeparateWindow.png") 
 ```
 
 
-•	Alter the zoom of the window using the magnifying glasses at the top left of the window. 
-•	Alter the brightness and contrast using the 4 buttons after the reset button to see the whistle clearly. 
-•	IMPORTANT REMINDER FOR WHISTLE TRACING:
-o	Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. 
-o	For whistles with gaps present you need to check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and follow these rules:
-	<20 milliseconds we count this as one whistle
-	>20 milliseconds we count this as two whistles
-o	For whistles with steps (sudden jumps in frequency) present we will use these rules:
-	Max time between steps is 20 milliseconds (same as gap duration)
-	Max overlap between steps is 10 milliseconds. If the overlap is greater than this, the two contours should be considered separate whistles.
-•	If the whistle is determined to be measurable: 
-o	It is measurable if it has a clear beginning and ending, and the contour of the whistle is clear. 
+8.	Alter the zoom of the window using the magnifying glasses at the top left of the window.	Alter the brightness and contrast using the 4 buttons after the reset button to see the whistle clearly. 
+
+**IMPORTANT REMINDER FOR WHISTLE TRACING:**
+
+-	Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. 
+-	For whistles with gaps present you need to check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and follow these rules:
+    -	$<$20 milliseconds we count this as one whistle
+    -	$>$20 milliseconds we count this as two whistles
+-	For whistles with steps (sudden jumps in frequency) present we will use these rules:
+    -	Max time between steps is 20 milliseconds (same as gap duration)
+    -	Max overlap between steps is 10 milliseconds. If the overlap is greater than this, the two contours should be considered separate whistles.
+-	If the whistle is determined to be measurable: 
+    -	It is measurable if it has a clear beginning and ending, and the contour of the whistle is clear. 
 
 
 ```{r echo=FALSE, fig.cap='Measureable Whistle', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/MeasureableWhistle.png") 
+  knitr::include_graphics("images/PAMGuard/MeasureableWhistle.png") 
 ```
 
 
 ```{r echo=FALSE, fig.cap='Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/UnmeasurableWhistle.png") 
+  knitr::include_graphics("images/PAMGuard/UnmeasurableWhistle.png") 
 ```
 
 
-•	If the whistle is determined to be measurable click “Select Contour Start” and click on the spectrogram where the whistle begins. 
-•	The “Select Contour End” will automatically light up and click on the spectrogram where the whistle ends.
-•	Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing. 
-•	Click on the “Pick Points” button and then go along the whistle clicking points at intervals to trace the contour.
-•	Click pick points again and a contour will show up joining the points together. 
-•	Click classify and ROCCA will predict what cetacean species the whistle comes from (a full list of the species ROCCA identifies can be found in the ROCCA handbook on the moodle page)
-•	To save the contour click “Save as encounter”.
-•	For each whistle contour that is saved, a line will be added to the contour stats file in your ROCCA output folder and a .csv file will also be created for each contour. 
-•	The encounter stats file in the ROCCA output folders keeps track of how each encounter is classified by ROCCA.
-•	As you trace the whistles in an encounter in ROCCA, the output files (i.e., contourstats, encounter stats, .csv files and wav files) need to stay in the same ROCCA output folder and shouldn’t be separated by each selection[JO7.1] as this creates a new contour file for each individual contour instead of creating one big file for the whole encounter. 
-o	When you finish tracing whistles in one encounter click “Save Encounter ...”
-	Do this when you finish tracing any whistles and you are stopping for any length of time, especially when you are closing PAMGuard or your laptop. It is good practice to click “Save Encounter ...” as often as possible to make sure it is always saved. 
+9.	If the whistle is determined to be measurable click “Select Contour Start” and click on the spectrogram where the whistle begins. The “Select Contour End” will automatically light up and click on the spectrogram where the whistle ends.	Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing.
 
-•	Important note – never close the spectrogram window in PAMGuard – by clicking the cross! Always keep this open! 
+10. Click on the “Pick Points” button and then go along the whistle clicking points at intervals to trace the contour.	Click pick points again and a contour will show up joining the points together. 
+
+11.	Click classify and ROCCA will predict what cetacean species the whistle comes from (a full list of the species ROCCA identifies can be found in the ROCCA handbook on the moodle page).
+
+12.	To save the contour click “Save as encounter”. For each whistle contour that is saved, a line will be added to the contour stats file in your ROCCA output folder and a .csv file will also be created for each contour. The encounter stats file in the ROCCA output folders keeps track of how each encounter is classified by ROCCA. As you trace the whistles in an encounter in ROCCA, the output files (i.e., contourstats, encounter stats, .csv files and wav files) need to stay in the same ROCCA output folder and shouldn’t be separated by each selection[JO7.1] as this creates a new contour file for each individual contour instead of creating one big file for the whole encounter. 
+
+13.	When you finish tracing whistles in one encounter click “Save Encounter ...”. Do this when you finish tracing any whistles and you are stopping for any length of time, especially when you are closing PAMGuard or your laptop. It is good practice to click “Save Encounter ...” as often as possible to make sure it is always saved. 
+
+**Important note** – never close the spectrogram window in PAMGuard – by clicking the cross! Always keep this open! 
 
 
 ## Uploading Data to OCEAN
 
 A good organizational system is vital to this project as it is important to know exactly where each part of your analysis is saved. 
-For this module you will want to create a ‘VIP Dolphin Acoustics’ folder in your Documents or on your Desktop, whatever suits you best. Within this folder make a subfolder for each encounter you analyse. Within each encounter folder you will need a series of subfolders for each group of data produced. 
+
+For this module you will want to create a ‘VIP Dolphin Acoustics’ folder in your Documents or on your Desktop, whatever suits you best. Within this folder make a subfolder for each encounter you analyse. Within each encounter folder you will need a series of subfolders for each group of data produced.
+
 For Raven output: Firstly, make a folder for ‘selection tables’, this is where you will save all raven selection tables. Then make another folder labelled ‘Raven selections’, this is where you will save all Raven selections. Within this same folder make a subfolder for each 1-minute file as this will help later when uploading files to OCEAN. 
+
 For PAMGuard output: Firstly, you will have made a folder for the ROCCA output to be saved, name this folder ‘PAMGuard output’. In this folder for each ENCOUNTER there will be a csv and wav file for each selection you have traced, a ROCCA contour stats file and an encounter stats file. 
 
 
 ```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/EncounterFolder.png") 
+  knitr::include_graphics("images/PAMGuard/EncounterFolder.png") 
 ```
 
-## Uploading Data to OCEAN
 
 Firstly, you will go back to the recording that you were assigned and have been working with and click on the view selections. 
 
 ```{r echo=FALSE, fig.cap='PAMGuard Output', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/OCEANSelections.png") 
+  knitr::include_graphics("images/PAMGuard/OCEANSelections.png") 
 ```
 
 This will then take you to this window, scroll down to see the below. 
 
 ```{r echo=FALSE, fig.cap='Selections Window', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/SelectionsPage.png") 
+  knitr::include_graphics("images/PAMGuard/SelectionsPage.png") 
 ```
 
 You will upload selections or the selection table first, the order of this does not matter, but one of these must be uploaded before contours can be uploaded. 
+
 To upload the selection table click choose file under the selection table button. And then navigate to your selection table folder and select the correct selection table. Once this selected it will appear int the choose file selection, as shown below.
 
 
 ```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/UploadedSelections.png") 
+  knitr::include_graphics("images/PAMGuard/UploadedSelections.png") 
 ```
 
 Next, we will upload selections. Click the ‘add selections’ button and then it will allow you to choose which files to upload. 
 
 ```{r echo=FALSE, fig.cap='Add Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/AddSelections.png") 
+  knitr::include_graphics("images/PAMGuard/AddSelections.png") 
 ```
 
 Select all files like so:
 
 ```{r echo=FALSE, fig.cap='Select All Files', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/SelectFiles.png") 
+  knitr::include_graphics("images/PAMGuard/SelectFiles.png") 
 ```
 
 This will then appear as so, make sure there are no warnings in red, and there is a text that says ‘all entries are valid’ in green. Also, double check that all selection numbers match with the filename. If all of these are correct select ‘upload’.
 
 ```{r echo=FALSE, fig.cap='Check Warnings', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/CheckWarnings.png") 
+  knitr::include_graphics("images/PAMGuard/CheckWarnings.png") 
 ```
 
 These selections should then appear like so:
 
 ```{r echo=FALSE, fig.cap='Uploaded Selections', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/UploadedPAMGuard.png") 
+  knitr::include_graphics("images/PAMGuard/UploadedPAMGuard.png") 
 ```
 
 
@@ -233,7 +231,7 @@ Make sure to not flag the encounter as complete until all contours are uploaded.
 These next steps are how you then upload pamguard contours (csvs). Follow the same steps as uploading selections. Once they are uploaded it should appear in the contour column. 
 
 ```{r echo=FALSE, fig.cap='Uploaded Contours', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/UploadedContours.png") 
+  knitr::include_graphics("images/PAMGuard/UploadedContours.png") 
 ```
 
 
@@ -241,7 +239,7 @@ You can click ‘show plots’ as a method of quality control.
 
 
 ```{r echo=FALSE, fig.cap='Show Plots', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/ShowPlots.png") 
+  knitr::include_graphics("images/PAMGuard/ShowPlots.png") 
 ```
 
 If any of these do not look the same as each other, then either flag it in the notes if you don’t know what the problem is and notify Emily. 
@@ -250,7 +248,7 @@ If all of these are okay; Then click confirm no file upload for all whistles you
 
 
 ```{r echo=FALSE, fig.cap='Deactivate Panel', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/DeactivatePanel.png") 
+  knitr::include_graphics("images/PAMGuard/DeactivatePanel.png") 
 ```
 
 
@@ -258,7 +256,7 @@ Once all of this is down you can then click ‘flag as complete’ near the top 
 
 
 ```{r echo=FALSE, fig.cap='Flag as Complete', fig.align='center', out.height="100%", out.width="100%"}
-  knitr::include_graphics("images/FlagAsComplete.png") 
+  knitr::include_graphics("images/PAMGuard/FlagAsComplete.png") 
 ```
 
 
