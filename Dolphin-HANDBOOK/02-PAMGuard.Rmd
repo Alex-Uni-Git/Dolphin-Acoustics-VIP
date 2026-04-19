@@ -163,6 +163,46 @@ For a more detailed explanation see ROCCA (\@ref(rocca))
 
 **Important note** – never close the spectrogram window in PAMGuard – by clicking the cross! Always keep this open! 
 
+### A Closer Look at the Encounter Window
+
+```{r echo=FALSE, fig.cap='Measureable Whistle', out.height="100%", out.width="100%"}
+  knitr::include_graphics("images/PAMGuard/EncounterWindow.png") 
+```
+
+1. **Window Title:** displays the current whistle number. It says ‘Encounter 3’, but it really means ‘Whistle 3’
+
+2. **Zoom In/Out/Reset:** changes the zoom level of the spectrogram. The spectrogram will fill the window if you zoom in on it.
+
+3. **Increase/Decrease Brightness:** modifies the brightness of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+
+4. **Increase/Decrease Contrast:** modifies the contrast of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+
+5. **Noise Sensitivity spinner:** modifies the noise sensitivity parameter used for contour extraction (see below for details on this).
+
+6. **Select Contour Start/Contour End:** allows user to reselect the starting or ending point of the whistle. Upon selection, the contour will be recalculated automatically.
+
+7. **Turn Contour Off:** toggle the contour display on and off.
+
+8. **Pick points:** allows the user to trace the whistle contour using the mouse instead of relying on ROCCA’s contour extraction algorithm. This is often the easiest way to get a good contour extraction.
+
+9. **Highpass/Lowpass/Reset filters:** limits the contour extraction algorithm to only function within a specific frequency band. **Lowpass filter:** omits everything above that frequency. **Highpass filter:** omits everything below that frequency. Specify a filter by either typing in the desired frequency and hitting <enter>, or hitting the <Set> button and clicking on the desired frequency in the spectrogram. The contour is automatically recalculated when these values are modified, and the spectrogram display is updated. Reset the filters by clicking the <Reset Filters> button. Note that any contour points that have been manually moved will not be changed. Note also that the spectrogram display is not affected by the filters, only the contour extraction.
+
+10. **Undo Last Move:** return the last contour point that was moved manually to its previous location.
+
+11. **Recalc Contour:** recalculate the contour after manually moving one or more contour points to new
+positions.
+
+12. **Reset Contour:** unlock all manually moved contour points.
+
+13. **Classify/Reclassify**: classify the currently-extracted contour. The classification is displayed to the left of the button (where it currently says ‘Not Classified’).
+
+14. **Save as encounter:** save the whistle wav file, contour points, and contour parameters to the directory specified in the Rocca Parameters window. The spectrogram window is then closed and you are returned to the main PAMGuard display. Classification results are added to the ROCCA Sidebar.
+
+15. **Save WAV discard class:** save the whistle wav file to the directory specified in the ROCCA Parameters window using the current detection (whistle) number (shown in the window title bar). This option is useful if the user wishes to classify the whistle later.
+
+16. **Discard and Exit:** discard the current whistle, close the spectrogram popup window and return to the main PAMGuard display. No output files are saved for that whistle.
+
+17. **Save as diff encounter:** save the whistle wav file, contour points, and contour parameters to the directory specified in the ROCCA Parameters window, but first query the user as to which encounter number to use. Close the spectrogram popup window and return to the main PAMGuard display. Classification results will be added to the ROCCA Sidebar. This option lets you save everything as a different encounter number if you forgot to enter the correct encounter number in the main PAMGuard window.
 
 ## Uploading Data to OCEAN
 
