@@ -201,7 +201,7 @@ For whistles with steps (sudden jumps in frequency) present we will use these pa
   knitr::include_graphics("images/Raven/BoxedWhistle.png") 
 ```
 
-**Odontocete whistles have a fundamental frequency** – this is the whistle that we are interested in. When harmonics are present, the fundament frequency is the lowest frequency contour of the set (it is not always the loudest one) . **A harmonic is an overtone above the whistle's fundamental frequency.** When selecting whistles, avoid counting harmonics as separate whistles, **select only the fundamental whistle.** 
+**Odontocete whistles have a fundamental frequency** – this is the whistle that we are interested in. When harmonics are present, the fundament frequency is the lowest frequency contour of the set (it is not always the loudest one) [@ErbeWei2025]. **A harmonic is an overtone above the whistle's fundamental frequency.** When selecting whistles, avoid counting harmonics as separate whistles, **select only the fundamental whistle.** 
 
 Identifying harmonics: 
 
@@ -1171,4 +1171,16 @@ Add credits
 '`
 
 <!--chapter:end:07-references.Rmd-->
+
+# Glossary
+
+
+
+<!--chapter:end:Glossary.Rmd-->
+
+# Updating this Handbook
+
+
+
+<!--chapter:end:This-Handbook.Rmd-->
 

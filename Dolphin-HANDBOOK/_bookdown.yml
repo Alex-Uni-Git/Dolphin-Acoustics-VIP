@@ -3,14 +3,14 @@ language:
   ui:
     chapter_name: "Chapter "
 delete_merged_file: true
-rmd_files: ["index.Rmd", # name this more consistently
-            "01-OCEAN.Rmd",
-            "02-Raven.Rmd", 
-            "03-PAMGuard.Rmd",
-            "04-ROCCA.Rmd",
-            "05-ARTWARP.Rmd",
-            "06-DiscoveryCurves.Rmd",
-            "07-references.Rmd"
+rmd_files: [#"index.Rmd", 
+            #"01-OCEAN.Rmd",
+            #"02-Raven.Rmd", 
+            #"03-PAMGuard.Rmd",
+            #"04-ROCCA.Rmd",
+            #"05-ARTWARP.Rmd",
+            #"06-DiscoveryCurves.Rmd",
+            #"07-references.Rmd"
             ]
   
 
