@@ -1,6 +1,6 @@
 ############### ARTwarp Master code script
 ####### Rosie Day-Reader, Emily McCloskey and Tom Jenks
-### Compled by Rosie Day-Reader 
+### Compiled by Rosie Day-Reader 
 ###########################################################################
 
 #Set working directory

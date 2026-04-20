@@ -164,6 +164,11 @@ The last step is to right-click anywhere in the spectrogram window and select Se
 Now that you have configured ROCCA, you can start capturing and analysing whistles.
 
 
+**This page was adapted from a tutorial written by Dr Julie Oswald: jno@st-andrews.ac.uk**
+
+
+
+
 
 
 
