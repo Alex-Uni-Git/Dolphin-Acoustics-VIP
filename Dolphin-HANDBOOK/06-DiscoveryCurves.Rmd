@@ -57,7 +57,7 @@ write.csv(DATA_transposed, "Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv")
 
 ## Extracting the Reference Contours of First Run 
 
-```{r}
+```{r, eval=FALSE}
 #Extract weight from NET
 str(MATLABoutput$NET)
 
@@ -82,7 +82,7 @@ write_csv(NET.weight, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv"
 
 ## Splitting this into Single csv for Each Reference Contour
 
-```{r}
+```{r, eval=FALSE}
 df<-read.csv("ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv", header=TRUE) # load csv from previous step
 
 #lapply to make each coloumn into a vector
@@ -118,7 +118,7 @@ Open the files 'contourMatrix' and 'categoryLabels' and save them to artwarp-sta
 
 Go back to R!
 
-```{r}
+```{r, eval=FALSE}
 #Load files and convert to R data frame
 contourMatrix <- readMat("contourMatrix.mat")
 contourMatrix <- as.data.frame(contourMatrix$contourMatrix, check.names = FALSE)

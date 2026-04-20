@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  18 APR 2026 18:21
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  20 APR 2026 13:14
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1221,19 +1221,19 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 Overfull \vbox (206.06071pt too high) has occurred while \output is active []
 
 [28]
-Underfull \hbox (badness 1303) in paragraph at lines 570--571
+Underfull \hbox (badness 1303) in paragraph at lines 572--573
 \TU/lmr/m/n/10 Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard
  []
 
 
-Underfull \hbox (badness 3229) in paragraph at lines 570--571
+Underfull \hbox (badness 3229) in paragraph at lines 572--573
 \TU/lmr/m/n/10 version 2.02.15 (Mac) from the PAMGuard website. Download the
  []
 
 File: images/PAMGuard/PAMGuardOpeningBox.png Graphic file (type bmp)
 <images/PAMGuard/PAMGuardOpeningBox.png>
 
-Overfull \hbox (50.26503pt too wide) in paragraph at lines 599--601
+Overfull \hbox (50.26503pt too wide) in paragraph at lines 601--603
 []\TU/lmr/m/n/10 Go to the Filename Template and change the file name to: “spec
 ies_%f_%n_location” 
  []
@@ -1246,128 +1246,114 @@ File: images/PAMGuard/SpectrogramDisplay.png Graphic file (type bmp)
 [31]
 File: images/PAMGuard/SightingStats.png Graphic file (type bmp)
 <images/PAMGuard/SightingStats.png>
-
-Overfull \hbox (526.5pt too wide) in paragraph at lines 671--671
-[]\TU/lmtt/m/n/10 ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite fil
-e all the previous statistics of the measurements will be deleted, make sure yo
-u do not click overwrite).[] 
- []
-
 File: images/PAMGuard/AudioDataAquisition.png Graphic file (type bmp)
 <images/PAMGuard/AudioDataAquisition.png>
 
 LaTeX Warning: Float too large for page by 24.14342pt on input line 688.
 
+[32] [33]
 File: images/PAMGuard/RedCircle.png Graphic file (type bmp)
 <images/PAMGuard/RedCircle.png>
-[32] [33] [34]
 File: images/PAMGuard/EncounterNumber.png Graphic file (type bmp)
 <images/PAMGuard/EncounterNumber.png>
 
-LaTeX Warning: Float too large for page by 24.10207pt on input line 727.
+LaTeX Warning: Float too large for page by 24.10207pt on input line 725.
 
 File: images/PAMGuard/Amplitude.png Graphic file (type bmp)
 <images/PAMGuard/Amplitude.png>
-
-Overfull \hbox (663.0pt too wide) in paragraph at lines 748--748
-[]\TU/lmtt/m/n/10 To see the effect, press the red circle again. You can scroll
- through encounters using the buttons under the encounter name window. This is 
-useful if you somehow end up in the wrong encounter.[] 
- []
-
 File: images/PAMGuard/EncounterNumberBox.png Graphic file (type bmp)
 <images/PAMGuard/EncounterNumberBox.png>
+[34] [35] [36]
 File: images/PAMGuard/SeparateWindow.png Graphic file (type bmp)
 <images/PAMGuard/SeparateWindow.png>
 
-LaTeX Warning: Float too large for page by 24.10626pt on input line 775.
+LaTeX Warning: Float too large for page by 24.10626pt on input line 771.
 
 File: images/PAMGuard/MeasureableWhistle.png Graphic file (type bmp)
 <images/PAMGuard/MeasureableWhistle.png>
 
-LaTeX Warning: Float too large for page by 24.21376pt on input line 828.
+LaTeX Warning: Float too large for page by 24.21376pt on input line 824.
 
 File: images/PAMGuard/UnmeasurableWhistle.png Graphic file (type bmp)
 <images/PAMGuard/UnmeasurableWhistle.png>
 
-LaTeX Warning: Float too large for page by 70.11975pt on input line 837.
+LaTeX Warning: Float too large for page by 70.11975pt on input line 833.
 
-[35] [36] [37] [38] [39] [40]
+[37] [38] [39] [40]
 File: images/PAMGuard/EncounterWindow.png Graphic file (type bmp)
 <images/PAMGuard/EncounterWindow.png>
 
-LaTeX Warning: Float too large for page by 24.2165pt on input line 860.
+LaTeX Warning: Float too large for page by 24.2165pt on input line 856.
 
 [41] [42] [43]
 File: images/PAMGuard/EncounterFolder.png Graphic file (type bmp)
 <images/PAMGuard/EncounterFolder.png>
 
-LaTeX Warning: Float too large for page by 24.18437pt on input line 918.
+LaTeX Warning: Float too large for page by 24.18437pt on input line 914.
 
 File: images/PAMGuard/OCEANSelections.png Graphic file (type bmp)
 <images/PAMGuard/OCEANSelections.png>
 
-LaTeX Warning: Float too large for page by 24.47946pt on input line 929.
+LaTeX Warning: Float too large for page by 24.47946pt on input line 925.
 
 File: images/PAMGuard/SelectionsPage.png Graphic file (type bmp)
 <images/PAMGuard/SelectionsPage.png>
 
-LaTeX Warning: Float too large for page by 24.1302pt on input line 940.
+LaTeX Warning: Float too large for page by 24.1302pt on input line 936.
 
 File: images/PAMGuard/UploadedSelections.png Graphic file (type bmp)
 <images/PAMGuard/UploadedSelections.png>
 
-LaTeX Warning: Float too large for page by 24.20277pt on input line 953.
+LaTeX Warning: Float too large for page by 24.20277pt on input line 949.
 
 File: images/PAMGuard/AddSelections.png Graphic file (type bmp)
 <images/PAMGuard/AddSelections.png>
 
-LaTeX Warning: Float too large for page by 24.71727pt on input line 964.
+LaTeX Warning: Float too large for page by 24.71727pt on input line 960.
 
 File: images/PAMGuard/SelectFiles.png Graphic file (type bmp)
 <images/PAMGuard/SelectFiles.png>
 
-LaTeX Warning: Float too large for page by 24.0783pt on input line 975.
+LaTeX Warning: Float too large for page by 24.0783pt on input line 971.
 
 File: images/PAMGuard/CheckWarnings.png Graphic file (type bmp)
 <images/PAMGuard/CheckWarnings.png>
 
-LaTeX Warning: Float too large for page by 24.09012pt on input line 986.
+LaTeX Warning: Float too large for page by 24.09012pt on input line 982.
 
 File: images/PAMGuard/UploadedPAMGuard.png Graphic file (type bmp)
 <images/PAMGuard/UploadedPAMGuard.png>
 
-LaTeX Warning: Float too large for page by 24.09688pt on input line 997.
+LaTeX Warning: Float too large for page by 24.09688pt on input line 993.
 
 File: images/PAMGuard/UploadedContours.png Graphic file (type bmp)
 <images/PAMGuard/UploadedContours.png>
 
-LaTeX Warning: Float too large for page by 24.3633pt on input line 1010.
+LaTeX Warning: Float too large for page by 24.3633pt on input line 1006.
 
 File: images/PAMGuard/ShowPlots.png Graphic file (type bmp)
 <images/PAMGuard/ShowPlots.png>
 
-LaTeX Warning: Float too large for page by 24.11484pt on input line 1021.
+LaTeX Warning: Float too large for page by 24.11484pt on input line 1017.
 
-[44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54]
 File: images/PAMGuard/DeactivatePanel.png Graphic file (type bmp)
 <images/PAMGuard/DeactivatePanel.png>
 
-LaTeX Warning: Float too large for page by 24.28694pt on input line 1033.
+LaTeX Warning: Float too large for page by 24.28694pt on input line 1029.
 
 File: images/PAMGuard/FlagAsComplete.png Graphic file (type bmp)
 <images/PAMGuard/FlagAsComplete.png>
 
-LaTeX Warning: Float too large for page by 24.23302pt on input line 1044.
+LaTeX Warning: Float too large for page by 24.23302pt on input line 1040.
 
-[55] [56] [57] [58
+[44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54] [55] [56] [57] [58
 
 ]
 Chapter 4.
 File: images/ROCCA/OpenPAMGUARD.png Graphic file (type bmp)
 <images/ROCCA/OpenPAMGUARD.png>
 
-Underfull \hbox (badness 3199) in paragraph at lines 1069--1071
+Underfull \hbox (badness 3199) in paragraph at lines 1063--1065
 []\TU/lmr/m/n/10 Choose ‘Browse/Create New’ and load the .psf file for this tut
 orial
  []
@@ -1383,66 +1369,51 @@ ICATION ALGORITHM (ROCCA)
 [60]
 File: images/ROCCA/ROCCAParameters.png Graphic file (type bmp)
 <images/ROCCA/ROCCAParameters.png>
-
-LaTeX Warning: Float too large for page by 2.64862pt on input line 1092.
-
 File: images/ROCCA/ContoursClassifier.png Graphic file (type bmp)
 <images/ROCCA/ContoursClassifier.png>
-
-LaTeX Warning: Float too large for page by 38.16095pt on input line 1105.
-
 [61]
 Overfull \hbox (96.50453pt too wide) has occurred while \output is active
 \TU/lmr/m/n/10 62 \TU/lmr/m/sl/10 CHAPTER 4.  REAL-TIME ODONTOCETE CALL CLASSIF
 ICATION ALGORITHM (ROCCA)
  []
 
-[62] [63]
+[62]
 File: images/ROCCA/OutputTab.png Graphic file (type bmp)
 <images/ROCCA/OutputTab.png>
+[63]
+File: images/ROCCA/FilenameTemplate.png Graphic file (type bmp)
+<images/ROCCA/FilenameTemplate.png>
+File: images/ROCCA/SightingStats.png Graphic file (type bmp)
+<images/ROCCA/SightingStats.png>
+File: images/ROCCA/PAMGuardSetUp.png Graphic file (type bmp)
+<images/ROCCA/PAMGuardSetUp.png>
 
 Overfull \hbox (96.50453pt too wide) has occurred while \output is active
 \TU/lmr/m/n/10 64 \TU/lmr/m/sl/10 CHAPTER 4.  REAL-TIME ODONTOCETE CALL CLASSIF
 ICATION ALGORITHM (ROCCA)
  []
 
-[64]
-File: images/ROCCA/FilenameTemplate.png Graphic file (type bmp)
-<images/ROCCA/FilenameTemplate.png>
-
-LaTeX Warning: Float too large for page by 14.97pt on input line 1160.
-
-File: images/ROCCA/SightingStats.png Graphic file (type bmp)
-<images/ROCCA/SightingStats.png>
-File: images/ROCCA/PAMGuardSetUp.png Graphic file (type bmp)
-<images/ROCCA/PAMGuardSetUp.png>
-
-Overfull \hbox (71.13007pt too wide) in paragraph at lines 1200--1215
+[64] [65]
+Overfull \hbox (71.13007pt too wide) in paragraph at lines 1194--1209
  [][] 
  []
 
-[65]
+
 Overfull \hbox (96.50453pt too wide) has occurred while \output is active
 \TU/lmr/m/n/10 66 \TU/lmr/m/sl/10 CHAPTER 4.  REAL-TIME ODONTOCETE CALL CLASSIF
 ICATION ALGORITHM (ROCCA)
  []
 
-[66] [67]
+[66]
+File: images/ROCCA/Settings.png Graphic file (type bmp)
+<images/ROCCA/Settings.png>
+[67]
 Overfull \hbox (96.50453pt too wide) has occurred while \output is active
 \TU/lmr/m/n/10 68 \TU/lmr/m/sl/10 CHAPTER 4.  REAL-TIME ODONTOCETE CALL CLASSIF
 ICATION ALGORITHM (ROCCA)
  []
 
-[68]
-File: images/ROCCA/Settings.png Graphic file (type bmp)
-<images/ROCCA/Settings.png>
-[69]
-Overfull \hbox (96.50453pt too wide) has occurred while \output is active
-\TU/lmr/m/n/10 70 \TU/lmr/m/sl/10 CHAPTER 4.  REAL-TIME ODONTOCETE CALL CLASSIF
-ICATION ALGORITHM (ROCCA)
- []
-
-[70
+[68
 
 ]
 Chapter 5.
@@ -1451,92 +1422,113 @@ File: images/ARTwarp/MATLAB.png Graphic file (type bmp)
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[71]
+[69]
 Overfull \vbox (198.8547pt too high) has occurred while \output is active []
 
-[72] [73]
+[70] [71]
 File: images/ARTwarp/MATLABOpen.png Graphic file (type bmp)
 <images/ARTwarp/MATLABOpen.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[74] [75]
+[72] [73]
 File: images/ARTwarp/ARTwarpOpen.png Graphic file (type bmp)
 <images/ARTwarp/ARTwarpOpen.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[76] [77]
+[74] [75]
 File: images/ARTwarp/SelectCTRs.png Graphic file (type bmp)
 <images/ARTwarp/SelectCTRs.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[78] [79]
+[76] [77]
 File: images/ARTwarp/RunCategorisation.png Graphic file (type bmp)
 <images/ARTwarp/RunCategorisation.png>
-[80]
+[78]
 File: images/ARTwarp/ARTwarpAnalysis.png Graphic file (type bmp)
 <images/ARTwarp/ARTwarpAnalysis.png>
 
-LaTeX Warning: Float too large for page by 24.11165pt on input line 1347.
+LaTeX Warning: Float too large for page by 24.11165pt on input line 1343.
 
 File: images/ARTwarp/PlotCategorisation.png Graphic file (type bmp)
 <images/ARTwarp/PlotCategorisation.png>
 File: images/ARTwarp/BusyPlots.png Graphic file (type bmp)
 <images/ARTwarp/BusyPlots.png>
 
-LaTeX Warning: Float too large for page by 24.10704pt on input line 1379.
+LaTeX Warning: Float too large for page by 24.10704pt on input line 1375.
 
 File: images/ARTwarp/PlotCategorisation2.png Graphic file (type bmp)
 <images/ARTwarp/PlotCategorisation2.png>
 File: images/ARTwarp/LessBusyPlots.png Graphic file (type bmp)
 <images/ARTwarp/LessBusyPlots.png>
 
-LaTeX Warning: Float too large for page by 24.15274pt on input line 1402.
+LaTeX Warning: Float too large for page by 24.15274pt on input line 1398.
 
 File: images/ARTwarp/ARTwarpOutput.png Graphic file (type bmp)
 <images/ARTwarp/ARTwarpOutput.png>
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-[81] [82] [83] [84] [85] [86]
+[79] [80] [81] [82] [83] [84]
 File: images/ARTwarp/OutputInfo.png Graphic file (type bmp)
 <images/ARTwarp/OutputInfo.png>
 File: images/ARTwarp/DataTab.png Graphic file (type bmp)
 <images/ARTwarp/DataTab.png>
 
-LaTeX Warning: Float too large for page by 24.14183pt on input line 1433.
+LaTeX Warning: Float too large for page by 24.14183pt on input line 1429.
 
 File: images/ARTwarp/NetTab.png Graphic file (type bmp)
 <images/ARTwarp/NetTab.png>
-[87] [88] [89] [90
+[85] [86] [87] [88
 
 ]
 Chapter 6.
 File: images/Curves2026.jpg Graphic file (type bmp)
 <images/Curves2026.jpg>
 
-LaTeX Warning: Float too large for page by 34.27966pt on input line 1464.
+LaTeX Warning: Float too large for page by 34.27966pt on input line 1460.
+
+
+Package natbib Warning: Citation `ChaoShen2004' on page 89 undefined on input l
+ine 1462.
 
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1473.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1471.
+
+Underfull \vbox (badness 2269) has occurred while \output is active []
+
+[89] [90]
 
 LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1511.
+(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1509.
 
 
-[91] [92] [93] [94
 
-]
-Chapter 7.
-[95] [96
+Underfull \vbox (badness 1735) detected at line 1543
+ []
 
-]
-Chapter 8.
-(./bookdown-demo.bbl [97] [98
 
-]) [99] (./bookdown-demo.aux)
+Underfull \vbox (badness 6445) has occurred while \output is active []
+
+[91]
+Overfull \hbox (26.1889pt too wide) in paragraph at lines 1578--1579
+\TU/lmr/m/n/10 At this point go back to MATLAB and navigate to code_to_extract_
+loaded_contours
+ []
+
+
+Overfull \vbox (0.23676pt too high) detected at line 1603
+ []
+
+[92] (./bookdown-demo.bbl [93] [94
+
+])
+
+Package natbib Warning: There were undefined citations.
+
+[95] (./bookdown-demo.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
@@ -1544,11 +1536,11 @@ L3 programming layer <2025-10-24>
  ) 
 Here is how much of TeX's memory you used:
  20771 strings out of 468219
- 399029 string characters out of 5437898
- 944802 words of memory out of 5000000
+ 399069 string characters out of 5437898
+ 943930 words of memory out of 5000000
  49107 multiletter control sequences out of 15000+600000
  634204 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  90i,8n,114p,1205b,539s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on bookdown-demo.pdf (99 pages).
+Output written on bookdown-demo.pdf (95 pages).

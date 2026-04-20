@@ -24,7 +24,7 @@ Your PAMGuard window should now look like this:
 
 Now you are ready to configure the ROCCA module. Go to the menu bar and select Settings > Rocca parameters. The following GUI will appear:
 
-```{r echo=FALSE, fig.cap='Rocca Parameters Box', fig.align='center',out.width="100%"}
+```{r echo=FALSE, fig.cap='Rocca Parameters Box', fig.align='center',out.width="50%"}
   knitr::include_graphics("images/ROCCA/ROCCAParameters.png") 
 ```
 
@@ -32,7 +32,7 @@ Select ‘Use FFT source’. The FFT data source should be ‘FFT (Spectrogram) 
 
 In the Contours/Classifier tab of that same window, load the whistle classifier (.model) file that you want to use by pressing the Select Classifier button. For this project, load ‘TropPac.model’ in the whistle classifier space. This is the whistle classifier for species in the tropical Pacific Ocean. Don’t select a click classifier or an encounter classifier – we are just looking at whistles in this project.
 
-```{r echo=FALSE, fig.cap='Contours/Classifier Tab', fig.align='center', out.width="100%"}
+```{r echo=FALSE, fig.cap='Contours/Classifier Tab', fig.align='center', out.width="50%"}
   knitr::include_graphics("images/ROCCA/ContoursClassifier.png") 
 ```
 
@@ -55,7 +55,7 @@ ROCCA’s whistle/click/context classifiers. They calculate paramters such as th
 
 In the output tab, choose the directory that you want ROCCA’s output to be saved in (make a ROCCA_output folder):
 
-```{r echo=FALSE, fig.cap='Output Tab', fig.align='center', out.width="100%"}
+```{r echo=FALSE, fig.cap='Output Tab', fig.align='center', out.width="50%"}
   knitr::include_graphics("images/ROCCA/OutputTab.png") 
 ```
 
@@ -78,7 +78,7 @@ You can change the RoccaContourStats and SchoolStats filenames in this window if
 **Filename Template tab** - Use %f_ROCCA
 %f – is the name of the wav file that you are analysing
 
-```{r echo=FALSE, fig.cap='Filename Template Tab', fig.align='center', out.width="100%"}
+```{r echo=FALSE, fig.cap='Filename Template Tab', fig.align='center', out.width="50%"}
   knitr::include_graphics("images/ROCCA/FilenameTemplate.png") 
 ```
 
@@ -97,7 +97,7 @@ Press the ‘save encounter’ button OFTEN (at least every time you finish anal
 like this:
 
 
-```{r echo=FALSE, fig.cap='PAMGuard Window', fig.align='center', out.width="100%"}
+```{r echo=FALSE, fig.cap='PAMGuard Window', fig.align='center', out.width="50%"}
   knitr::include_graphics("images/ROCCA/PAMGuardSetUp.png") 
 ```
 

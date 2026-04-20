@@ -80,7 +80,7 @@ For a more detailed explanation see ROCCA (\@ref(rocca))
   knitr::include_graphics("images/PAMGuard/SightingStats.png") 
 ```
 
-	ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
+ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
 
 2. Go to setting -> sound acquisition. 
 
@@ -96,7 +96,7 @@ For a more detailed explanation see ROCCA (\@ref(rocca))
   knitr::include_graphics("images/PAMGuard/RedCircle.png") 
 ```
 
-	Click this and the spectrogram will load. 
+Click this and the spectrogram will load. 
 
 5. To make a new encounter click “New Encounter” and input the Encounter folder name which contains all the ~1min wav files.	Hit Okay. The encounter name will now appear under “Encounter Number” in the top left.
 
@@ -111,7 +111,7 @@ For a more detailed explanation see ROCCA (\@ref(rocca))
   knitr::include_graphics("images/PAMGuard/Amplitude.png") 
 ```
 
-	To see the effect, press the red circle again. You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
+To see the effect, press the red circle again. You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter. 
 
 ```{r echo=FALSE, fig.cap='Scrolling Encounter Numbers', fig.align='center', out.height="25%", out.width="25%"}
   knitr::include_graphics("images/PAMGuard/EncounterNumberBox.png") 
@@ -301,7 +301,7 @@ Once all of this is down you can then click ‘flag as complete’ near the top 
 
 
 
-**This page was adapted from a handbook written by Emily McCloskey and Rosie _______: egm25@st-andrews.ac.uk, ____@st-andrews.ac.uk**
+**This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader and a tutorial by Dr Julie Oswald: egm25@st-andrews.ac.uk, crdd@st-andrews.ac.uk, jno@st-andrews.ac.uk**
 
 
 
