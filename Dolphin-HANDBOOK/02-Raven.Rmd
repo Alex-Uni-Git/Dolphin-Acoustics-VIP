@@ -99,7 +99,7 @@ Identifying harmonics:
 
 - Sometimes the start of the whistle is captured in the harmonic but not the end. It is uncommon for only the end of the whistle to be captured in a harmonic.  
 
-```{r echo=FALSE, fig.cap='Click and drag to draw a box round a whistle', fig.align='center'}
+```{r echo=FALSE, fig.cap='Whistles with Harmonics', fig.align='center'}
   knitr::include_graphics("images/Raven/Harmonics.png") 
 ```
 
@@ -109,7 +109,7 @@ Identifying harmonics:
 
 What is not a harmonic: 
 
-```{r echo=FALSE, fig.cap='Click and drag to draw a box round a whistle', fig.align='center'}
+```{r echo=FALSE, fig.cap='Two close but Separate Whistles', fig.align='center'}
   knitr::include_graphics("images/Raven/NotHarmonic.png") 
 ```
 

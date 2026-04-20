@@ -1,0 +1,1760 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{book}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[]{natbib}
+\bibliographystyle{apalike}
+\usepackage{booktabs}
+\usepackage{amsthm}
+\makeatletter
+\def\thm@space@setup{%
+  \thm@preskip=8pt plus 2pt minus 4pt
+  \thm@postskip=\thm@preskip
+}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Dolphin Acoustics at the Interface of Biology and Computer Science},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Dolphin Acoustics at the Interface of Biology and Computer Science}
+\author{}
+\date{\vspace{-2.5em}2026-04-20}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{1}
+\tableofcontents
+}
+\chapter*{}\label{section}
+\addcontentsline{toc}{chapter}{}
+
+\includegraphics[width=0.75\linewidth,height=0.75\textheight]{images/DolphinLogo}
+
+\section*{Handbook Description}\label{handbook-description}
+\addcontentsline{toc}{section}{Handbook Description}
+
+Write one of these Alex
+
+\chapter{OCEAN}\label{ocean}
+
+\begin{flushleft}\includegraphics[width=0.75\linewidth,height=0.75\textheight]{images/OCEAN/OCEAN} \end{flushleft}
+
+OCEAN is a data management software with a primary function to facilitate the storage of passive acoustic audio recordings and their metadata.
+
+\section{Encounters}\label{encounters}
+
+The Encounters page is accessed via the respective button on the Navigation Bar --. This page contains a tabular view on all encounters -- in OCEAN's database. Encounters are ordered by their created or last updated date and time.
+
+Encounters can be filtered using the text input box at the top of the page. The filter works by comparing any text input against the Name, Location, Species, and Cruise columns from the table. It is not case sensitive, and a blank input removes all filters.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/OCEAN/Encounters} 
+
+}
+
+\caption{Encounters Page on OCEAN}\label{fig:unnamed-chunk-4}
+\end{figure}
+
+\section{Recordings}\label{recordings}
+
+As recordings are attributed to an encounter, they can the found in the respective Encounter page.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/OCEAN/RespectiveEncounter} 
+
+}
+
+\caption{Page for a Specific Encounter}\label{fig:unnamed-chunk-5}
+\end{figure}
+
+If the Encounter has no recordings, a message is displayed to the user. Otherwise, a tabular view of all the Encounter's recordings is spread over two tables: those assigned to the user, and those not. WARNING: users are advised only to access recordings assigned to them, unless otherwise instructed by administrators.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/OCEAN/Recordings} 
+
+}
+
+\caption{Recordings}\label{fig:unnamed-chunk-6}
+\end{figure}
+
+A copy of the Recording File can be accessed via the Download button found in each row of both tables. If there is no Recording File for a particular Recording, the option to download the file is removed. In the event of seeing a missing Recording File, contact a database administrator to ensure no errors have been made. A recording can be accessed using the View Selections button found in the final column of the table.
+
+\section{Viewing a Recording}\label{viewing-a-recording}
+
+A Recording contains information about selections and contours, as well as other metadata fields such as a status, the start date, and a notes field. The Flag as Complete button is used to change the Assignment Status from In Progress to Awaiting Review (where a database administrator must then confirm all tasks have been completed properly). This button should only be pressed once all the actions below have been completed.
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/OCEAN/RecordingSummary} 
+
+}
+
+\caption{Recording Summary}\label{fig:unnamed-chunk-7}
+\end{figure}
+
+The remainder of the page shows an option to add selections, add contours, and manage a selection table.
+
+\section{Selections and Contours}\label{selections-and-contours}
+
+At the bottom of the page is a table containing information on all selections and contours pertaining to the Recording. The table contains the following data:
+
+\begin{itemize}
+\tightlist
+\item
+  A View button to see each selection in more detail
+\item
+  A column containing each selection number and a file download button to download each selection file
+\item
+  A column containing an annotation for each selection (automatically inserted on the provision of a selection table)
+\item
+  A column containing a download and delete link for a contour file, or blank if no contour file has been provided
+\item
+  A confirmation column where if a disrepancy exists between the existence of a contour file and that Selection's annotation, it can be confirmed as accurate
+\end{itemize}
+
+Using the checkboxes provided in the first column, any number of existing selection records can be deleted. This will delete all contents of the Selection, including information from the Selection Table, the Selection File, the Contour File (and all accompanying calculations), and the CTR File. A checkbox is provided in the header row to select all records in the table.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/OCEAN/Selections} 
+
+}
+
+\caption{Selection Record}\label{fig:unnamed-chunk-8}
+\end{figure}
+
+\section{View All Assignments}\label{view-all-assignments}
+
+All recordings currently assigned to you are found in the Home page. The recordings can be accessed through the hyperlink on the recording start date.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/OCEAN/Assignments} 
+
+}
+
+\caption{Current Assignments}\label{fig:unnamed-chunk-9}
+\end{figure}
+
+\textbf{This page was adapted from the OCEAN wiki written by James Sullivan: \href{mailto:js521@st-andrews.ac.uk}{\nolinkurl{js521@st-andrews.ac.uk}}}. If you would like more information about OCEAN and how it works you can access the OCEAN Github page here:
+
+\url{https://eur01.safelinks.protection.outlook.com/?url=https\%3A\%2F\%2Fgithub.com\%2Fdolphin-acoustics-vip\%2Fdatabase-management-system\%2Fwiki&data=05\%7C02\%7Cehb8\%40st-andrews.ac.uk\%7Cb6275bbd9a654a34e8de08de75f3d60e\%7Cf85626cb0da849d3aa5864ef678ef01a\%7C0\%7C0\%7C639077887274653204\%7CUnknown\%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ\%3D\%3D\%7C0\%7C\%7C\%7C&sdata=2JD7UI6zZ\%2F9ZdmCWG9dNH6U09I\%2FGjav5khlEczC3qm8\%3D&reserved=0}
+
+\chapter{Raven}\label{raven}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/RAVENLITE} 
+
+}
+
+\caption{Raven Lite 2}\label{fig:unnamed-chunk-10}
+\end{figure}
+
+RavenLite is free software developed by The Cornell Lab Center for Conservation Bioacoustics. It allows sound recordings to be displayed as spectrograms and waveforms and is also able to record and recognise sounds \citep{Charifetal2010}. For this project we used RavenLite to visualize acoustic recordings as spectrograms, before selecting whistles and extracting these as smaller acoustic clips to be analysed in PAMGuard (see \ref{pamguard}).
+
+\section{Installing and Launching Raven}\label{installing-and-launching-raven}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  To access the RavenLite program go to the following link
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \url{http://ravensoundsoftware.com/raven-pricing/\#raven-lite-license}
+  \end{itemize}
+\item
+  Follow the instructions on the screen. The site will ask you to `purchase' the program, however it will not ask you for any payment information as RavenLite is free.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The free license login will be sent to the email address with which you `purchased' the program.
+  \end{itemize}
+\item
+  Once the program has been downloaded, install it and follow the instructions on screen.
+\item
+  Log in with the details you were given.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The window should look like this:
+  \end{itemize}
+\end{enumerate}
+
+\hfill\break
+
+\begin{figure}
+
+{\centering \includegraphics[width=8.67in]{images/Raven/RavenHome} 
+
+}
+
+\caption{Raven Lite Interface}\label{fig:unnamed-chunk-11}
+\end{figure}
+
+\section{Analysing for .wav Files that Have Multiple Channels}\label{analysing-for-.wav-files-that-have-multiple-channels}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  File -\textgreater{} open Sound files
+\item
+  First open the multiple channel wav file:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Choose the wav file you would like to open.
+  \item
+    Take note of the sampling rate.
+  \item
+    Click open and ignore the pop-up box.
+  \item
+    Click OK
+  \end{itemize}
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/OpenedRavenFile} 
+
+}
+
+\caption{Spectogram and Waveforms for All 6 Channels will Open}\label{fig:unnamed-chunk-12}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  Untick the waveform option on the left-hand side of the screen.
+\item
+  Change the y-axis to 20kHz and x-axis to show 10 seconds by using the zoom buttons on the right bottom corners of the spectrogram view.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Alternatively, right click on the x-axis and click on `Configure View Axes\ldots{}'
+
+    \begin{itemize}
+    \tightlist
+    \item
+      For Time change the `Scale' to 10.000 seconds/Line
+    \item
+      For Frequency change the `Scale' to 20000.0 Hertz/Line
+    \end{itemize}
+  \item
+    Keep position as 0 for both time and frequency
+  \end{itemize}
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=6.62in]{images/Raven/ConfigureViewAxes} 
+
+}
+
+\caption{Box that Appears When Configure View Axes}\label{fig:unnamed-chunk-13}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\tightlist
+\item
+  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/6Channels} 
+
+}
+
+\caption{6 Hydrophone Channels Once Variables Adjusted}\label{fig:unnamed-chunk-14}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\tightlist
+\item
+  Pick the best hydrophone channel spectrogram (the one with the clearest whistles).
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Look for the channel with the least background noise and the clearest whistles.
+  \item
+    Channel 1 will have been closest to the ship and Channel 6 (or the last channel) will have been the furthest from the ship.
+  \item
+    Once you have picked the best channel -- deselect all other channels in the left-hand panel.
+  \end{itemize}
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/BestChannel} 
+
+}
+
+\caption{Example of a Clear Channel}\label{fig:unnamed-chunk-15}
+\end{figure}
+
+\section{Selecting Whistles}\label{selecting-whistles}
+
+You should now have a single channel open in raven.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Change the FFT to an FFT size with which the whistles are the most clearly visible on the spectrogram, attempt 512 for lower sample rates or 4096 for higher sample rates. 8192 fft seems to be the best for the Pseudorca Hawaii dataset.
+\item
+  Alter the brightness and contrast to your preferred level using the slider bars along the top of the window.
+\item
+  Go through the file and select the whistles, remembering to make sure all selections are longer than 1 second as PAMGuard needs the clips to be longer than 1 second to load them.
+\end{enumerate}
+
+\section{Important Information for Whistle Selections}\label{important-information-for-whistle-selections}
+
+Whistles must be longer than 100 milliseconds, you can check this by looking at the duration. Any tonal sound that is shorter than 100ms is considered to be a chirp, not a whistle, and should not be annotated.
+
+For whistles with gaps present check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and use these parameters:
+
+\begin{itemize}
+\tightlist
+\item
+  \(<\) 20 milliseconds we count this as one whistle
+\item
+  \(>\) 20 milliseconds we count this as two whistles
+\end{itemize}
+
+For whistles with steps (sudden jumps in frequency) present we will use these parameters:
+
+\begin{itemize}
+\tightlist
+\item
+  Max time between steps is 20 milliseconds (same as gap duration)
+\item
+  Max overlap between steps is 10 milliseconds{[}EM2.1{]}
+\end{itemize}
+
+\begin{figure}
+
+{\centering \includegraphics[width=4.47in]{images/Raven/BoxedWhistle} 
+
+}
+
+\caption{Click and drag to draw a box round a whistle}\label{fig:unnamed-chunk-16}
+\end{figure}
+
+\textbf{Odontocete whistles have a fundamental frequency} -- this is the whistle that we are interested in. When harmonics are present, the fundament frequency is the lowest frequency contour of the set (it is not always the loudest one) \citep{ErbeWei2025}. \textbf{A harmonic is an overtone above the whistle's fundamental frequency.} When selecting whistles, avoid counting harmonics as separate whistles, \textbf{select only the fundamental whistle.}
+
+Identifying harmonics:
+
+\begin{itemize}
+\item
+  Harmonics occur at integer multiples all the way along the fundamental contour (e.g.~double the starting frequency)
+\item
+  Whistles can have one harmonic or more than one harmonic
+\item
+  Harmonics have a similar shape to the fundamental contour, although the slope of the harmonics gets steeper because they are integer multiples of the fundamental, and often the harmonics are shorter than the fundamental
+\item
+  Sometimes the start of the whistle is captured in the harmonic but not the end. It is uncommon for only the end of the whistle to be captured in a harmonic.
+\end{itemize}
+
+\begin{figure}
+
+{\centering \includegraphics[width=7.99in]{images/Raven/Harmonics} 
+
+}
+
+\caption{Whistles with Harmonics}\label{fig:unnamed-chunk-17}
+\end{figure}
+
+\begin{itemize}
+\item
+  Left -- fundamental whistle frequency starts at 4.3kHz, harmonic 1 whistle frequency starts at 8.6kHz
+\item
+  Right - fundamental whistle frequency starts at 4.1kHz, harmonic 1 whistle frequency starts at 8.2kHz
+\end{itemize}
+
+What is not a harmonic:
+
+\begin{figure}
+
+{\centering \includegraphics[width=5.18in]{images/Raven/NotHarmonic} 
+
+}
+
+\caption{Two close but Separate Whistles}\label{fig:unnamed-chunk-18}
+\end{figure}
+
+\begin{itemize}
+\tightlist
+\item
+  While the whistles here have similar shapes, they should be treated as two separate whistles as the top whistle starting frequency does not start at a multiple of the bottom whistle.
+\end{itemize}
+
+\section{Labelling Whistles}\label{labelling-whistles}
+
+For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending on how likely you think it is that this whistle can be measured in PAMGuard.
+
+\begin{figure}
+
+{\centering \includegraphics[width=5.69in]{images/Raven/AnnotationBox} 
+
+}
+
+\caption{Enter Y, N, M into the Annotation Box}\label{fig:unnamed-chunk-19}
+\end{figure}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Annotation}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Description}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Y - YES & A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. \\
+N - NO & Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. \\
+M - MAYBE & Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard \\
+\end{longtable}
+
+\begin{figure}
+
+{\centering \includegraphics[width=6.67in]{images/Raven/RavenYES} 
+
+}
+
+\caption{Y - A Very Clear Whistle}\label{fig:unnamed-chunk-20}
+\end{figure}
+
+\begin{figure}
+
+{\centering \includegraphics[width=7.32in]{images/Raven/RavenNO} 
+
+}
+
+\caption{N - Whistle Cut Off at Beginning}\label{fig:unnamed-chunk-21}
+\end{figure}
+
+\begin{figure}
+
+{\centering \includegraphics[width=8.19in]{images/Raven/RavenMAYBE} 
+
+}
+
+\caption{M - Whistle is Unclear}\label{fig:unnamed-chunk-22}
+\end{figure}
+
+Scrolling down from the spectrogram, you can find a table of all your current boxed whistles, you can use this to duration of a whistle, an see/change your annotation.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/WhistleTable} 
+
+}
+
+\caption{Example of Boxed Whistles}\label{fig:unnamed-chunk-23}
+\end{figure}
+
+\section{Saving Whistles}\label{saving-whistles}
+
+Go to File and click `Save Selection Table `Table 1' As\ldots'
+
+Firstly, change the location the clips will save to by changing the directory. I suggest saving it to a folder in your documents or desktop for your VIP data. It is best to create a subfolder for Raven output, and by encounter and recording
+
+\begin{table}
+
+\caption{\label{tab:code-tab}Key to recording format codes}
+\centering
+\begin{tabular}[t]{ll}
+\toprule
+code & key\\
+\midrule
+\$<\$yy\$>\$ & year\\
+\$<\$ll\$>\$ & month\\
+\$<\$dd\$>\$ & day\\
+\$<\$hh\$>\$ & hour\\
+\$<\$mm\$>\$ & minute\\
+\addlinespace
+\$<\$ss\$>\$ & second\\
+\$<\$ss.ss\$>\$ & seconds.milliseconds\\
+ch\$<\$cc\$>\$ & channel<character>\\
+sel.\$<\$ii\$>\$ & selection.number\\
+\$<\$a\$>\$ & annotation\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Using Recordings from OCEAN}\label{using-recordings-from-ocean}
+
+The format will be `ocean recording name'.Table.1.selections.txt The format should be changed to for example: `Rec-Pseudorca\_craissidens-Hawaii-Sette\_AC\_338-20171008T213043\_Table\_1\_selections.txt' Change the full stops to underscores for all apart from the last one.
+
+\subsection{Recordings NOT from OCEAN}\label{recordings-not-from-ocean}
+
+Change the format to \(<\)yy\(>\)\(<\)ll\(>\)\(<\)dd\(>\)\_\(<\)hh\(>\)\(<\)mm\(>\)\(<\)ss\(>\)\_Table\_1\_selections.txt (see \ref{tab:code-tab}))
+
+Fill in the date and time from the name of the wav file you are analysing - For example: `20170912\_170751\_Table\_1\_selections.txt'
+
+Next go to file and click `Save All Selections in Current Table As'. A dialog box will appear.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/SaveSelectionsAs} 
+
+}
+
+\caption{Save All Seelctions Dialog Box}\label{fig:unnamed-chunk-25}
+\end{figure}
+
+For file format setting:
+
+\begin{itemize}
+\item
+  Keep file format as WAVE
+\item
+  Keep sample size as 16 bits
+\item
+  For channels to save - click `Channels Containing Selection'
+
+  \begin{itemize}
+  \tightlist
+  \item
+    This is very important!
+  \end{itemize}
+\item
+  Go to the tab labelled ``File Names''.
+\item
+  Again, change the location the clips will save to by changing the directory. I suggest saving it to the same folder in your documents or desktop for your VIP data. It is probably best to create a subfolder for Raven output, and by encounter and recording for selections.
+\item
+  Then change the names of the clips (in Sound Files) created by changing the sound file
+\item
+  Remove all the full stops as PAMGuard does not accept them. Change to underscores (\_).
+\item
+  The default settings for sound files is `sel.\(<\)ii\(>\).ch\(<\)cc\(>\).\(<\)yy\(>\)\(<\)ll\(>\)\(<\)dd\(>\).\(<\)hh\(>\)\(<\)mm\(>\)\(<\)ss.ss\(>\).\(<\)a\(>\).wav'
+\item
+  Change the format to \(<\)yy\(>\)\(<\)ll\(>\)\(<\)dd\(>\)\_\(<\)hh\(>\)\(<\)mm\(>\)\(<\)ss\(>\)\emph{sel}\(<\)ii\(>\).wav
+\item
+  The `\(<>\)' are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for `\(<\)ii\(>\)'
+\item
+  Then change for the date and time of the recording you are analysing; for example: 20170912\_170751\_sel\_\(<\)ii\(>\).wav
+\end{itemize}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Raven/ChangedFileName} 
+
+}
+
+\caption{Example of a Dialog Box once Names Changed}\label{fig:unnamed-chunk-26}
+\end{figure}
+
+\begin{itemize}
+\tightlist
+\item
+  Save this preset to your designated folder so you can use this format repeatedly
+\item
+  Leave \(<\)ii\(>\) as this, raven will save each selection number for each file
+\item
+  PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops.
+\end{itemize}
+
+IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/Raven/ErrorRaven} 
+
+}
+
+\caption{Directory Name Error}\label{fig:unnamed-chunk-27}
+\end{figure}
+
+\begin{itemize}
+\tightlist
+\item
+  Make a folder in the C: background of your computer (label something like `Raven drop-box')
+\item
+  Save raven selection clips to this new folder
+\item
+  You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.
+\end{itemize}
+
+\textbf{This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader: \href{mailto:egm25@st-andrews.ac.uk}{\nolinkurl{egm25@st-andrews.ac.uk}}, \href{mailto:crdd@st-andrews.ac.uk}{\nolinkurl{crdd@st-andrews.ac.uk}}}
+
+\chapter{PAMGuard}\label{pamguard}
+
+\begin{center}\includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/PAMGuard_icon_fullname} \end{center}
+
+PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution \citep{Gillespieetal2008}. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species \citep{JOswaldOswald2013}.
+
+\section{Installation and First Opening}\label{installation-and-first-opening}
+
+Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard version 2.02.15 (Mac) from the PAMGuard website. Download the ROCCA\_Tutorial.psf and the TropPac.model from the VIP Dolphin Acoustics Moodle page.
+
+PAMGuard version 2.02.17: \url{https://www.pamguard.org/releases/V2_02_17.html}
+PAMGuard version 2.02.15: \url{https://www.pamguard.org/releases/V2_02_15.html}
+
+When Pamguard is opened this box will pop up:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/PAMGuard/PAMGuardOpeningBox} 
+
+}
+
+\caption{This Box will Appear on First Time Opening PAMGuard}\label{fig:unnamed-chunk-29}
+\end{figure}
+
+Click Browse/Create new and load the ROCCA\_Tutorial.psf configuration file from where it is saved on your computer. This will set up the ROCCA classifier, the spectrogram and user display.
+
+The main PAMGuard window will now open with an empty spectrogram.
+
+\section{Setting the Configuration}\label{setting-the-configuration}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Go to settings -\textgreater{} ROCCA parameters. A window will open with various tabs at the top.
+\item
+  Go to the Contour/Classifier tab and click the select whistle classifier and load the TropPac.model that was downloaded earlier. Do not alter any of the other settings in this tab.
+\item
+  Go to the Filename Template and change the file name to: ``species\_\%f\_\%n\_location''
+\item
+  Go to the Output tab and set the output directory to where you would like the encounter stats and the contour stats file to save. I recommend you make a separate folder called `PAMGuard output' within your VIP folder, for each encounter.
+\item
+  Go to the Source Data table and check that the Use FFT Source is clicked and nothing else is.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/PAMGuard/RoccaParameters} 
+
+}
+
+\caption{Source Data Tables}\label{fig:unnamed-chunk-31}
+\end{figure}
+
+Once all the above steps are followed, click ok.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\item
+  Go to settings -\textgreater{} FFT (spectrogram) Engine settings
+  Alter the FFT length (to 4096 for Hawaii Pseudorca, to 1024 for Spinner Dolphins). Check that the FFT hop is set correctly (to 2048 Hawaii Pseudorca, to 512 for Spinner Dolphins). Hop size is always 50\% of the fft length)
+  Click okay. To check FFT is set correctly, check the blue bar above the spectrogram marked ``Spectrogram Display:''
+\item
+  Now right click on the spectrogram window and click ``settings'':
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/PAMGuard/SpectrogramDisplay} 
+
+}
+
+\caption{Spectrogram settings}\label{fig:unnamed-chunk-32}
+\end{figure}
+
+Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\tightlist
+\item
+  Go to the Mark Observers tab and make sure that the \textbf{ROCCA box is selected} then click OK - \textbf{this is very important. If you do not do this, ROCCA will not trace whistles.}
+\end{enumerate}
+
+PAMGuard is now ready to measure and capture whistles, this process will only need to be done once and all these setting should remain in place when you next open PAMGuard. Go to File and select \textbf{`Save Configuration'} which will save ROCCA\_tutorial as a .psfx file. Now when you next open PAMGuard the configuration file will be \textbf{ROCCA\_tutorial.psfx}.
+
+For a more detailed explanation see ROCCA (\ref{rocca})
+
+\section{Measuring Whistles}\label{measuring-whistles}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open PAMGuard. Click ok when the recent configuration box pops up. If you have already been measuring to this file location, when the main window opens the box below will appear.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/PAMGuard/SightingStats} 
+
+}
+
+\caption{Box when resuming file}\label{fig:unnamed-chunk-33}
+\end{figure}
+
+ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  Go to setting -\textgreater{} sound acquisition.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/AudioDataAquisition} 
+
+}
+
+\caption{Sound Aquisition}\label{fig:unnamed-chunk-34}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\item
+  Go to select sound file -\textgreater{} select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. Do not change any other settings. Click Okay.
+\item
+  Now at the top left corner there is a red circle.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/PAMGuard/RedCircle} 
+
+}
+
+\caption{Red circle}\label{fig:unnamed-chunk-35}
+\end{figure}
+
+Click this and the spectrogram will load.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\tightlist
+\item
+  To make a new encounter click ``New Encounter'' and input the Encounter folder name which contains all the \textasciitilde1min wav files. Hit Okay. The encounter name will now appear under ``Encounter Number'' in the top left.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/EncounterNumber} 
+
+}
+
+\caption{Encounter Number}\label{fig:unnamed-chunk-36}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\tightlist
+\item
+  To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/PAMGuard/Amplitude} 
+
+}
+
+\caption{Amplitude Sliding Bar}\label{fig:unnamed-chunk-37}
+\end{figure}
+
+To see the effect, press the red circle again. You can scroll through encounters using the buttons under the encounter name window. This is useful if you somehow end up in the wrong encounter.
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/PAMGuard/EncounterNumberBox} 
+
+}
+
+\caption{Scrolling Encounter Numbers}\label{fig:unnamed-chunk-38}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\item
+  PAMGuard will automatically rename the spectrogram was ``AutoEvent \#'' when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened.
+\item
+  Identify the whistle visually. Draw a red box around the whistle you would like to measure, and the following box will open as a separate window. It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/SeparateWindow} 
+
+}
+
+\caption{Boxed Whistle}\label{fig:unnamed-chunk-39}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\tightlist
+\item
+  Alter the zoom of the window using the magnifying glasses at the top left of the window. Alter the brightness and contrast using the 4 buttons after the reset button to see the whistle clearly.
+\end{enumerate}
+
+\textbf{IMPORTANT REMINDER FOR WHISTLE TRACING:}
+
+\begin{itemize}
+\tightlist
+\item
+  Whistles must be longer than 100 milliseconds, you can check this by looking at the duration.
+\item
+  For whistles with gaps present you need to check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and follow these rules:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \$\textless\$20 milliseconds we count this as one whistle
+  \item
+    \$\textgreater\$20 milliseconds we count this as two whistles
+  \end{itemize}
+\item
+  For whistles with steps (sudden jumps in frequency) present we will use these rules:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Max time between steps is 20 milliseconds (same as gap duration)
+  \item
+    Max overlap between steps is 10 milliseconds. If the overlap is greater than this, the two contours should be considered separate whistles.
+  \end{itemize}
+\item
+  If the whistle is determined to be measurable:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    It is measurable if it has a clear beginning and ending, and the contour of the whistle is clear.
+  \end{itemize}
+\end{itemize}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/MeasureableWhistle} 
+
+}
+
+\caption{Measureable Whistle}\label{fig:unnamed-chunk-40}
+\end{figure}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/UnmeasurableWhistle} 
+
+}
+
+\caption{Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.}\label{fig:unnamed-chunk-41}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{8}
+\item
+  If the whistle is determined to be measurable click ``Select Contour Start'' and click on the spectrogram where the whistle begins. The ``Select Contour End'' will automatically light up and click on the spectrogram where the whistle ends. Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing.
+\item
+  Click on the ``Pick Points'' button and then go along the whistle clicking points at intervals to trace the contour. Click pick points again and a contour will show up joining the points together.
+\item
+  Click classify and ROCCA will predict what cetacean species the whistle comes from (a full list of the species ROCCA identifies can be found in the ROCCA handbook on the moodle page).
+\item
+  To save the contour click ``Save as encounter''. For each whistle contour that is saved, a line will be added to the contour stats file in your ROCCA output folder and a .csv file will also be created for each contour. The encounter stats file in the ROCCA output folders keeps track of how each encounter is classified by ROCCA. As you trace the whistles in an encounter in ROCCA, the output files (i.e., contourstats, encounter stats, .csv files and wav files) need to stay in the same ROCCA output folder and shouldn't be separated by each selection{[}JO7.1{]} as this creates a new contour file for each individual contour instead of creating one big file for the whole encounter.
+\item
+  When you finish tracing whistles in one encounter click ``Save Encounter \ldots{}''. Do this when you finish tracing any whistles and you are stopping for any length of time, especially when you are closing PAMGuard or your laptop. It is good practice to click ``Save Encounter \ldots{}'' as often as possible to make sure it is always saved.
+\end{enumerate}
+
+\textbf{Important note} -- never close the spectrogram window in PAMGuard -- by clicking the cross! Always keep this open!
+
+\subsection{A Closer Look at the Encounter Window}\label{a-closer-look-at-the-encounter-window}
+
+\begin{figure}
+\includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/EncounterWindow} \caption{Measureable Whistle}\label{fig:unnamed-chunk-42}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  \textbf{Window Title:} displays the current whistle number. It says `Encounter 3', but it really means `Whistle 3'
+\item
+  \textbf{Zoom In/Out/Reset:} changes the zoom level of the spectrogram. The spectrogram will fill the window if you zoom in on it.
+\item
+  \textbf{Increase/Decrease Brightness:} modifies the brightness of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+\item
+  \textbf{Increase/Decrease Contrast:} modifies the contrast of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+\item
+  \textbf{Noise Sensitivity spinner:} modifies the noise sensitivity parameter used for contour extraction (see below for details on this).
+\item
+  \textbf{Select Contour Start/Contour End:} allows user to reselect the starting or ending point of the whistle. Upon selection, the contour will be recalculated automatically.
+\item
+  \textbf{Turn Contour Off:} toggle the contour display on and off.
+\item
+  \textbf{Pick points:} allows the user to trace the whistle contour using the mouse instead of relying on ROCCA's contour extraction algorithm. This is often the easiest way to get a good contour extraction.
+\item
+  \textbf{Highpass/Lowpass/Reset filters:} limits the contour extraction algorithm to only function within a specific frequency band. \textbf{Lowpass filter:} omits everything above that frequency. \textbf{Highpass filter:} omits everything below that frequency. Specify a filter by either typing in the desired frequency and hitting , or hitting the button and clicking on the desired frequency in the spectrogram. The contour is automatically recalculated when these values are modified, and the spectrogram display is updated. Reset the filters by clicking the button. Note that any contour points that have been manually moved will not be changed. Note also that the spectrogram display is not affected by the filters, only the contour extraction.
+\item
+  \textbf{Undo Last Move:} return the last contour point that was moved manually to its previous location.
+\item
+  \textbf{Recalc Contour:} recalculate the contour after manually moving one or more contour points to new
+  positions.
+\item
+  \textbf{Reset Contour:} unlock all manually moved contour points.
+\item
+  \textbf{Classify/Reclassify}: classify the currently-extracted contour. The classification is displayed to the left of the button (where it currently says `Not Classified').
+\item
+  \textbf{Save as encounter:} save the whistle wav file, contour points, and contour parameters to the directory specified in the Rocca Parameters window. The spectrogram window is then closed and you are returned to the main PAMGuard display. Classification results are added to the ROCCA Sidebar.
+\item
+  \textbf{Save WAV discard class:} save the whistle wav file to the directory specified in the ROCCA Parameters window using the current detection (whistle) number (shown in the window title bar). This option is useful if the user wishes to classify the whistle later.
+\item
+  \textbf{Discard and Exit:} discard the current whistle, close the spectrogram popup window and return to the main PAMGuard display. No output files are saved for that whistle.
+\item
+  \textbf{Save as diff encounter:} save the whistle wav file, contour points, and contour parameters to the directory specified in the ROCCA Parameters window, but first query the user as to which encounter number to use. Close the spectrogram popup window and return to the main PAMGuard display. Classification results will be added to the ROCCA Sidebar. This option lets you save everything as a different encounter number if you forgot to enter the correct encounter number in the main PAMGuard window.
+\end{enumerate}
+
+\section{Uploading Data to OCEAN}\label{uploading-data-to-ocean}
+
+A good organizational system is vital to this project as it is important to know exactly where each part of your analysis is saved.
+
+For this module you will want to create a `VIP Dolphin Acoustics' folder in your Documents or on your Desktop, whatever suits you best. Within this folder make a subfolder for each encounter you analyse. Within each encounter folder you will need a series of subfolders for each group of data produced.
+
+For Raven output: Firstly, make a folder for `selection tables', this is where you will save all raven selection tables. Then make another folder labelled `Raven selections', this is where you will save all Raven selections. Within this same folder make a subfolder for each 1-minute file as this will help later when uploading files to OCEAN.
+
+For PAMGuard output: Firstly, you will have made a folder for the ROCCA output to be saved, name this folder `PAMGuard output'. In this folder for each ENCOUNTER there will be a csv and wav file for each selection you have traced, a ROCCA contour stats file and an encounter stats file.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/EncounterFolder} 
+
+}
+
+\caption{PAMGuard Output}\label{fig:unnamed-chunk-43}
+\end{figure}
+
+Firstly, you will go back to the recording that you were assigned and have been working with and click on the view selections.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/OCEANSelections} 
+
+}
+
+\caption{PAMGuard Output}\label{fig:unnamed-chunk-44}
+\end{figure}
+
+This will then take you to this window, scroll down to see the below.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/SelectionsPage} 
+
+}
+
+\caption{Selections Window}\label{fig:unnamed-chunk-45}
+\end{figure}
+
+You will upload selections or the selection table first, the order of this does not matter, but one of these must be uploaded before contours can be uploaded.
+
+To upload the selection table click choose file under the selection table button. And then navigate to your selection table folder and select the correct selection table. Once this selected it will appear int the choose file selection, as shown below.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/UploadedSelections} 
+
+}
+
+\caption{Uploaded Selections}\label{fig:unnamed-chunk-46}
+\end{figure}
+
+Next, we will upload selections. Click the `add selections' button and then it will allow you to choose which files to upload.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/AddSelections} 
+
+}
+
+\caption{Add Selections}\label{fig:unnamed-chunk-47}
+\end{figure}
+
+Select all files like so:
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/SelectFiles} 
+
+}
+
+\caption{Select All Files}\label{fig:unnamed-chunk-48}
+\end{figure}
+
+This will then appear as so, make sure there are no warnings in red, and there is a text that says `all entries are valid' in green. Also, double check that all selection numbers match with the filename. If all of these are correct select `upload'.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/CheckWarnings} 
+
+}
+
+\caption{Check Warnings}\label{fig:unnamed-chunk-49}
+\end{figure}
+
+These selections should then appear like so:
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/UploadedPAMGuard} 
+
+}
+
+\caption{Uploaded Selections}\label{fig:unnamed-chunk-50}
+\end{figure}
+
+Make sure to not flag the encounter as complete until all contours are uploaded.
+
+These next steps are how you then upload pamguard contours (csvs). Follow the same steps as uploading selections. Once they are uploaded it should appear in the contour column.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/UploadedContours} 
+
+}
+
+\caption{Uploaded Contours}\label{fig:unnamed-chunk-51}
+\end{figure}
+
+You can click `show plots' as a method of quality control.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/ShowPlots} 
+
+}
+
+\caption{Show Plots}\label{fig:unnamed-chunk-52}
+\end{figure}
+
+If any of these do not look the same as each other, then either flag it in the notes if you don't know what the problem is and notify Emily.
+If all of these are okay; Then click confirm no file upload for all whistles you have not traced if they are not suitable to be traced. If you have reached the quota of the number of whistles which need to be traced per encounter, then instead deactivate these selections, as shown below by selection the whistles and then clicking the `deactivate selected' button at the bottom of the page. This allows for the whistles to be reactivated at a later stage of needed.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/DeactivatePanel} 
+
+}
+
+\caption{Deactivate Panel}\label{fig:unnamed-chunk-53}
+\end{figure}
+
+Once all of this is down you can then click `flag as complete' near the top of the page.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/PAMGuard/FlagAsComplete} 
+
+}
+
+\caption{Flag as Complete}\label{fig:unnamed-chunk-54}
+\end{figure}
+
+\textbf{This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader and a tutorial by Dr Julie Oswald: \href{mailto:egm25@st-andrews.ac.uk}{\nolinkurl{egm25@st-andrews.ac.uk}}, \href{mailto:crdd@st-andrews.ac.uk}{\nolinkurl{crdd@st-andrews.ac.uk}}, \href{mailto:jno@st-andrews.ac.uk}{\nolinkurl{jno@st-andrews.ac.uk}}}
+
+\chapter{Real-time Odontocete Call Classification Algorithm (ROCCA)}\label{rocca}
+
+ROCCA is a module in PAMGuard that is used to extract time-frequency contours from whistles, measure features from those whistles and then classify whistles to species. ROCCA currently contains classifiers for species in the Temperate Pacific, the Tropical Pacific and the northwest Atlantic Oceans. For this portion of our project, you will not be classifying whistles, but you do need to load a classifier, as described in this document. In this project, we are interested in the whistle measurements that ROCCA produces.
+
+\section{Configuring Rocca in PAMGuard}\label{configuring-rocca-in-pamguard}
+
+To complete this tutorial, you need to have PAMGuard installed on your computer or run PAMGuard through Apps Anywhere. You also need to download the ROCCA classifier (TropPac.model) file and the ROCCA\_Tutorial.psf file from the ROCCA Resources folder on Moodle. You can save those files to any folder on your computer. You will tell PAMGuard where to find them as you run through this set-up exercise.
+
+Launch PAMGuard from your Windows Start menu. You will see a dialog window like the one below:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/OpenPAMGUARD} 
+
+}
+
+\caption{Opening Dialog Window}\label{fig:unnamed-chunk-55}
+\end{figure}
+
+Choose `Browse/Create New' and load the .psf file for this tutorial (ROCCA\_tutorial.psf). This psf sets up
+the ROCCA module and all of the modules that ROCCA requires (user display, spectrogram etc.)
+
+Your PAMGuard window should now look like this:
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth]{images/ROCCA/BlankPAMGUARD} 
+
+}
+
+\caption{PAMGuard Window}\label{fig:unnamed-chunk-56}
+\end{figure}
+
+Now you are ready to configure the ROCCA module. Go to the menu bar and select Settings \textgreater{} Rocca parameters. The following GUI will appear:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/ROCCAParameters} 
+
+}
+
+\caption{Rocca Parameters Box}\label{fig:unnamed-chunk-57}
+\end{figure}
+
+Select `Use FFT source'. The FFT data source should be `FFT (Spectrogram) Engine'.
+
+In the Contours/Classifier tab of that same window, load the whistle classifier (.model) file that you want to use by pressing the Select Classifier button. For this project, load `TropPac.model' in the whistle classifier space. This is the whistle classifier for species in the tropical Pacific Ocean. Don't select a click classifier or an encounter classifier -- we are just looking at whistles in this project.
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/ContoursClassifier} 
+
+}
+
+\caption{Contours/Classifier Tab}\label{fig:unnamed-chunk-58}
+\end{figure}
+
+\textbf{Classification Thresholds} -- this is where you set the `strong whistle' threshold for individual whistles,overall encounters, or both. The `whistle threshold' is for individual whistles -- whistles will only be classified if the percent of trees in the Random Forest Classifier voting for the predicted species is higher than the selected threshold (default = 20\%). Encounters (or, schools) are classified by adding the number of trees voting for each species over all classified whistles. If an Encounter threshold is set, the encounter will only be classified if the combined percent of trees (for all whistles) voting for the
+predicted species is higher than that threshold (default = 20\%). Whistles and encounters that do not exceed the Classification Threshold are classified as ambiguous. The classification thresholds can be different for whistles and encounters. If you want all whistles and/or encounters to be classified, set the
+threshold to zero. \textbf{At this point we are not classifying whistles, we are just extracting and measuring them, so can leave the classification threshold settings as they are.}
+
+\textbf{Extraction parameters} -- these are related to ROCCA's contour extraction algorithm and affect how easy it is for the extractor to get sidetracked by noise and then return to the whistle contour again. You can leave the default settings for these parameters.
+
+\textbf{Decreasing the sensitivity} narrows the frequency band ROCCA uses when searching for the peak frequency in the next time slice. A smaller band means the extraction algorithm is less likely to jump from the whistle contour to a nearby noisy peak. However, it also means that if the algorithm does jump to a nearby noisy peak, there is less chance it will be able to jump back to the whistle contour.
+
+\textbf{Increasing the sensitivity} widens the frequency band used when searching for the peak frequency in the next time slice. A wider band increases the chances that an extraction gone off-track and following noise will be able to jump back to the whistle contour.
+However, a wider band also increases the chances of going off-track in the first place.
+
+\textbf{Calculate whistle school stats} and \textbf{Calculate click school stats} -- whistle and click school stats are used in
+ROCCA's whistle/click/context classifiers. They calculate paramters such as the ratio of clicks to whistles in an encounter and the amount of overlap in whistles in clicks. Calculating these paramters takes a lot of memory and may slow PAMGuard down. \textbf{Leave these boxes unchecked.}
+
+In the output tab, choose the directory that you want ROCCA's output to be saved in (make a ROCCA\_output folder):
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/OutputTab} 
+
+}
+
+\caption{Output Tab}\label{fig:unnamed-chunk-59}
+\end{figure}
+
+ROCCA saves a wav file for each whistle you analyze and three .csv files. The csv files are as follows:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Contour points file: this file contains time, frequency and intensity information extracted from
+  the contour. There is one contour points file saved for every whistle analyzed. The file is named
+  using the template in the `Filename Template' tab. This filename is also used for the wav file
+  that ROCCA saves for each whistle.
+\item
+  Contour Stats: this file contains the variables measured from each whistle (or click if you are using the click detector -- but we are not looking at clicks in this project). It also contains
+  classification results for each whistle/click. You will find a pdf describing these variables in the ROCCA Resources folder on Moodle (ROCCA variables.pdf). This is the .csv file that you will do most (or all) of your analyses with.
+\item
+  Encounter Stats: this file contains whistle and click variables calculated over all of the whistles/clicks analysed for each encounter. It also contains classification results for each encounter. The variables are described in the ROCCA variables.pdf file.
+\end{enumerate}
+
+You can change the RoccaContourStats and SchoolStats filenames in this window if you want to (I don't usually change the filenames). The Notes tab can be used to add notes to the RoccaContourStats file.
+
+\textbf{Filename Template tab} - Use \%f\_ROCCA
+\%f -- is the name of the wav file that you are analysing
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/FilenameTemplate} 
+
+}
+
+\caption{Filename Template Tab}\label{fig:unnamed-chunk-60}
+\end{figure}
+
+Each time you open PAMGuard after you have analysed an encounter, you will see the window below. If you choose Load file, ROCCA will append the new whistles/encounters you analyse to the existing
+RoccaContourStats and SchoolStats files. If you choose Overwrite File, the existing RoccaContourStats and SchoolStats files will be erased and new files will be created.
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/SightingStats} 
+
+}
+
+\caption{Sighting Stats Window}\label{fig:unnamed-chunk-61}
+\end{figure}
+
+Make sure the RoccaContourStats and SchoolStats files are \textbf{NOT OPEN} in Excel when you are running ROCCA, or PAMGuard will not be able to save new information to them.
+
+Press the `save encounter' button OFTEN (at least every time you finish analysing an encounter). ROCCA will save automatically every 5 minutes as well. When you have set all of the ROCCA parameters, select `Ok' and your PAMGuard window will now look
+like this:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/PAMGuardSetUp} 
+
+}
+
+\caption{PAMGuard Window}\label{fig:unnamed-chunk-62}
+\end{figure}
+
+Classifier information is now displayed along the left hand side panel of the PAMGuard window. Encounter number: the current encounter number. Rocca will ask you to input an identification number for each acoustic encounter that you analyse. This identifier can be numbers, letter, or both. Use the Acoustic Detection number here.
+
+Scroll buttons: allows you to scroll through the results for all encounters you have analysed in your current PAMGuard session.
+
+Species list: after the scroll buttons is a list of species included in the classifier. These are 2-letter codes based on the scientific names of the species.
+
+The Tropical Pacific classifier includes the following species:
+
+\begin{table}
+
+\caption{\label{tab:species-tab}Species List}
+\centering
+\begin{tabular}[t]{lll}
+\toprule
+Code & Latin & English\\
+\midrule
+Dc\_Dd & Delphinus capensis/Delphinus delphis & Short- and long-beaked common dolphins\\
+Gm & Globicephala macrorhynchus & short-finned pilot whale\\
+Pc & Pseudorca crassidens & false killer whale\\
+Sa & Stenella attenuata & pantropical spotted dolphin\\
+Sb & Steno bredanensis & rough-toothed dolphin\\
+\addlinespace
+Sc & Stenella coeruleoalba & striped dolphin\\
+Sl & Stenella longirostris & spinner dolphin\\
+Tt & Tursiops truncatus & bottlenose dolphin\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The whistles produced by short- and long-beaked common dolphins are very similar to each other so they are combined into a
+Delphinus class.
+
+The number beside each species indicates the number of whistles that have been classified as that
+species in the encounter.
+
+\textbf{School/Encounter classification:} the overall species classification for the current encounter number. This is based on the percentage of trees in the random forest that has voted for each species, tallied over all whistles analysed for that encounter. It is NOT based on the cumulative number of whistles
+classified as each species.
+
+\textbf{Encounter ID:} If for some reason you need to identify this encounter in some way in addition to the
+Encounter Number, you can enter a separate ID here. You can enter the sighting number here.
+
+\textbf{Known species:} If you know what the species identification is based on visual information, you can enter
+that here
+
+\textbf{Rename Encounter:} lets you rename the current encounter if you have made a mistake or the encounter number has changed for some reason. Any output files previously saved that use the old
+encounter number in the filename will be renamed with the new encounter number.
+
+\textbf{Classify Encounter:} Will classify the encounter based on all of the whistles you have analysed for the encounter so far. You won't need to do this as we are just using ROCCA to measure whistles, not to classify them at this point.
+
+\textbf{Save Encounter:} overwrites the current School Stats file with the current list of detections and statistics. School statistics are also automatically saved every 5 minutes.
+
+\textbf{New Encounter:} create a new encounter number. All species tallies will reset to zero.
+
+\textbf{Whistle Start:} lists the time and frequency of the first user-selected point on the spectrogram.
+
+\textbf{Whistle End:} lists the time and frequency of the second user-selected point on the spectrogram.
+
+The last step is to right-click anywhere in the spectrogram window and select Settings. Go to the Mark Observers tab and make sure that there is a check mark beside Rocca. This tells the spectrogram to send data to the ROCCA module.
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth]{images/ROCCA/Settings} 
+
+}
+
+\caption{Spectogram Settings}\label{fig:unnamed-chunk-64}
+\end{figure}
+
+Now that you have configured ROCCA, you can start capturing and analysing whistles.
+
+\textbf{This page was adapted from a tutorial written by Dr Julie Oswald: \href{mailto:jno@st-andrews.ac.uk}{\nolinkurl{jno@st-andrews.ac.uk}}}
+
+\chapter{ARTwarp}\label{artwarp}
+
+\begin{center}\includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/MATLAB} \end{center}
+
+ARTwarp is an unsupervised neural network which categorises patterns and is a method of categorisation for bioacoustics signals \citep{DeeckeJanik2006}, which combines an adaptive resonance theory algorithm and dynamic time warping.
+
+It uses the adaptive resonance theory neural network, ART2, developed by Carpenter and Grossberg \citep{CarpenterGrossberg1987}. ART2 is a self-organising neural network, and when given a sequence of input patterns, it compares each to a set of reference patterns, each representing a separate category. An input pattern is placed into the category it is most similar to. The network is set with an attention vigilance parameter. This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. This will also determine how fine or coarse the categories will be \citep{CarpenterGrossberg1987}. When an input pattern is placed in a category, the reference pattern is altered to incorporate the features of all input patterns present in that category. If an input pattern does not match any existing categories, it is made the reference pattern of a new category \citep{CarpenterGrossberg1987} \citep{DeeckeJanik2006} In the context of bioacoustics signals, the input patterns are contours, and in ARTwarp, the attention vigilance parameter is referred to as the vigilance parameter.
+
+The ART2 algorithm was modified in two ways for ARTwarp. Firstly, it was altered to use dynamic time warping when calculating the similarity between an input contour and a reference contour \citep{DeeckeJanik2006}. Dynamic time warping (DTW) was developed for the study of human speech and is an algorithm that will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. Considering how variations in speaking rate are commonplace in human communication, this algorithm has removed time differences between speaking patterns, allowing for easier word recognition\citep{Rabineretal1978} \citep{SakoeChiba1978}.
+
+This was included in ARTwarp to account for the variation that occurs in the duration of delphinid whistles. The DTW algorithm in ARTwarp is the same as that used by Sakoe and Chiba \citep{SakoeChiba1978} and Buck and Tyack \citep{BuckandTyack1993}. In ARTwarp, the amount of time warping was increased to three frequency points, in contrast to the two points that were permitted previously by Buck and Tyack \citep{BuckandTyack1993} and Sakoe and Chiba \citep{SakoeChiba1978} (\citep{DeeckeJanik2006}).
+
+You will need MATLAB to run ARTwarp. The recommended version is MATLAB2024B. You can download and install it here:
+
+\url{https://uk.mathworks.com/help/install/install-products.html?s_tid=CRUX_topnav}
+
+Download the Source code for ARTwarp and place in a pathway that can be accessed through MATLAB.
+
+ARTwarp 1st release: \url{https://github.com/dolphin-acoustics-vip/artwarp/releases}
+
+\section{ARTwarp Whistle Categorisation}\label{artwarp-whistle-categorisation}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Open MATLAB and navigate to the ARTwarp code. Remember! ARTwarp will not be able to load data or run if it is stored on a university one drive.
+\end{enumerate}
+
+\begin{center}\includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/MATLABOpen} \end{center}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  Type ARTwarp\_csv in the Command Window and press enter. The window shown below will appear.
+\end{enumerate}
+
+\begin{center}\includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/ARTwarpOpen} \end{center}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  Click `File' in the top left corner and then select ``Load Frequency Contours (*.ctr)'' (It does have the option to add .csv but this does not function). This will cause a window to appear where you can select the folder that contains the .ctrs you wish to analyse.
+\end{enumerate}
+
+\begin{center}\includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/SelectCTRs} \end{center}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{3}
+\tightlist
+\item
+  Click `Analyse' and then `Run Categorisation' and the following menu will appear.
+\end{enumerate}
+
+\begin{center}\includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/ARTwarp/RunCategorisation} \end{center}
+
+\textbf{Warp Factor Level:} This determine how much time warping is done to the contour during analysis. Dynamic time warping will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. This can be set to a value between 1-3.
+
+\textbf{Vigilance:} This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. The vigilance parameter can be set to any value between 0-99\%, the recommended vigilance parameter for the identification of biologically relevant whistles is 96\%.
+
+\textbf{Bias:}
+
+\textbf{Learning Rate:} This refers to the extent by which the length of a reference contour can be altered to make it more similar to a new contour that has been added to the category. The recommended value for this is 10\% ie 0.1 however this can be altered to suit your data's needs.
+
+\textbf{Maximum Number of Categories:} This is the maximum number of categories
+ARTwarp is allowed to make during analysis. This should be set to be the same as the number of contours that are loaded to analyse.
+
+\textbf{Maximum Number of Iterations:} This determines the maximum number of times ARTwarp can analyse the contours. Resample Contours: This should be set if you have contours with different temporal resolutions. We suggest 10.00ms as a resample value.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{4}
+\tightlist
+\item
+  Click `OK' to start the analysis. This window will appear.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/ARTwarpAnalysis} 
+
+}
+
+\caption{ARTwarp Analysis of Whistle Contours}\label{fig:unnamed-chunk-70}
+\end{figure}
+
+The top left panel shows the contour currently being analysed in red. Match refers to show similar the contour is to the reference contour of the category it is placed in (The category into which the contour is placed is the Neuron where the contour is in red). It additionally displays the iterations ARTwarp is currently running, where it is within the group of contours it is being analysed, how many whistles have been reclassified, which refers to how many contours have been move from the category they were in at the start of the iteration to a new category to which their have a higher match.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{5}
+\item
+  Tips for running large datasets: ARTwarp will run faster if you close the ARTwarp window. It will through up an error in the MATLAB command window but then it will continue to run as normal. However, once the ARTwarp window has been closed it cannot be reopened and
+  therefore you cannot view the reference contours in this manner.
+\item
+  Once the run has completed you can view the following results in the ARTwarp window by going to `Analyse' and clicking `Plot Categorisation'
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/ARTwarp/PlotCategorisation} 
+
+}
+
+\caption{Analyse -> Plot Categorisation}\label{fig:unnamed-chunk-71}
+\end{figure}
+
+This will cause a new window to appear where you can see the reference contour for each category and the contours that are in each of the categories. However, when using larger datasets it is difficult to see the individual contours.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/BusyPlots} 
+
+}
+
+\caption{Plots can become difficult to read}\label{fig:unnamed-chunk-72}
+\end{figure}
+
+Once you have plotted the categorisation if you click on `Analyse' again you will
+have the following options:
+
+\begin{figure}
+
+{\centering \includegraphics[width=0.5\linewidth,height=0.5\textheight]{images/ARTwarp/PlotCategorisation2} 
+
+}
+
+\caption{Select Plot Categorisation 2}\label{fig:unnamed-chunk-73}
+\end{figure}
+
+Clicking on `Plot Categorisation 2' will result in the categories being plotted again but in a different format.
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/LessBusyPlots} 
+
+}
+
+\caption{2nd Plots Often Clearer}\label{fig:unnamed-chunk-74}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{7}
+\tightlist
+\item
+  A MAT file containing the results will be produced for each iteration and for the final iteration and saved in the folder that contains the ARTwarp code. These can be opened in MATLAB by double-clicking.
+\end{enumerate}
+
+\begin{flushleft}\includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/ARTwarp/ARTwarpOutput} \end{flushleft}
+
+The following information is stored within this file.
+
+\begin{flushleft}\includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/ARTwarp/OutputInfo} \end{flushleft}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{8}
+\tightlist
+\item
+  Within the `Data' tab the category and match for each contour analysed can be found.
+\end{enumerate}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/ARTwarp/DataTab} 
+
+}
+
+\caption{Data Tab}\label{fig:unnamed-chunk-77}
+\end{figure}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{9}
+\tightlist
+\item
+  Within the `Net' tab the contours for the reference contours for each category in the
+  `weight' tab.
+\end{enumerate}
+
+\begin{figure}
+
+\includegraphics[width=0.25\linewidth,height=0.25\textheight]{images/ARTwarp/NetTab} \hfill{}
+
+\caption{Net Tab}\label{fig:unnamed-chunk-78}
+\end{figure}
+
+This output can then be used to complete statistical analysis including making Discovery Curves (see \ref{curves})
+
+\textbf{This page was adapted from a handbook written by Christina (Rosie) Day-Reader: \href{mailto:crdd@st-andrews.ac.uk}{\nolinkurl{crdd@st-andrews.ac.uk}}}
+
+\chapter{Discovery Curves}\label{curves}
+
+\begin{figure}
+
+{\centering \includegraphics[width=1\linewidth,height=1\textheight]{images/Curves2026} 
+
+}
+
+\caption{Discovery Curves for Insular, Northwestern and Pelagic Populations made in Semester 2 2026}\label{fig:unnamed-chunk-79}
+\end{figure}
+
+A discovery curve is a graph recording the cumulative number of categories within a particular environment. They are commonly used in ecology to model the number of species discovered in an environment \citep{ChaoShen2004}. In this project we are using discovery curves to record the number of unique whistle categories defined by the number of whistles analysed.
+
+\section{Setting Up in R}\label{setting-up-in-r}
+
+First we want to sure we have all the necessary packages installed. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# This only needs to be done once}
+\FunctionTok{install.packages}\NormalTok{(}\StringTok{"R.matlab"}\NormalTok{)}
+\FunctionTok{install.packages}\NormalTok{(}\StringTok{"tidyverse"}\NormalTok{)}
+\FunctionTok{install.packages}\NormalTok{(}\StringTok{"writexl"}\NormalTok{)}
+\FunctionTok{install.packages}\NormalTok{(}\StringTok{"writecsv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+Then we need to set the working directory to somewhere sensible and load all the necessary libraries.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{library}\NormalTok{(R.matlab)}
+\FunctionTok{library}\NormalTok{(tidyverse)}
+\FunctionTok{library}\NormalTok{(writexl)}
+\FunctionTok{library}\NormalTok{(writecsv)}
+
+\CommentTok{\# You choose the location for the code}
+\FunctionTok{setwd}\NormalTok{(}\StringTok{"C:/Users/Example/Documents/ARTwarp/artwarp{-}stable{-}1"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\section{Saving DATA results From Run 1}\label{saving-data-results-from-run-1}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#Read table}
+\NormalTok{MATLABoutput }\OtherTok{\textless{}{-}} \FunctionTok{readMat}\NormalTok{(}\StringTok{"ARTwarp95FINAL{-}DTW3{-}1800{-}contours.mat"}\NormalTok{)}
+\FunctionTok{str}\NormalTok{(MATLABoutput)}
+
+\CommentTok{\#Extract DATA}
+\NormalTok{DATA }\OtherTok{\textless{}{-}}\NormalTok{ MATLABoutput}\SpecialCharTok{$}\NormalTok{DATA}
+
+\CommentTok{\#Convert into an R data frame}
+\NormalTok{DATA }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(MATLABoutput}\SpecialCharTok{$}\NormalTok{DATA)}
+
+\CommentTok{\#Transpose table}
+\NormalTok{DATA\_transposed }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(}\FunctionTok{t}\NormalTok{(DATA))}
+
+\DocumentationTok{\#\#\# convert list columns to chatacters}
+\NormalTok{DATA\_transposed[] }\OtherTok{\textless{}{-}} \FunctionTok{lapply}\NormalTok{(DATA\_transposed, }\ControlFlowTok{function}\NormalTok{(x) \{}
+  \ControlFlowTok{if}\NormalTok{ (}\FunctionTok{is.list}\NormalTok{(x)) }\FunctionTok{sapply}\NormalTok{(x, toString) }\ControlFlowTok{else}\NormalTok{ x}
+\NormalTok{\})}
+
+\DocumentationTok{\#\#\# save as a csv}
+\FunctionTok{write.csv}\NormalTok{(DATA\_transposed, }\StringTok{"Run1{-}ARTwarp95FINAL{-}DTW3{-}1800{-}contours{-}RESULTS.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\section{Extracting the Reference Contours of First Run}\label{extracting-the-reference-contours-of-first-run}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#Extract weight from NET}
+\FunctionTok{str}\NormalTok{(MATLABoutput}\SpecialCharTok{$}\NormalTok{NET)}
+
+\CommentTok{\#Extract NET}
+\NormalTok{NET }\OtherTok{\textless{}{-}}\NormalTok{ MATLABoutput}\SpecialCharTok{$}\NormalTok{NET}
+\FunctionTok{str}\NormalTok{(NET)}
+
+\CommentTok{\#Convert into an R data frame}
+\NormalTok{NET }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(MATLABoutput}\SpecialCharTok{$}\NormalTok{NET)}
+
+\CommentTok{\#Extract weight matrix}
+\NormalTok{NET.weight }\OtherTok{\textless{}{-}}\NormalTok{ NET[[}\DecValTok{1}\NormalTok{]]}\SpecialCharTok{$}\NormalTok{weight}
+\FunctionTok{colnames}\NormalTok{(NET.weight) }\OtherTok{\textless{}{-}} \FunctionTok{as.character}\NormalTok{(}\FunctionTok{seq\_len}\NormalTok{(}\FunctionTok{ncol}\NormalTok{(NET.weight)))}
+
+\FunctionTok{view}\NormalTok{(colnames)}
+
+\NormalTok{NET.weight}\OtherTok{\textless{}{-}}\FunctionTok{as.data.frame}\NormalTok{(NET.weight)}
+
+\FunctionTok{write\_csv}\NormalTok{(NET.weight, }\StringTok{"ARTwarp95FINAL{-}DTW3{-}1800{-}contours{-}REFERENCE{-}CONTOURS.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\section{Splitting this into Single csv for Each Reference Contour}\label{splitting-this-into-single-csv-for-each-reference-contour}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{df}\OtherTok{\textless{}{-}}\FunctionTok{read.csv}\NormalTok{(}\StringTok{"ARTwarp95FINAL{-}DTW3{-}1800{-}contours{-}REFERENCE{-}CONTOURS.csv"}\NormalTok{, }\AttributeTok{header=}\ConstantTok{TRUE}\NormalTok{) }\CommentTok{\# load csv from previous step}
+
+\CommentTok{\#lapply to make each coloumn into a vector}
+
+\NormalTok{vector\_list }\OtherTok{\textless{}{-}} \FunctionTok{lapply}\NormalTok{(df, as.vector)}
+
+\CommentTok{\# Loop through each column, remove NA values, and save it as a separate CSV file}
+\ControlFlowTok{for}\NormalTok{ (col\_name }\ControlFlowTok{in} \FunctionTok{names}\NormalTok{(df)) \{}
+  \CommentTok{\# Extract the column as a vector}
+\NormalTok{  column\_vector }\OtherTok{\textless{}{-}}\NormalTok{ df[[col\_name]]}
+  
+  \CommentTok{\# Remove NA values from the vector}
+\NormalTok{  column\_vector }\OtherTok{\textless{}{-}}\NormalTok{ column\_vector[}\SpecialCharTok{!}\FunctionTok{is.na}\NormalTok{(column\_vector)]}
+  
+  \CommentTok{\# Convert the vector to a data frame and keep the original column name}
+\NormalTok{  column\_df }\OtherTok{\textless{}{-}} \FunctionTok{data.frame}\NormalTok{(column\_vector)}
+  \FunctionTok{names}\NormalTok{(column\_df) }\OtherTok{\textless{}{-}}\NormalTok{ col\_name}
+  
+  \CommentTok{\# Define the file name}
+\NormalTok{  file\_name }\OtherTok{\textless{}{-}} \FunctionTok{paste0}\NormalTok{(col\_name, }\StringTok{".csv"}\NormalTok{)}
+  
+  \CommentTok{\# Save the data frame as a CSV file}
+  \FunctionTok{write.csv}\NormalTok{(column\_df, }\AttributeTok{file =}\NormalTok{ file\_name, }\AttributeTok{row.names =} \ConstantTok{FALSE}\NormalTok{)}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+\section{Returning to Matlab}\label{returning-to-matlab}
+
+At this point go back to MATLAB and navigate to code\_to\_extract\_loaded\_contours and open it. In line 3 within data=load(\ldots) write the file you are processing results for. Save and then press run.
+
+Open the files `contourMatrix' and `categoryLabels' and save them to artwarp-stable-1 as .mat files.
+
+Go back to R!
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#Load files and convert to R data frame}
+\NormalTok{contourMatrix }\OtherTok{\textless{}{-}} \FunctionTok{readMat}\NormalTok{(}\StringTok{"contourMatrix.mat"}\NormalTok{)}
+\NormalTok{contourMatrix }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(contourMatrix}\SpecialCharTok{$}\NormalTok{contourMatrix, }\AttributeTok{check.names =} \ConstantTok{FALSE}\NormalTok{)}
+
+\NormalTok{categoryLabels }\OtherTok{\textless{}{-}} \FunctionTok{readMat}\NormalTok{(}\StringTok{"categoryLabels.mat"}\NormalTok{)}
+\NormalTok{categoryLabels }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(categoryLabels}\SpecialCharTok{$}\NormalTok{categoryLabels)}
+\NormalTok{categoryLabels\_transposed }\OtherTok{\textless{}{-}} \FunctionTok{as.data.frame}\NormalTok{(}\FunctionTok{t}\NormalTok{(categoryLabels))}
+\FunctionTok{str}\NormalTok{(categoryLabels\_transposed)}
+
+\CommentTok{\#Make the category labels the column headings}
+\FunctionTok{colnames}\NormalTok{(contourMatrix) }\OtherTok{\textless{}{-}}\NormalTok{ categoryLabels\_transposed}
+\FunctionTok{library}\NormalTok{(tibble)}
+\NormalTok{contourMatrix }\OtherTok{\textless{}{-}} \FunctionTok{as\_tibble}\NormalTok{(contourMatrix, }\AttributeTok{.name\_repair =} \StringTok{"minimal"}\NormalTok{)}
+
+\DocumentationTok{\#\#\#Save the data used to plot reference contours}
+\FunctionTok{write\_csv}\NormalTok{(contourMatrix, }\StringTok{"ARTwarp95FINAL{-}DTW3{-}1800{-}contours{-}REFERENCE{-}CONTOURS{-}INPUT{-}CONTOURS.csv"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+Alex!
+Write/find intro to discovery curves
+Finish putting in code
+Add credits
+
+\bibliography{book.bib,packages.bib}
+
+\end{document}

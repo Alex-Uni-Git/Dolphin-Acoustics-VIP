@@ -1,6 +1,6 @@
 # OCEAN
 
-```{r echo=FALSE, fig.align='center', out.height="100%", out.width="100%"}
+```{r echo=FALSE, fig.align='left', out.height="75%", out.width="75%"}
   knitr::include_graphics("images/OCEAN/OCEAN.png") 
 ```
 
@@ -38,7 +38,7 @@ A copy of the Recording File can be accessed via the Download button found in ea
 
 A Recording contains information about selections and contours, as well as other metadata fields such as a status, the start date, and a notes field. The Flag as Complete button is used to change the Assignment Status from In Progress to Awaiting Review (where a database administrator must then confirm all tasks have been completed properly). This button should only be pressed once all the actions below have been completed.
 
-```{r echo=FALSE, fig.cap='Recording Summary', fig.align='center', out.height="100%", out.width="100%"}
+```{r echo=FALSE, fig.cap='Recording Summary', fig.align='center', out.height="50%", out.width="50%"}
   knitr::include_graphics("images/OCEAN/RecordingSummary.png") 
 ```
 
@@ -59,3 +59,19 @@ Using the checkboxes provided in the first column, any number of existing select
 ```{r echo=FALSE, fig.cap='Selection Record', fig.align='center', out.height="100%", out.width="100%"}
   knitr::include_graphics("images/OCEAN/Selections.png") 
 ```
+
+
+## View All Assignments
+
+All recordings currently assigned to you are found in the Home page. The recordings can be accessed through the hyperlink on the recording start date.
+
+
+```{r echo=FALSE, fig.cap='Current Assignments', fig.align='center', out.height="100%", out.width="100%"}
+  knitr::include_graphics("images/OCEAN/Assignments.png") 
+```
+
+
+**This page was adapted from the OCEAN wiki written by James Sullivan: js521@st-andrews.ac.uk**. If you would like more information about OCEAN and how it works you can access the OCEAN Github page here:
+
+https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fdolphin-acoustics-vip%2Fdatabase-management-system%2Fwiki&data=05%7C02%7Cehb8%40st-andrews.ac.uk%7Cb6275bbd9a654a34e8de08de75f3d60e%7Cf85626cb0da849d3aa5864ef678ef01a%7C0%7C0%7C639077887274653204%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2JD7UI6zZ%2F9ZdmCWG9dNH6U09I%2FGjav5khlEczC3qm8%3D&reserved=0
+

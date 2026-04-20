@@ -232,27 +232,51 @@
             "type": "book"
         },
         {
-            "URL": "https://pubmed.ncbi.nlm.nih.gov/8270729/",
+            "URL": "https://link.springer.com/article/10.1198/108571104X3262#author-information",
             "author": [
                 {
-                    "family": "Buck",
-                    "given": "JR."
+                    "family": "Chao",
+                    "given": "A."
                 },
                 {
-                    "family": "Tyack",
-                    "given": "PL"
+                    "family": "Shen",
+                    "given": "TJ"
                 }
             ],
             "id": "ChaoShen2004",
             "issued": {
                 "date-parts": [
                     [
-                        1993
+                        2004
                     ]
                 ]
             },
-            "publisher-place": "MIT, Cambridge 02139-4207",
-            "title": "A quantitative measure of similarity for tursiops truncatus signature whistles",
+            "publisher-place": "Hsin-Chu, 30043, Taiwan",
+            "title": "Nonparametric prediction in species sampling",
+            "type": "book"
+        },
+        {
+            "URL": "https://doi.org/10.1007/978-3-031-77022-7_4",
+            "author": [
+                {
+                    "family": "Erbe",
+                    "given": "Christine."
+                },
+                {
+                    "family": "Wei",
+                    "given": "Chong"
+                }
+            ],
+            "id": "ErbeWei2025",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "publisher-place": "Perth, Australia",
+            "title": "Odontocete sounds",
             "type": "book"
         },
         {
