@@ -6,23 +6,23 @@
 \contentsline {section}{\numberline {2.2}Analysing for .wav Files that Have Multiple Channels}{9}{section.2.2}%
 \contentsline {section}{\numberline {2.3}Selecting Whistles}{12}{section.2.3}%
 \contentsline {section}{\numberline {2.4}Important Information for Whistle Selections}{17}{section.2.4}%
-\contentsline {section}{\numberline {2.5}Labelling Whistles}{17}{section.2.5}%
-\contentsline {section}{\numberline {2.6}Saving Whistles}{18}{section.2.6}%
-\contentsline {subsection}{\numberline {2.6.1}Using Recordings from OCEAN}{23}{subsection.2.6.1}%
-\contentsline {subsection}{\numberline {2.6.2}Recordings NOT from OCEAN}{23}{subsection.2.6.2}%
-\contentsline {chapter}{\numberline {3}PAMGuard}{27}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Installation and First Opening}{29}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Setting the Configuration}{29}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Measuring Whistles}{32}{section.3.3}%
-\contentsline {subsection}{\numberline {3.3.1}A Closer Look at the Encounter Window}{41}{subsection.3.3.1}%
-\contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{43}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Real-time Odontocete Call Classification Algorithm (ROCCA)}{59}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Configuring Rocca in PAMGuard}{59}{section.4.1}%
-\contentsline {chapter}{\numberline {5}ARTwarp}{69}{chapter.5}%
-\contentsline {section}{\numberline {5.1}ARTwarp Whistle Categorisation}{72}{section.5.1}%
-\contentsline {chapter}{\numberline {6}Discovery Curves}{89}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Setting Up in R}{89}{section.6.1}%
-\contentsline {section}{\numberline {6.2}Saving DATA results From Run 1}{91}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Extracting the Reference Contours of First Run}{91}{section.6.3}%
-\contentsline {section}{\numberline {6.4}Splitting this into Single csv for Each Reference Contour}{92}{section.6.4}%
-\contentsline {section}{\numberline {6.5}Returning to Matlab}{92}{section.6.5}%
+\contentsline {section}{\numberline {2.5}Labelling Whistles}{19}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Saving Whistles}{20}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Using Recordings from OCEAN}{20}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Recordings NOT from OCEAN}{20}{subsection.2.6.2}%
+\contentsline {chapter}{\numberline {3}PAMGuard}{29}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Installation and First Opening}{31}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Setting the Configuration}{31}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Measuring Whistles}{34}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}A Closer Look at the Encounter Window}{43}{subsection.3.3.1}%
+\contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{45}{section.3.4}%
+\contentsline {chapter}{\numberline {4}Real-time Odontocete Call Classification Algorithm (ROCCA)}{61}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Configuring Rocca in PAMGuard}{61}{section.4.1}%
+\contentsline {chapter}{\numberline {5}ARTwarp}{71}{chapter.5}%
+\contentsline {section}{\numberline {5.1}ARTwarp Whistle Categorisation}{74}{section.5.1}%
+\contentsline {chapter}{\numberline {6}Discovery Curves}{91}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Setting Up in R}{91}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Saving DATA results From Run 1}{93}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Extracting the Reference Contours of First Run}{93}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Splitting this into Single csv for Each Reference Contour}{94}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Returning to Matlab}{94}{section.6.5}%

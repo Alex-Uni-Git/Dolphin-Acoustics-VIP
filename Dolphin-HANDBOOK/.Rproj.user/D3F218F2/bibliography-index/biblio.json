@@ -232,6 +232,30 @@
             "type": "book"
         },
         {
+            "URL": "https://pubmed.ncbi.nlm.nih.gov/8270729/",
+            "author": [
+                {
+                    "family": "Buck",
+                    "given": "JR."
+                },
+                {
+                    "family": "Tyack",
+                    "given": "PL"
+                }
+            ],
+            "id": "ChaoShen2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        1993
+                    ]
+                ]
+            },
+            "publisher-place": "MIT, Cambridge 02139-4207",
+            "title": "A quantitative measure of similarity for tursiops truncatus signature whistles",
+            "type": "book"
+        },
+        {
             "URL": "https://www.R-project.org/",
             "author": [
                 {
