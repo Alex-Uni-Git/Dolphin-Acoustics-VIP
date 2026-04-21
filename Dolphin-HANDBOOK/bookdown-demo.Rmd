@@ -12,6 +12,9 @@ github-repo: rstudio/bookdown-demo
 description: "This is a handbook for all sections of the Dolphin Acoustics VIP that covers all main software used"
 ---
 
+```{r, include=FALSE}
+options(tinytex.verbose = TRUE)
+```
 
 ```{r include=FALSE}
 # automatically create a bib database for R packages
@@ -1171,16 +1174,4 @@ Add credits
 '`
 
 <!--chapter:end:07-references.Rmd-->
-
-# Glossary
-
-
-
-<!--chapter:end:Glossary.Rmd-->
-
-# Updating this Handbook
-
-
-
-<!--chapter:end:This-Handbook.Rmd-->
 
