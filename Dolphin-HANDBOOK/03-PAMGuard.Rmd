@@ -299,7 +299,9 @@ Once all of this is down you can then click ‘flag as complete’ near the top 
   knitr::include_graphics("images/PAMGuard/FlagAsComplete.png") 
 ```
 
+## Differences when using PAMGuard on a Mac vs Windows Laptop
 
+When starting the PAMGuard application on a windows laptop, a black console window, as shown below, will be displayed. It is very important that this is not closed, otherwise PAMGuard will close. This does not open on a Mac. 
 
 **This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader and a tutorial by Dr Julie Oswald: egm25@st-andrews.ac.uk, crdd@st-andrews.ac.uk, jno@st-andrews.ac.uk**
 

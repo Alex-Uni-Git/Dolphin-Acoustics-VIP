@@ -21,6 +21,7 @@
 \contentsline {section}{\numberline {3.3}Measuring Whistles}{42}{section.3.3}%
 \contentsline {subsection}{\numberline {3.3.1}A Closer Look at the Encounter Window}{51}{subsection.3.3.1}%
 \contentsline {section}{\numberline {3.4}Uploading Data to OCEAN}{53}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Differences when using PAMGuard on a Mac vs Windows Laptop}{67}{section.3.5}%
 \contentsline {chapter}{\numberline {4}Real-time Odontocete Call Classification Algorithm (ROCCA)}{69}{chapter.4}%
 \contentsline {section}{\numberline {4.1}Configuring Rocca in PAMGuard}{69}{section.4.1}%
 \contentsline {chapter}{\numberline {5}ARTwarp}{79}{chapter.5}%

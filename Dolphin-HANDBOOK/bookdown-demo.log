@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  21 APR 2026 20:38
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  27 APR 2026 11:32
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1404,14 +1404,20 @@ File: images/PAMGuard/FlagAsComplete.png Graphic file (type bmp)
 
 LaTeX Warning: Float too large for page by 24.23302pt on input line 1184.
 
-[54] [55] [56] [57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67] [68
+[54] [55] [56] [57] [58] [59] [60] [61] [62] [63] [64] [65] [66]
+Overfull \hbox (58.00012pt too wide) has occurred while \output is active
+\TU/lmr/m/sl/10 3.5.  DIFFERENCES WHEN USING PAMGUARD ON A MAC VS WINDOWS LAPTO
+P \TU/lmr/m/n/10 67
+ []
+
+[67] [68
 
 ]
 Chapter 4.
 File: images/ROCCA/OpenPAMGUARD.png Graphic file (type bmp)
 <images/ROCCA/OpenPAMGUARD.png>
 
-Underfull \hbox (badness 3199) in paragraph at lines 1207--1209
+Underfull \hbox (badness 3199) in paragraph at lines 1211--1213
 []\TU/lmr/m/n/10 Choose ‘Browse/Create New’ and load the .psf file for this tut
 orial
  []
@@ -1452,7 +1458,7 @@ ICATION ALGORITHM (ROCCA)
  []
 
 [74] [75]
-Overfull \hbox (71.13007pt too wide) in paragraph at lines 1338--1353
+Overfull \hbox (71.13007pt too wide) in paragraph at lines 1342--1357
  [][] 
  []
 
@@ -1508,21 +1514,21 @@ File: images/ARTwarp/RunCategorisation.png Graphic file (type bmp)
 File: images/ARTwarp/ARTwarpAnalysis.png Graphic file (type bmp)
 <images/ARTwarp/ARTwarpAnalysis.png>
 
-LaTeX Warning: Float too large for page by 24.11165pt on input line 1487.
+LaTeX Warning: Float too large for page by 24.11165pt on input line 1491.
 
 File: images/ARTwarp/PlotCategorisation.png Graphic file (type bmp)
 <images/ARTwarp/PlotCategorisation.png>
 File: images/ARTwarp/BusyPlots.png Graphic file (type bmp)
 <images/ARTwarp/BusyPlots.png>
 
-LaTeX Warning: Float too large for page by 24.10704pt on input line 1519.
+LaTeX Warning: Float too large for page by 24.10704pt on input line 1523.
 
 File: images/ARTwarp/PlotCategorisation2.png Graphic file (type bmp)
 <images/ARTwarp/PlotCategorisation2.png>
 File: images/ARTwarp/LessBusyPlots.png Graphic file (type bmp)
 <images/ARTwarp/LessBusyPlots.png>
 
-LaTeX Warning: Float too large for page by 24.15274pt on input line 1542.
+LaTeX Warning: Float too large for page by 24.15274pt on input line 1546.
 
 File: images/ARTwarp/ARTwarpOutput.png Graphic file (type bmp)
 <images/ARTwarp/ARTwarpOutput.png>
@@ -1535,7 +1541,7 @@ File: images/ARTwarp/OutputInfo.png Graphic file (type bmp)
 File: images/ARTwarp/DataTab.png Graphic file (type bmp)
 <images/ARTwarp/DataTab.png>
 
-LaTeX Warning: Float too large for page by 24.14183pt on input line 1573.
+LaTeX Warning: Float too large for page by 24.14183pt on input line 1577.
 
 File: images/ARTwarp/NetTab.png Graphic file (type bmp)
 <images/ARTwarp/NetTab.png>
@@ -1546,34 +1552,34 @@ Chapter 6.
 File: images/Curves2026.jpg Graphic file (type bmp)
 <images/Curves2026.jpg>
 
-LaTeX Warning: Float too large for page by 34.27966pt on input line 1604.
+LaTeX Warning: Float too large for page by 34.27966pt on input line 1608.
 
 LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1615.
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 1619.
 
 Underfull \vbox (badness 2269) has occurred while \output is active []
 
 [99] [100]
 
 LaTeX Font Warning: Font shape `TU/lmtt/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1653.
+(Font)              Font shape `TU/lmtt/b/sl' tried instead on input line 1657.
 
 
 
-Underfull \vbox (badness 1735) detected at line 1687
+Underfull \vbox (badness 1735) detected at line 1691
  []
 
 
 Underfull \vbox (badness 6445) has occurred while \output is active []
 
 [101]
-Overfull \hbox (26.1889pt too wide) in paragraph at lines 1722--1723
+Overfull \hbox (26.1889pt too wide) in paragraph at lines 1726--1727
 \TU/lmr/m/n/10 At this point go back to MATLAB and navigate to code_to_extract_
 loaded_contours
  []
 
 
-Overfull \vbox (0.23676pt too high) detected at line 1747
+Overfull \vbox (0.23676pt too high) detected at line 1751
  []
 
 [102] (./bookdown-demo.bbl [103] [104
@@ -1585,10 +1591,10 @@ L3 programming layer <2025-10-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 20967 strings out of 468219
- 405072 string characters out of 5437898
- 948620 words of memory out of 5000000
- 49293 multiletter control sequences out of 15000+600000
+ 20969 strings out of 468219
+ 405138 string characters out of 5437898
+ 948706 words of memory out of 5000000
+ 49295 multiletter control sequences out of 15000+600000
  634204 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  90i,8n,114p,1205b,540s stack positions out of 10000i,1000n,20000p,200000b,200000s
