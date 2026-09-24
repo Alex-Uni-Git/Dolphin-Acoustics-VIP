@@ -32,3 +32,6 @@
 \contentsline {section}{\numberline {6.3}Extracting the Reference Contours of First Run}{101}{section.6.3}%
 \contentsline {section}{\numberline {6.4}Splitting this into Single csv for Each Reference Contour}{102}{section.6.4}%
 \contentsline {section}{\numberline {6.5}Returning to Matlab}{102}{section.6.5}%
+\contentsline {section}{\numberline {6.6}2nd ARTwarp Run}{103}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Matching the 1st Run to 2nd Run}{104}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Contructing Discovery Curves}{106}{section.6.8}%

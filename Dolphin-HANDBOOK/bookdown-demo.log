@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  27 APR 2026 11:32
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex 2025.11.5)  27 APR 2026 11:43
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1582,21 +1582,126 @@ loaded_contours
 Overfull \vbox (0.23676pt too high) detected at line 1751
  []
 
-[102] (./bookdown-demo.bbl [103] [104
+[102]
+Underfull \vbox (badness 3930) has occurred while \output is active []
 
-]) [105] (./bookdown-demo.aux)
+[103]
+Missing character: There is no ⚠ (U+26A0) in font [lmmono10-regular]:!
+Missing character: There is no ️ (U+FE0F) in font [lmmono10-regular]:!
+Missing character: There is no ✅ (U+2705) in font [lmmono10-regular]:!
+Missing character: There is no ✅ (U+2705) in font [lmmono10-regular]:!
+
+Underfull \vbox (badness 10000) detected at line 1856
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[104]
+Underfull \vbox (badness 10000) detected at line 1902
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[105] [106]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+[107]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+[108]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+[109]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+[110]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+[111]
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2253
+ []
+
+[112] [113]
+Overfull \vbox (1.38998pt too high) detected at line 2505
+ []
+
+[114]
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+[115]
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+[116]
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+[117]
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+
+Underfull \vbox (badness 10000) detected at line 2505
+ []
+
+[118] (./bookdown-demo.bbl [119] [120
+
+]) [121] (./bookdown-demo.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-10-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 20969 strings out of 468219
- 405138 string characters out of 5437898
- 948706 words of memory out of 5000000
- 49295 multiletter control sequences out of 15000+600000
+ 20975 strings out of 468219
+ 405235 string characters out of 5437898
+ 983544 words of memory out of 5000000
+ 49301 multiletter control sequences out of 15000+600000
  634204 words of font info for 97 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  90i,8n,114p,1205b,540s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on bookdown-demo.pdf (105 pages).
+Output written on bookdown-demo.pdf (121 pages).

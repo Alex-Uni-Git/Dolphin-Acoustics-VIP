@@ -142,7 +142,7 @@ write_csv(contourMatrix, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-I
 RUN THE REFERENCE CONTOURS IN ARTWARP AND DO THE NEXT PART WITH THOSE RESULTS
 
 Saving the results from run 2
-```{r}
+```{r, eval=FALSE}
 #Read table
 MATLABoutput2 <- readMat("1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL.mat")
 str(MATLABoutput2)
@@ -172,7 +172,7 @@ write.csv(DATA_transposed, "Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwar
 ## Matching the 1st Run to 2nd Run
 
 Code to match the second run to the 1st run 
-```{r}
+```{r, eval=FALSE}
 #Next, all files necessary for the analysis are loaded into R.
 df1 <- read.table("Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv", header=T, sep="," ) # add the results from run1
 df2<-read.table("Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv", header=T, sep=",")# add the results from run2 (ref run) -the previous step
@@ -202,7 +202,7 @@ write.csv(df1_map, "Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories
 
 ```
 
-```{r}
+```{r, eval=FALSE}
 ##### Match the input contours from run 1 to the categories they are in run 2
 df_map <- read.csv("Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories.csv")#list of categories  contains coloumns named category (categories from run 1), ref-run-cats (matching categories from run2)"
 df_data <- read.csv("ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-INPUT-CONTOURS.csv")     # input contours of 1st runcolumns named by category1
@@ -237,7 +237,7 @@ cat("\n✅ Output saved: csv2_renamed.csv\n")
 
 ```
 
-```{r}
+```{r, eval=FALSE}
 #Remove single whistle categories
 DATA <- read.csv("Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-joined-RESULTS.csv") # run 1 categories is title and run 2 categories is ref.run.cat
 
@@ -285,7 +285,7 @@ write_csv(NET.weight, "Sarasota-vp95-DTW3-vp95-dtw2-1800-contours-REFERENCE-CONT
 
 ## Contructing Discovery Curves
 Make dataframe for discovery curve to make discovery curve in matlab
-```{r}
+```{r, eval=FALSE}
 
 DATA_DC <- tibble(
   species = "Tursiops", #write the species name
@@ -323,7 +323,7 @@ ref_run_cat = the category the whistle was placed in in the second ARTwarp run
 But this can be run with the DATA_filtered dataframe produced above 
 You may have some variation of this file structure, perhaps just the reference category and filename - as long as you have a column that lists the category. Results from the run you want to graph - then that's okay
 
-```{r}
+```{r, eval=FALSE}
 # I have gone through and put a generic term for the dataframe that will hold
 # this data. Wherever you see the following, you should change the name to your
 # dataframe:e
@@ -634,7 +634,7 @@ ggsave(width=22,
 CODE TO PLOT REFERENCE CONTOURS FIGURES AND ALL CONTOUR FIGURES 
 BY Rosie Day (crdd), Emily McCloskey (egm25) and Amelia Goetz(ag410) 
 
-```{r}
+```{r, eval=FALSE}
 #First, the working directory is set.
 setwd("C:/Users/chris/Documents/R/ARTWARP-sarasota-ref-contours-run/OCT-25-REDO")
 
