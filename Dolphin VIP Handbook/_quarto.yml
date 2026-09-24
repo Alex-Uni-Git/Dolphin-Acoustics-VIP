@@ -10,6 +10,8 @@ book:
     - intro.qmd
     - summary.qmd
     - references.qmd
+  page-navigation: true
+  cover-image: cover.png
 
 bibliography: references.bib
 
@@ -23,3 +25,5 @@ format:
 
 editor: visual
 
+
+  
