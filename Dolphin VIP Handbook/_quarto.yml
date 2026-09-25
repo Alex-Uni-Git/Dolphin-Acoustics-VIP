@@ -11,7 +11,7 @@ book:
     - summary.qmd
     - references.qmd
   page-navigation: true
-  cover-image: cover.png
+  cover-image: images/DolphinLogo.png
 
 bibliography: references.bib
 
