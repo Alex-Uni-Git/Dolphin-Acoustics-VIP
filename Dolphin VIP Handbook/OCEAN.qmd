@@ -1,0 +1,59 @@
+---
+title: "OCEAN"
+---
+
+![](images/OCEAN/OCEAN.png)
+
+OCEAN is a data management software with a primary function to facilitate the storage of passive acoustic audio recordings and their metadata.
+
+## Encounters
+
+The Encounters page is accessed via the respective button on the Navigation Bar --. This page contains a tabular view on all encounters -- in OCEAN's database. Encounters are ordered by their created or last updated date and time.
+
+Encounters can be filtered using the text input box at the top of the page. The filter works by comparing any text input against the Name, Location, Species, and Cruise columns from the table. It is not case sensitive, and a blank input removes all filters.
+
+![Encounters Page on OCEAN](images/OCEAN/Encounters.png)
+
+## Recordings
+
+As recordings are attributed to an encounter, they can the found in the respective Encounter page.
+
+![Page for a Specific Encounter](images/OCEAN/RespectiveEncounter.png)
+
+If the Encounter has no recordings, a message is displayed to the user. Otherwise, a tabular view of all the Encounter's recordings is spread over two tables: those assigned to the user, and those not. WARNING: users are advised only to access recordings assigned to them, unless otherwise instructed by administrators.
+
+![Recordings](images/OCEAN/Recordings.png)
+
+A copy of the Recording File can be accessed via the Download button found in each row of both tables. If there is no Recording File for a particular Recording, the option to download the file is removed. In the event of seeing a missing Recording File, contact a database administrator to ensure no errors have been made. A recording can be accessed using the View Selections button found in the final column of the table.
+
+## Viewing a Recording
+
+A Recording contains information about selections and contours, as well as other metadata fields such as a status, the start date, and a notes field. The Flag as Complete button is used to change the Assignment Status from In Progress to Awaiting Review (where a database administrator must then confirm all tasks have been completed properly). This button should only be pressed once all the actions below have been completed.
+
+![Recording Summary](images/OCEAN/RecordingSummary.png){width="50%"}
+
+The remainder of the page shows an option to add selections, add contours, and manage a selection table.
+
+## Selections and Contours
+
+At the bottom of the page is a table containing information on all selections and contours pertaining to the Recording. The table contains the following data:
+
+- A View button to see each selection in more detail
+- A column containing each selection number and a file download button to download each selection file
+- A column containing an annotation for each selection (automatically inserted on the provision of a selection table)
+- A column containing a download and delete link for a contour file, or blank if no contour file has been provided
+- A confirmation column where if a disrepancy exists between the existence of a contour file and that Selection's annotation, it can be confirmed as accurate
+
+Using the checkboxes provided in the first column, any number of existing selection records can be deleted. This will delete all contents of the Selection, including information from the Selection Table, the Selection File, the Contour File (and all accompanying calculations), and the CTR File. A checkbox is provided in the header row to select all records in the table.
+
+![Selection Record](images/OCEAN/Selections.png)
+
+## View All Assignments
+
+All recordings currently assigned to you are found in the Home page. The recordings can be accessed through the hyperlink on the recording start date.
+
+![Current Assignments](images/OCEAN/Assignments.png)
+
+**This page was adapted from the OCEAN wiki written by James Sullivan: js521\@st-andrews.ac.uk**. If you would like more information about OCEAN and how it works you can access the OCEAN Github page here:
+
+https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fdolphin-acoustics-vip%2Fdatabase-management-system%2Fwiki&data=05%7C02%7Cehb8%40st-andrews.ac.uk%7Cb6275bbd9a654a34e8de08de75f3d60e%7Cf85626cb0da849d3aa5864ef678ef01a%7C0%7C0%7C639077887274653204%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=2JD7UI6zZ%2F9ZdmCWG9dNH6U09I%2FGjav5khlEczC3qm8%3D&reserved=0
