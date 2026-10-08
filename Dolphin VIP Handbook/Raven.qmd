@@ -104,7 +104,7 @@ For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending 
 ![Enter Y, N, M into the Annotation Box](images/Raven/AnnotationBox.png)
 
 | **Annotation** | **Description** |
-|------------------------------------|------------------------------------|
+|----|----|
 | Y - YES | A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. |
 | N - NO | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. |
 | M - MAYBE | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard |
@@ -129,3 +129,59 @@ key <- c("year", "month", "day", "hour", "minute", "second", "seconds.millisecon
 df <- data.frame(code, key)
 df
 ```
+
+### Using Recordings from OCEAN
+
+The format will be ‘ocean recording name’.Table.1.selections.txt The format should be changed to for example: ‘Rec-Pseudorca_craissidens-Hawaii-Sette_AC_338-20171008T213043_Table_1_selections.txt’ Change the full stops to underscores for all apart from the last one.
+
+### Recordings NOT from OCEAN
+
+Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$\_Table_1_selections.txt (see \@ref(tab:code-tab)))
+
+Fill in the date and time from the name of the wav file you are analysing - For example: ‘20170912_170751_Table_1_selections.txt’
+
+Next go to file and click ‘Save All Selections in Current Table As’. A dialog box will appear.
+
+![Save All Seelctions Dialog Box](images/Raven/SaveSelectionsAs.png)
+
+For file format setting:
+
+- Keep file format as WAVE
+
+- Keep sample size as 16 bits
+
+- For channels to save - click ‘Channels Containing Selection’
+
+- This is very important!
+
+- Go to the tab labelled “File Names”.
+
+- Again, change the location the clips will save to by changing the directory. I suggest saving it to the same folder in your documents or desktop for your VIP data. It is probably best to create a subfolder for Raven output, and by encounter and recording for selections.
+
+- Then change the names of the clips (in Sound Files) created by changing the sound file
+
+- Remove all the full stops as PAMGuard does not accept them. Change to underscores (\_).
+
+- The default settings for sound files is ‘sel.$<$ii$>$.ch$<$cc$>$.$<$yy$>$$<$ll$>$$<$dd$>$.$<$hh$>$$<$mm$>$$<$ss.ss$>$.$<$a$>$.wav’
+
+- Change the format to $<$yy$>$$<$ll$>$$<$dd$>$\_$<$hh$>$$<$mm$>$$<$ss$>$*sel*$<$ii$>$.wav
+
+- The ‘$<>$’ are for demonstration purposes and need to be removed for the files to be saved correctly around the date and time, keep the ones for ‘$<$ii$>$’
+
+- Then change for the date and time of the recording you are analysing; for example: 20170912_170751_sel\_$<$ii$>$.wav
+
+![Example of a Dialog Box once Names Changed](images/Raven/ChangedFileName.png){width="50%"}
+
+- Save this preset to your designated folder so you can use this format repeatedly
+- Leave $<$ii$>$ as this, raven will save each selection number for each file
+- PLEASE NOTE: Remove any/all spaces from names and use underscores instead of full stops.
+
+IF CLIPS WILL NOT SAVE AND DISPLAY THIS ERROR:
+
+![Directory Name Error](images/Raven/ErrorRaven.png)
+
+- Make a folder in the C: background of your computer (label something like ‘Raven drop-box’)
+- Save raven selection clips to this new folder
+- You should now be able to cut or copy-and-paste these clips to other locations on your desktop. It is only the initial saving that can produce this error for some computers.
+
+**This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader: egm25\@st-andrews.ac.uk, crdd\@st-andrews.ac.uk**

@@ -1,0 +1,228 @@
+---
+title: "PAMGuard"
+---
+
+![](images/PAMGuard/PAMGuard_icon_fullname.png)
+
+PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution [@Gillespieetal2008]. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species [@JOswaldOswald2013].
+
+## Installation and First Opening
+
+Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard version 2.02.15 (Mac) from the PAMGuard website. Download the ROCCA_Tutorial.psf and the TropPac.model from the VIP Dolphin Acoustics Moodle page.
+
+PAMGuard version 2.02.17: https://www.pamguard.org/releases/V2_02_17.html PAMGuard version 2.02.15: https://www.pamguard.org/releases/V2_02_15.html
+
+When Pamguard is opened this box will pop up:
+
+![This Box will Appear on First Time Opening PAMGuard](images/PAMGuard/PAMGuardOpeningBox.png){width="50%"}
+
+Click Browse/Create new and load the ROCCA_Tutorial.psf configuration file from where it is saved on your computer. This will set up the ROCCA classifier, the spectrogram and user display.
+
+The main PAMGuard window will now open with an empty spectrogram.
+
+## Setting the Configuration
+
+1.  Go to settings -\> ROCCA parameters. A window will open with various tabs at the top.
+
+2.  Go to the Contour/Classifier tab and click the select whistle classifier and load the TropPac.model that was downloaded earlier. Do not alter any of the other settings in this tab.
+
+3.  Go to the Filename Template and change the file name to: "species\_%f\_%n_location"
+
+```{r}
+#| echo: false
+
+code <- c("species", "%f", "%n", "location")
+key <- c("species name (eg pc for Pseudorca crassidens or sl for Stenella longirostris)", "name of source, the filename of the whistle – including the date, time and selection number", "encounter number – name of encounter (which you will set in pamguard in a later step)", "location of files (eg Hawaii)")
+df <- data.frame(code, key)
+df
+```
+
+4.  Go to the Output tab and set the output directory to where you would like the encounter stats and the contour stats file to save. I recommend you make a separate folder called ‘PAMGuard output’ within your VIP folder, for each encounter.
+
+5.  Go to the Source Data table and check that the Use FFT Source is clicked and nothing else is.
+
+![Source Data Tables](images/PAMGuard/RoccaParameters.png){width="25%"}
+
+Once all the above steps are followed, click ok.
+
+6.  Go to settings -\> FFT (spectrogram) Engine settings Alter the FFT length (to 4096 for Hawaii Pseudorca, to 1024 for Spinner Dolphins). Check that the FFT hop is set correctly (to 2048 Hawaii Pseudorca, to 512 for Spinner Dolphins). Hop size is always 50% of the fft length) Click okay. To check FFT is set correctly, check the blue bar above the spectrogram marked “Spectrogram Display:”
+
+7.  Now right click on the spectrogram window and click “settings”:
+
+![Spectrogram settings](images/Raven/SpectrogramDisplay.png){width="50%"}
+
+Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear.
+
+8.  Go to the Mark Observers tab and make sure that the **ROCCA box is selected** then click OK - **this is very important. If you do not do this, ROCCA will not trace whistles.**
+
+PAMGuard is now ready to measure and capture whistles, this process will only need to be done once and all these setting should remain in place when you next open PAMGuard. Go to File and select **‘Save Configuration’** which will save ROCCA_tutorial as a .psfx file. Now when you next open PAMGuard the configuration file will be **ROCCA_tutorial.psfx**.
+
+For a more detailed explanation see ROCCA (\@ref(rocca))
+
+## Measuring Whistles
+
+1.  Open PAMGuard. Click ok when the recent configuration box pops up. If you have already been measuring to this file location, when the main window opens the box below will appear.
+
+![Box when resuming file](images/PAMGuard/SightingStats.png){width="50%"}
+
+ALWAYS CLICK LOAD FILE (IMPORTANT: if you click overwrite file all the previous statistics of the measurements will be deleted, make sure you do not click overwrite).
+
+2.  Go to setting -\> sound acquisition.
+
+![Sound Acquisition](images/PAMGuard/AudioDataAquisition.png)
+
+3.  Go to select sound file -\> select file and navigate to the RAVEN \ref{raven} selection clip you would like to measure and click select. Do not change any other settings. Click Okay.
+
+4.  Now at the top left corner there is a red circle.
+
+![Red circle](images/PAMGuard/RedCircle.png){width="50%"}
+
+Click this and the spectrogram will load.
+
+5.  To make a new encounter click “New Encounter” and input the Encounter folder name which contains all the \~1min wav files. Hit Okay. The encounter name will now appear under “Encounter Number” in the top left.
+
+![Encounter Number](images/PAMGuard/EncounterNumber.png)
+
+6.  To alter the brightness or contrast of the spectrogram press the arrow in the right top corner of the spectrogram and alter the levels. The amplitude sliding bar will alter the colouration of the spectrogram.
+
+![Amplitude Sliding Bar](images/PAMGuard/Amplitude.png){width="25%"}
+
+7.  PAMGuard will automatically rename the spectrogram was “AutoEvent #” when the red circle is clicked. This will need to be done every time a new whistle spectrogram is opened.
+
+8.  Identify the whistle visually. Draw a red box around the whistle you would like to measure, and the following box will open as a separate window. It may minimise itself, so go to the PAMGuard icon and click on the other window that has appeared.
+
+![Boxed Whistle](images/PAMGuard/SeparateWindow.png)
+
+9.  Alter the zoom of the window using the magnifying glasses at the top left of the window. Alter the brightness and contrast using the 4 buttons after the reset button to see the whistle clearly.
+
+**IMPORTANT REMINDER FOR WHISTLE TRACING:**
+
+- Whistles must be longer than 100 milliseconds, you can check this by looking at the duration.
+- For whistles with gaps present you need to check the duration of the gap. This can be done by making a selection box from the start to the end of the gap (make sure you then delete this selection), and follow these rules:
+  - \$\<\$20 milliseconds we count this as one whistle
+  - \$\>\$20 milliseconds we count this as two whistles
+- For whistles with steps (sudden jumps in frequency) present we will use these rules:
+  - Max time between steps is 20 milliseconds (same as gap duration)
+  - Max overlap between steps is 10 milliseconds. If the overlap is greater than this, the two contours should be considered separate whistles.
+- If the whistle is determined to be measurable:
+  - It is measurable if it has a clear beginning and ending, and the contour of the whistle is clear.
+
+![Measureable Whistle](images/PAMGuard/MeasureableWhistle.png)
+
+![Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.](images/PAMGuard/UnmeasurableWhistle.png){width="50%"}
+
+10. If the whistle is determined to be measurable click “Select Contour Start” and click on the spectrogram where the whistle begins. The “Select Contour End” will automatically light up and click on the spectrogram where the whistle ends. Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing.
+
+11. Click on the “Pick Points” button and then go along the whistle clicking points at intervals to trace the contour. Click pick points again and a contour will show up joining the points together.
+
+12. Click classify and ROCCA will predict what cetacean species the whistle comes from (a full list of the species ROCCA identifies can be found in the ROCCA handbook on the moodle page).
+
+13. To save the contour click “Save as encounter”. For each whistle contour that is saved, a line will be added to the contour stats file in your ROCCA output folder and a .csv file will also be created for each contour. The encounter stats file in the ROCCA output folders keeps track of how each encounter is classified by ROCCA. As you trace the whistles in an encounter in ROCCA, the output files (i.e., contourstats, encounter stats, .csv files and wav files) need to stay in the same ROCCA output folder and shouldn’t be separated by each selection\[JO7.1\] as this creates a new contour file for each individual contour instead of creating one big file for the whole encounter.
+
+14. When you finish tracing whistles in one encounter click “Save Encounter ...”. Do this when you finish tracing any whistles and you are stopping for any length of time, especially when you are closing PAMGuard or your laptop. It is good practice to click “Save Encounter ...” as often as possible to make sure it is always saved.
+
+**Important note** – never close the spectrogram window in PAMGuard – by clicking the cross! Always keep this open!
+
+### A Closer Look at the Encounter Window
+
+![Measureable Whistle](images/PAMGuard/EncounterWindow.png)
+
+1.  **Window Title:** displays the current whistle number. It says ‘Encounter 3’, but it really means ‘Whistle 3’
+
+2.  **Zoom In/Out/Reset:** changes the zoom level of the spectrogram. The spectrogram will fill the window if you zoom in on it.
+
+3.  **Increase/Decrease Brightness:** modifies the brightness of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+
+4.  **Increase/Decrease Contrast:** modifies the contrast of the spectrogram. This only modifies the spectrogram display - the underlying contour extraction algorithm is not affected.
+
+5.  **Noise Sensitivity spinner:** modifies the noise sensitivity parameter used for contour extraction (see below for details on this).
+
+6.  **Select Contour Start/Contour End:** allows user to reselect the starting or ending point of the whistle. Upon selection, the contour will be recalculated automatically.
+
+7.  **Turn Contour Off:** toggle the contour display on and off.
+
+8.  **Pick points:** allows the user to trace the whistle contour using the mouse instead of relying on ROCCA’s contour extraction algorithm. This is often the easiest way to get a good contour extraction.
+
+9.  **Highpass/Lowpass/Reset filters:** limits the contour extraction algorithm to only function within a specific frequency band. **Lowpass filter:** omits everything above that frequency. **Highpass filter:** omits everything below that frequency. Specify a filter by either typing in the desired frequency and hitting <enter>, or hitting the <Set> button and clicking on the desired frequency in the spectrogram. The contour is automatically recalculated when these values are modified, and the spectrogram display is updated. Reset the filters by clicking the <Reset Filters> button. Note that any contour points that have been manually moved will not be changed. Note also that the spectrogram display is not affected by the filters, only the contour extraction.
+
+10. **Undo Last Move:** return the last contour point that was moved manually to its previous location.
+
+11. **Recalc Contour:** recalculate the contour after manually moving one or more contour points to new positions.
+
+12. **Reset Contour:** unlock all manually moved contour points.
+
+13. **Classify/Reclassify**: classify the currently-extracted contour. The classification is displayed to the left of the button (where it currently says ‘Not Classified’).
+
+14. **Save as encounter:** save the whistle wav file, contour points, and contour parameters to the directory specified in the Rocca Parameters window. The spectrogram window is then closed and you are returned to the main PAMGuard display. Classification results are added to the ROCCA Sidebar.
+
+15. **Save WAV discard class:** save the whistle wav file to the directory specified in the ROCCA Parameters window using the current detection (whistle) number (shown in the window title bar). This option is useful if the user wishes to classify the whistle later.
+
+16. **Discard and Exit:** discard the current whistle, close the spectrogram popup window and return to the main PAMGuard display. No output files are saved for that whistle.
+
+17. **Save as diff encounter:** save the whistle wav file, contour points, and contour parameters to the directory specified in the ROCCA Parameters window, but first query the user as to which encounter number to use. Close the spectrogram popup window and return to the main PAMGuard display. Classification results will be added to the ROCCA Sidebar. This option lets you save everything as a different encounter number if you forgot to enter the correct encounter number in the main PAMGuard window.
+
+## Uploading Data to OCEAN
+
+A good organizational system is vital to this project as it is important to know exactly where each part of your analysis is saved.
+
+For this module you will want to create a ‘VIP Dolphin Acoustics’ folder in your Documents or on your Desktop, whatever suits you best. Within this folder make a subfolder for each encounter you analyse. Within each encounter folder you will need a series of subfolders for each group of data produced.
+
+For Raven output: Firstly, make a folder for ‘selection tables’, this is where you will save all raven selection tables. Then make another folder labelled ‘Raven selections’, this is where you will save all Raven selections. Within this same folder make a subfolder for each 1-minute file as this will help later when uploading files to OCEAN.
+
+For PAMGuard output: Firstly, you will have made a folder for the ROCCA output to be saved, name this folder ‘PAMGuard output’. In this folder for each ENCOUNTER there will be a csv and wav file for each selection you have traced, a ROCCA contour stats file and an encounter stats file.
+
+![PAMGuard Output](images/PAMGuard/EncounterFolder.png)
+
+Firstly, you will go back to the recording that you were assigned and have been working with and click on the view selections.
+
+![PAMGuard Output](images/PAMGuard/OCEANSelections.png)
+
+This will then take you to this window, scroll down to see the below.
+
+![Selections Window](images/PAMGuard/SelectionsPage.png)
+
+You will upload selections or the selection table first, the order of this does not matter, but one of these must be uploaded before contours can be uploaded.
+
+To upload the selection table click choose file under the selection table button. And then navigate to your selection table folder and select the correct selection table. Once this selected it will appear int the choose file selection, as shown below.
+
+![Uploaded Selections](images/PAMGuard/UploadedSelections.png)
+
+Next, we will upload selections. Click the ‘add selections’ button and then it will allow you to choose which files to upload.
+
+![Add Selections](images/PAMGuard/AddSelections.png){width="50%"}
+
+Select all files like so:
+
+![Select All Files](images/PAMGuard/SelectFiles.png)
+
+This will then appear as so, make sure there are no warnings in red, and there is a text that says ‘all entries are valid’ in green. Also, double check that all selection numbers match with the filename. If all of these are correct select ‘upload’.
+
+![Check Warnings](images/PAMGuard/CheckWarnings.png)
+
+These selections should then appear like so:
+
+![Uploaded Selections](images/PAMGuard/UploadedPAMGuard.png)
+
+Make sure to not flag the encounter as complete until all contours are uploaded.
+
+These next steps are how you then upload pamguard contours (csvs). Follow the same steps as uploading selections. Once they are uploaded it should appear in the contour column.
+
+![Uploaded Contours](images/PAMGuard/UploadedContours.png)
+
+You can click ‘show plots’ as a method of quality control.
+
+![Show Plots](images/PAMGuard/ShowPlots.png)
+
+If any of these do not look the same as each other, then either flag it in the notes if you don’t know what the problem is and notify Emily. If all of these are okay; Then click confirm no file upload for all whistles you have not traced if they are not suitable to be traced. If you have reached the quota of the number of whistles which need to be traced per encounter, then instead deactivate these selections, as shown below by selection the whistles and then clicking the ‘deactivate selected’ button at the bottom of the page. This allows for the whistles to be reactivated at a later stage of needed.
+
+![Deactivate Panel](images/PAMGuard/DeactivatePanel.png)
+
+Once all of this is down you can then click ‘flag as complete’ near the top of the page.
+
+![Flag as Complete](images/PAMGuard/FlagAsComplete.png)
+
+## Differences when using PAMGuard on a Mac vs Windows Laptop
+
+When starting the PAMGuard application on a windows laptop, a black console window, as shown below, will be displayed. It is very important that this is not closed, otherwise PAMGuard will close. This does not open on a Mac.
+
+**This page was adapted from a handbook written by Emily McCloskey and Rosie Day-Reader and a tutorial by Dr Julie Oswald: [egm25\@st-andrews.ac.uk](mailto:egm25@st-andrews.ac.uk){.email}, [crdd\@st-andrews.ac.uk](mailto:crdd@st-andrews.ac.uk){.email}, [jno\@st-andrews.ac.uk](mailto:jno@st-andrews.ac.uk){.email}**
