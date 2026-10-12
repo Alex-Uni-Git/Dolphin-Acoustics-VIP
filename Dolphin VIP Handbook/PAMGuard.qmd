@@ -49,7 +49,7 @@ Once all the above steps are followed, click ok.
 
 7.  Now right click on the spectrogram window and click “settings”:
 
-![Spectrogram settings](images/Raven/SpectrogramDisplay.png){width="50%"}
+![Spectrogram settings](images/PAMGuard/SpectrogramDisplay.png){width="50%"}
 
 Make sure the window length (s) is set to the desired length to allow you to see the full clip (I use 5 seconds). Set the Maximum frequency to 20000 Hz. Set the minimum amplitude is 43.5 dB and the maximum to 84.0 dB. However, these can be changed if the whistles are not clear.
 
