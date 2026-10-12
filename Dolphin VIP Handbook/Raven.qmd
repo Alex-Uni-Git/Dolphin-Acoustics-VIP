@@ -104,7 +104,7 @@ For each selection label the annotations as Y(Yes), N(No) or M(Maybe) depending 
 ![Enter Y, N, M into the Annotation Box](images/Raven/AnnotationBox.png)
 
 | **Annotation** | **Description** |
-|----|----|
+|------------------------------------|------------------------------------|
 | Y - YES | A very clear whistle with an obvious start and end point, and so definitely measurable in PAMGuard. |
 | N - NO | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard. |
 | M - MAYBE | Part of the whistle is cut off or there are sections where it is unclear and therefore not measurable in PAMGuard |

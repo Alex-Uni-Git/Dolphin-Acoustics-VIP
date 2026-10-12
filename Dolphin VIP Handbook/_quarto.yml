@@ -7,10 +7,12 @@ book:
   date: "24/09/2026"
   chapters:
     - index.qmd
-    - intro.qmd
-    - summary.qmd
+    #- intro.qmd
+    #- summary.qmd
     - OCEAN.qmd
-    - references.qmd
+    - Raven.qmd
+    - PAMGuard.qmd
+    #- references.qmd
   page-navigation: true
   cover-image: images/DolphinLogo.png
 
