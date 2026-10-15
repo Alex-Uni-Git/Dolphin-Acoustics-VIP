@@ -12,6 +12,7 @@ book:
     - OCEAN.qmd
     - Raven.qmd
     - PAMGuard.qmd
+    - ROCCA.qmd
     #- references.qmd
   page-navigation: true
   cover-image: images/DolphinLogo.png

@@ -1,0 +1,182 @@
+---
+title: "ROCCA"
+---
+
+![](images/Curves2026.jpg){width="50%"}
+
+A discovery curve is a graph recording the cumulative number of categories within a particular environment. They are commonly used in ecology to model the number of species discovered in an environment [@ChaoShen2004]. In this project we are using discovery curves to record the number of unique whistle categories defined by the number of whistles analysed.
+
+## Setting Up in R
+
+First we want to sure we have all the necessary packages installed in the console. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.
+
+```{r}
+#| eval: false
+
+# This only needs to be done once
+install.packages("R.matlab")
+install.packages("tidyverse")
+install.packages("writexl")
+install.packages("writecsv")
+```
+
+Then we need to set the working directory to somewhere sensible and load all the necessary libraries.
+
+```{r}
+#| eval: false
+
+library(R.matlab)
+library(tidyverse)
+library(writexl)
+library(writecsv)
+
+# You choose the location for the code
+setwd("C:/Users/Example/Documents/ARTwarp/artwarp-stable-1")
+```
+
+## Saving DATA results From Run 1
+
+```{r}
+#| eval: false
+
+#Read table
+MATLABoutput <- readMat("ARTwarp95FINAL-DTW3-1800-contours.mat")
+str(MATLABoutput)
+
+#Extract DATA
+DATA <- MATLABoutput$DATA
+
+#Convert into an R data frame
+DATA <- as.data.frame(MATLABoutput$DATA)
+
+#Transpose table
+DATA_transposed <- as.data.frame(t(DATA))
+
+### convert list columns to chatacters
+DATA_transposed[] <- lapply(DATA_transposed, function(x) {
+  if (is.list(x)) sapply(x, toString) else x
+})
+
+### save as a csv
+write.csv(DATA_transposed, "Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv")
+```
+
+## Extracting the Reference Contours of First Run
+
+```{r}
+#| eval: false
+
+#Extract weight from NET
+str(MATLABoutput$NET)
+
+#Extract NET
+NET <- MATLABoutput$NET
+str(NET)
+
+#Convert into an R data frame
+NET <- as.data.frame(MATLABoutput$NET)
+
+#Extract weight matrix
+NET.weight <- NET[[1]]$weight
+colnames(NET.weight) <- as.character(seq_len(ncol(NET.weight)))
+
+view(colnames)
+
+NET.weight<-as.data.frame(NET.weight)
+
+write_csv(NET.weight, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv")
+```
+
+
+## Splitting this into Single csv for Each Reference Contour
+
+```{r}
+#| eval: false
+
+df<-read.csv("ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv", header=TRUE) # load csv from previous step
+
+#lapply to make each coloumn into a vector
+
+vector_list <- lapply(df, as.vector)
+
+# Loop through each column, remove NA values, and save it as a separate CSV file
+for (col_name in names(df)) {
+  # Extract the column as a vector
+  column_vector <- df[[col_name]]
+  
+  # Remove NA values from the vector
+  column_vector <- column_vector[!is.na(column_vector)]
+  
+  # Convert the vector to a data frame and keep the original column name
+  column_df <- data.frame(column_vector)
+  names(column_df) <- col_name
+  
+  # Define the file name
+  file_name <- paste0(col_name, ".csv")
+  
+  # Save the data frame as a CSV file
+  write.csv(column_df, file = file_name, row.names = FALSE)
+}
+```
+
+## Returning to Matlab
+
+At this point go back to MATLAB and navigate to code_to_extract_loaded_contours and open it. In line 3 within data=load(…) write the file you are processing results for. Save and then press run.
+
+Open the files 'contourMatrix' and 'categoryLabels' and save them to artwarp-stable-1 as .mat files.
+
+Go back to R!
+
+```{r}
+#Load files and convert to R data frame
+contourMatrix <- readMat("contourMatrix.mat")
+contourMatrix <- as.data.frame(contourMatrix$contourMatrix, check.names = FALSE)
+
+categoryLabels <- readMat("categoryLabels.mat")
+categoryLabels <- as.data.frame(categoryLabels$categoryLabels)
+categoryLabels_transposed <- as.data.frame(t(categoryLabels))
+str(categoryLabels_transposed)
+
+#Make the category labels the column headings
+colnames(contourMatrix) <- categoryLabels_transposed
+library(tibble)
+contourMatrix <- as_tibble(contourMatrix, .name_repair = "minimal")
+
+###Save the data used to plot reference contours
+write_csv(contourMatrix, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-INPUT-CONTOURS.csv")
+```
+
+## 2nd ARTwarp Run
+
+RUN THE REFERENCE CONTOURS IN ARTWARP AND DO THE NEXT PART WITH THOSE RESULTS
+
+Saving the results from run 2
+
+```{r}
+#| eval: false
+
+#Read table
+MATLABoutput2 <- readMat("1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL.mat")
+str(MATLABoutput2)
+
+#Extract DATA
+DATA <- MATLABoutput2$DATA
+
+#Convert into an R data frame
+DATA <- as.data.frame(MATLABoutput2$DATA)
+
+#Transpose table
+DATA_transposed <- as.data.frame(t(DATA))
+
+### convert list columns to chatacters
+DATA_transposed[] <- lapply(DATA_transposed, function(x) {
+  if (is.list(x)) sapply(x, toString) else x
+})
+
+## remove the X and .ctr from the name column
+DATA_transposed$name <- gsub("^X|\\.ctr$", "", DATA_transposed$name)
+
+### save as a csv
+write.csv(DATA_transposed, "Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv")
+```
+

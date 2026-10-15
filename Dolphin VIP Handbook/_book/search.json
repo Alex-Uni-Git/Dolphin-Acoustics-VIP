@@ -198,5 +198,25 @@
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>PAMGuard</span>"
     ]
+  },
+  {
+    "objectID": "ROCCA.html",
+    "href": "ROCCA.html",
+    "title": "4  ROCCA",
+    "section": "",
+    "text": "4.1 Setting Up in R\nA discovery curve is a graph recording the cumulative number of categories within a particular environment. They are commonly used in ecology to model the number of species discovered in an environment (Chao and Shen 2004). In this project we are using discovery curves to record the number of unique whistle categories defined by the number of whistles analysed.\nFirst we want to sure we have all the necessary packages installed. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.\n# This only needs to be done once\ninstall.packages(\"R.matlab\")\ninstall.packages(\"tidyverse\")\ninstall.packages(\"writexl\")\ninstall.packages(\"writecsv\")",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>ROCCA</span>"
+    ]
+  },
+  {
+    "objectID": "ROCCA.html#setting-up-in-r",
+    "href": "ROCCA.html#setting-up-in-r",
+    "title": "4  ROCCA",
+    "section": "",
+    "text": "Chao, A., and TJ Shen. 2004. Nonparametric Prediction in Species Sampling. Hsin-Chu, 30043, Taiwan. https://link.springer.com/article/10.1198/108571104X3262#author-information.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>ROCCA</span>"
+    ]
   }
 ]
