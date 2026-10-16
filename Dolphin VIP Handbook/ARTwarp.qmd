@@ -1,0 +1,102 @@
+---
+title: "ARTwarp"
+---
+
+![](images/ARTwarp/MATLAB.png)
+
+ARTwarp is an unsupervised neural network which categorises patterns and is a method of categorisation for bioacoustics signals [@DeeckeJanik2006], which combines an adaptive resonance theory algorithm and dynamic time warping. 
+
+It uses the adaptive resonance theory neural network, ART2, developed by Carpenter and Grossberg [@CarpenterGrossberg1987]. ART2 is a self-organising neural network, and when given a sequence of input patterns, it compares each to a set of reference patterns, each representing a separate category. An input pattern is placed into the category it is most similar to. The network is set with an attention vigilance parameter. This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. This will also determine how fine or coarse the categories will be [@CarpenterGrossberg1987]. When an input pattern is placed in a category, the reference pattern is altered to incorporate the features of all input patterns present in that category. If an input pattern does not match any existing categories, it is made the reference pattern of a new category [@CarpenterGrossberg1987] [@DeeckeJanik2006] In the context of bioacoustics signals, the input patterns are contours, and in ARTwarp, the attention vigilance parameter is referred to as the vigilance parameter.
+
+
+The ART2 algorithm was modified in two ways for ARTwarp. Firstly, it was altered to use dynamic time warping when calculating the similarity between an input contour and a reference contour [@DeeckeJanik2006]. Dynamic time warping (DTW) was developed for the study of human speech and is an algorithm that will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. Considering how variations in speaking rate are commonplace in human communication, this algorithm has removed time differences between speaking patterns, allowing for easier word recognition[@Rabineretal1978] [@SakoeChiba1978]. 
+
+This was included in ARTwarp to account for the variation that occurs in the duration of delphinid whistles. The DTW algorithm in ARTwarp is the same as that used by Sakoe and Chiba [@SakoeChiba1978] and Buck and Tyack [@BuckandTyack1993]. In ARTwarp, the amount of time warping was increased to three frequency points, in contrast to the two points that were permitted previously by Buck and Tyack [@BuckandTyack1993] and Sakoe and Chiba [@SakoeChiba1978] ([@DeeckeJanik2006]).
+
+
+You will need MATLAB to run ARTwarp. The recommended version is MATLAB2024B. You can download and install it here:
+
+https://uk.mathworks.com/help/install/install-products.html?s_tid=CRUX_topnav
+
+Download the Source code for ARTwarp and place in a pathway that can be accessed through MATLAB. 
+
+ARTwarp 1st release: https://github.com/dolphin-acoustics-vip/artwarp/releases
+
+
+## ARTwarp Whistle Categorisation
+
+1. Open MATLAB and navigate to the ARTwarp code. Remember! ARTwarp will not be able to load data or run if it is stored on a university one drive.
+
+![](images/ARTwarp/MATLABOpen.png)
+
+2.  Type ARTwarp_csv in the Command Window and press enter. The window shown below will appear.
+
+![](images/ARTwarp/ARTwarpOpen.png)
+
+3.  Click ‘File’ in the top left corner and then select “Load Frequency Contours (*.ctr)” (It does have the option to add .csv but this does not function). This will cause a window to appear where you can select the folder that contains the .ctrs you wish to analyse. 
+
+![](images/ARTwarp/SelectCTRs.png)
+
+4. Click ‘Analyse’ and then ‘Run Categorisation’ and the following menu will appear.
+
+![](images/ARTwarp/RunCategorisation.png){width="50%"}
+
+**Warp Factor Level:**  This determine how much time warping is done to the contour during analysis. Dynamic time warping will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. This can be set to a value between 1-3.
+
+**Vigilance:** This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. The vigilance parameter can be set to any value between 0-99%, the recommended vigilance parameter for the identification of biologically relevant whistles is 96%. 
+
+**Bias:**
+
+**Learning Rate:** This refers to the extent by which the length of a reference contour can be altered to make it more similar to a new contour that has been added to the category. The recommended value for this is 10% ie 0.1 however this can be altered to suit your data’s needs. 
+
+**Maximum Number of Categories:** This is the maximum number of categories 
+ARTwarp is allowed to make during analysis. This should be set to be the same as the number of contours that are loaded to analyse. 
+
+**Maximum Number of Iterations:** This determines the maximum number of times ARTwarp can analyse the contours. Resample Contours: This should be set if you have contours with different temporal resolutions. We suggest 10.00ms as a resample value. 
+
+
+5. Click ‘OK’ to start the analysis. This window will appear.
+
+![ARTwarp Analysis of Whistle Contours](images/ARTwarp/ARTwarpAnalysis.png)
+
+The top left panel shows the contour currently being analysed in red. Match refers to show similar the contour is to the reference contour of the category it is placed in (The category into which the contour is placed is the Neuron where the contour is in red). It additionally displays the iterations ARTwarp is currently running, where it is within the group of contours it is being analysed, how many whistles have been reclassified, which refers to how many contours have been move from the category they were in at the start of the iteration to a new category to which their have a higher match.
+
+
+6. Tips for running large datasets: ARTwarp will run faster if you close the ARTwarp window. It will through up an error in the MATLAB command window but then it will continue to run as normal. However, once the ARTwarp window has been closed it cannot be reopened and 
+therefore you cannot view the reference contours in this manner.
+
+7. Once the run has completed you can view the following results in the ARTwarp window by going to ‘Analyse’ and clicking ‘Plot Categorisation’
+
+![Analyse -> Plot Categorisation](images/ARTwarp/PlotCategorisation.png){width="50%"}
+
+This will cause a new window to appear where you can see the reference contour for each category and the contours that are in each of the categories. However, when using larger datasets it is difficult to see the individual contours.
+
+![Plots can become difficult to read](images/ARTwarp/BusyPlots.png)
+
+Once you have plotted the categorisation if you click on ‘Analyse’ again you will have the following options:
+
+![Select Plot Categorisation 2](images/ARTwarp/PlotCategorisation2.png){width="50%"}
+
+Clicking on ‘Plot Categorisation 2’ will result in the categories being plotted again but in a different format. 
+
+![2nd Plots Often Clearer](images/ARTwarp/LessBusyPlots.png)
+
+8. A MAT file containing the results will be produced for each iteration and for the final iteration and saved in the folder that contains the ARTwarp code. These can be opened in MATLAB by double-clicking. 
+
+![](images/ARTwarp/OutputInfo.png){width="25%"}
+
+9. Within the ‘Data’ tab the category and match for each contour analysed can be found.
+
+![Data Tab](images/ARTwarp/DataTab.png)
+
+10. Within the ‘Net’ tab the contours for the reference contours for each category in the 
+‘weight’ tab.
+
+![Net Tab](images/ARTwarp/NetTab.png){width="25%"}
+
+This output can then be used to complete statistical analysis including making Discovery Curves (see \@ref(curves))
+
+
+
+
+**This page was adapted from a handbook written by Christina (Rosie) Day-Reader: crdd@st-andrews.ac.uk**
