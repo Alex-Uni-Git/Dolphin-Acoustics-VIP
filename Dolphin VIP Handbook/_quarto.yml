@@ -13,7 +13,7 @@ book:
     - Raven.qmd
     - PAMGuard.qmd
     - ROCCA.qmd
-    - ARTwarp
+    - ARTwarp.qmd
     - DiscoveryCurves.qmd
     - references.qmd
   page-navigation: true
