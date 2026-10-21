@@ -130,8 +130,6 @@ The following information is stored within this file.
 
 
 
-This output can then be used to complete statistical analysis including making Discovery Curves (see \@ref(curves))
-
 
 
 **This page was adapted from a handbook written by Christina (Rosie) Day-Reader: crdd@st-andrews.ac.uk**

@@ -87,7 +87,6 @@ NET.weight<-as.data.frame(NET.weight)
 write_csv(NET.weight, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv")
 ```
 
-
 ## Splitting this into Single csv for Each Reference Contour
 
 ```{r}
@@ -128,6 +127,9 @@ Open the files 'contourMatrix' and 'categoryLabels' and save them to artwarp-sta
 Go back to R!
 
 ```{r}
+#| eval: false
+
+
 #Load files and convert to R data frame
 contourMatrix <- readMat("contourMatrix.mat")
 contourMatrix <- as.data.frame(contourMatrix$contourMatrix, check.names = FALSE)
@@ -180,7 +182,6 @@ DATA_transposed$name <- gsub("^X|\\.ctr$", "", DATA_transposed$name)
 write.csv(DATA_transposed, "Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv")
 ```
 
-
 ## Matching the 1st Run to 2nd Run
 
 Code to match the second run to the 1st run
@@ -218,7 +219,7 @@ write.csv(df1_map, "Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories
 ```
 
 ```{r}
-#|eval: false
+#| eval: false
 
 ##### Match the input contours from run 1 to the categories they are in run 2
 df_map <- read.csv("Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories.csv")#list of categories  contains coloumns named category (categories from run 1), ref-run-cats (matching categories from run2)"
@@ -302,6 +303,7 @@ write_csv(NET.weight, "Sarasota-vp95-DTW3-vp95-dtw2-1800-contours-REFERENCE-CONT
 ```
 
 ## Contructing Discovery Curves
+
 Make dataframe for discovery curve to make discovery curve in matlab
 
 ```{r}
@@ -328,20 +330,14 @@ write_xlsx(DATA_DC, "sarasora-VP95-DTW3-VP95-DTW2-ARTwarp-run-DC.xlsx")
 ```
 
 # Discovery Curves in R:
+
 Script by Tom Jenks 28/1/2026
 
+Can run with any type of discovery curve data really. It assumes you have a data structure that has the following columns: name \| category \| match \| ref_run_cat
 
-Can run with any type of discovery curve data really. It assumes you have a data structure that has the following
-columns:
-name | category | match | ref_run_cat
+name = file name category = the category the whistle was placed in after the first ARTwarp run match = the % match that was used to place the whistle in that category ref_run_cat = the category the whistle was placed in in the second ARTwarp run
 
-name = file name
-category = the category the whistle was placed in after the first ARTwarp run
-match = the % match that was used to place the whistle in that category
-ref_run_cat = the category the whistle was placed in in the second ARTwarp run
-
-But this can be run with the DATA_filtered dataframe produced above 
-You may have some variation of this file structure, perhaps just the reference category and filename - as long as you have a column that lists the category. Results from the run you want to graph - then that's okay
+But this can be run with the DATA_filtered dataframe produced above You may have some variation of this file structure, perhaps just the reference category and filename - as long as you have a column that lists the category. Results from the run you want to graph - then that's okay
 
 ```{r}
 #| eval: false
@@ -652,11 +648,11 @@ ggsave(width=22,
 )
 ```
 
+CODE TO PLOT REFERENCE CONTOURS FIGURES AND ALL CONTOUR FIGURES BY Rosie Day (crdd), Emily McCloskey (egm25) and Amelia Goetz(ag410)
 
-CODE TO PLOT REFERENCE CONTOURS FIGURES AND ALL CONTOUR FIGURES 
-BY Rosie Day (crdd), Emily McCloskey (egm25) and Amelia Goetz(ag410) 
+```{r}
+#| eval: false
 
-```{r, eval=FALSE}
 #First, the working directory is set.
 setwd("C:/Users/chris/Documents/R/ARTWARP-sarasota-ref-contours-run/OCT-25-REDO")
 
@@ -904,7 +900,4 @@ for(cat in categories){
 
 ```
 
-Alex!
-Write/find intro to discovery curves
-Finish putting in code
-Add credits
+Alex! Write/find intro to discovery curves Finish putting in code Add credits

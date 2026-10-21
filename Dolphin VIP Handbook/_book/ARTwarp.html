@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>5&nbsp; ARTwarp – Dolphin VIP Handbook</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./DiscoveryCurves.html" rel="next">
+<link href="./ROCCA.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-631496449bf32ff9b0bb69a6bfd9195d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ARTwarp.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">ARTwarp</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Dolphin VIP Handbook</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./OCEAN.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">OCEAN</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Raven.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Raven</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./PAMGuard.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">PAMGuard</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ROCCA.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Real-time Odontocete Call Classification Algorithm (ROCCA)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ARTwarp.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">ARTwarp</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DiscoveryCurves.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#artwarp-whistle-categorisation" id="toc-artwarp-whistle-categorisation" class="nav-link active" data-scroll-target="#artwarp-whistle-categorisation"><span class="header-section-number">5.1</span> ARTwarp Whistle Categorisation</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">ARTwarp</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="images/ARTwarp/MATLAB.png" class="img-fluid"></p>
+<p>ARTwarp is an unsupervised neural network which categorises patterns and is a method of categorisation for bioacoustics signals <span class="citation" data-cites="DeeckeJanik2006">(<a href="references.html#ref-DeeckeJanik2006" role="doc-biblioref">Deeke and Janik 2006</a>)</span>, which combines an adaptive resonance theory algorithm and dynamic time warping.</p>
+<p>It uses the adaptive resonance theory neural network, ART2, developed by Carpenter and Grossberg <span class="citation" data-cites="CarpenterGrossberg1987">(<a href="references.html#ref-CarpenterGrossberg1987" role="doc-biblioref">Carpenter and Grossberg 1987</a>)</span>. ART2 is a self-organising neural network, and when given a sequence of input patterns, it compares each to a set of reference patterns, each representing a separate category. An input pattern is placed into the category it is most similar to. The network is set with an attention vigilance parameter. This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. This will also determine how fine or coarse the categories will be <span class="citation" data-cites="CarpenterGrossberg1987">(<a href="references.html#ref-CarpenterGrossberg1987" role="doc-biblioref">Carpenter and Grossberg 1987</a>)</span>. When an input pattern is placed in a category, the reference pattern is altered to incorporate the features of all input patterns present in that category. If an input pattern does not match any existing categories, it is made the reference pattern of a new category <span class="citation" data-cites="CarpenterGrossberg1987">(<a href="references.html#ref-CarpenterGrossberg1987" role="doc-biblioref">Carpenter and Grossberg 1987</a>)</span> <span class="citation" data-cites="DeeckeJanik2006">(<a href="references.html#ref-DeeckeJanik2006" role="doc-biblioref">Deeke and Janik 2006</a>)</span> In the context of bioacoustics signals, the input patterns are contours, and in ARTwarp, the attention vigilance parameter is referred to as the vigilance parameter.</p>
+<p>The ART2 algorithm was modified in two ways for ARTwarp. Firstly, it was altered to use dynamic time warping when calculating the similarity between an input contour and a reference contour <span class="citation" data-cites="DeeckeJanik2006">(<a href="references.html#ref-DeeckeJanik2006" role="doc-biblioref">Deeke and Janik 2006</a>)</span>. Dynamic time warping (DTW) was developed for the study of human speech and is an algorithm that will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. Considering how variations in speaking rate are commonplace in human communication, this algorithm has removed time differences between speaking patterns, allowing for easier word recognition<span class="citation" data-cites="Rabineretal1978">(<a href="references.html#ref-Rabineretal1978" role="doc-biblioref">Rabiner et al. 1978</a>)</span> <span class="citation" data-cites="SakoeChiba1978">(<a href="references.html#ref-SakoeChiba1978" role="doc-biblioref">Sakoe and Chiba 1978</a>)</span>.</p>
+<p>This was included in ARTwarp to account for the variation that occurs in the duration of delphinid whistles. The DTW algorithm in ARTwarp is the same as that used by Sakoe and Chiba <span class="citation" data-cites="SakoeChiba1978">(<a href="references.html#ref-SakoeChiba1978" role="doc-biblioref">Sakoe and Chiba 1978</a>)</span> and Buck and Tyack <span class="citation" data-cites="BuckandTyack1993">(<a href="references.html#ref-BuckandTyack1993" role="doc-biblioref">Buck and Tyack 1993</a>)</span>. In ARTwarp, the amount of time warping was increased to three frequency points, in contrast to the two points that were permitted previously by Buck and Tyack <span class="citation" data-cites="BuckandTyack1993">(<a href="references.html#ref-BuckandTyack1993" role="doc-biblioref">Buck and Tyack 1993</a>)</span> and Sakoe and Chiba <span class="citation" data-cites="SakoeChiba1978">(<a href="references.html#ref-SakoeChiba1978" role="doc-biblioref">Sakoe and Chiba 1978</a>)</span> (<span class="citation" data-cites="DeeckeJanik2006">(<a href="references.html#ref-DeeckeJanik2006" role="doc-biblioref">Deeke and Janik 2006</a>)</span>).</p>
+<p>You will need MATLAB to run ARTwarp. The recommended version is MATLAB2024B. You can download and install it here:</p>
+<p>https://uk.mathworks.com/help/install/install-products.html?s_tid=CRUX_topnav</p>
+<p>Download the Source code for ARTwarp and place in a pathway that can be accessed through MATLAB.</p>
+<p>ARTwarp 1st release: https://github.com/dolphin-acoustics-vip/artwarp/releases</p>
+<section id="artwarp-whistle-categorisation" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="artwarp-whistle-categorisation"><span class="header-section-number">5.1</span> ARTwarp Whistle Categorisation</h2>
+<ol type="1">
+<li>Open MATLAB and navigate to the ARTwarp code. Remember! ARTwarp will not be able to load data or run if it is stored on a university one drive.</li>
+</ol>
+<p><img src="images/ARTwarp/MATLABOpen.png" class="img-fluid"></p>
+<ol start="2" type="1">
+<li>Type ARTwarp_csv in the Command Window and press enter. The window shown below will appear.</li>
+</ol>
+<p><img src="images/ARTwarp/ARTwarpOpen.png" class="img-fluid"></p>
+<ol start="3" type="1">
+<li>Click ‘File’ in the top left corner and then select “Load Frequency Contours (*.ctr)” (It does have the option to add .csv but this does not function). This will cause a window to appear where you can select the folder that contains the .ctrs you wish to analyse.</li>
+</ol>
+<p><img src="images/ARTwarp/SelectCTRs.png" class="img-fluid"></p>
+<ol start="4" type="1">
+<li>Click ‘Analyse’ and then ‘Run Categorisation’ and the following menu will appear.</li>
+</ol>
+<p><img src="images/ARTwarp/RunCategorisation.png" class="img-fluid" style="width:50.0%"></p>
+<p><strong>Warp Factor Level:</strong> This determine how much time warping is done to the contour during analysis. Dynamic time warping will compress or expand the time domain of a signal to increase the likelihood of the frequency overlapping between a time-warped signal and a reference signal. This can be set to a value between 1-3.</p>
+<p><strong>Vigilance:</strong> This determines the degree of similarity required between an input pattern and a reference pattern for the input to be placed in that category. The vigilance parameter can be set to any value between 0-99%, the recommended vigilance parameter for the identification of biologically relevant whistles is 96%.</p>
+<p><strong>Bias:</strong></p>
+<p><strong>Learning Rate:</strong> This refers to the extent by which the length of a reference contour can be altered to make it more similar to a new contour that has been added to the category. The recommended value for this is 10% ie 0.1 however this can be altered to suit your data’s needs.</p>
+<p><strong>Maximum Number of Categories:</strong> This is the maximum number of categories ARTwarp is allowed to make during analysis. This should be set to be the same as the number of contours that are loaded to analyse.</p>
+<p><strong>Maximum Number of Iterations:</strong> This determines the maximum number of times ARTwarp can analyse the contours. Resample Contours: This should be set if you have contours with different temporal resolutions. We suggest 10.00ms as a resample value.</p>
+<ol start="5" type="1">
+<li>Click ‘OK’ to start the analysis. This window will appear.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/ARTwarpAnalysis.png" class="img-fluid figure-img"></p>
+<figcaption>ARTwarp Analysis of Whistle Contours</figcaption>
+</figure>
+</div>
+<p>The top left panel shows the contour currently being analysed in red. Match refers to show similar the contour is to the reference contour of the category it is placed in (The category into which the contour is placed is the Neuron where the contour is in red). It additionally displays the iterations ARTwarp is currently running, where it is within the group of contours it is being analysed, how many whistles have been reclassified, which refers to how many contours have been move from the category they were in at the start of the iteration to a new category to which their have a higher match.</p>
+<ol start="6" type="1">
+<li><p>Tips for running large datasets: ARTwarp will run faster if you close the ARTwarp window. It will through up an error in the MATLAB command window but then it will continue to run as normal. However, once the ARTwarp window has been closed it cannot be reopened and therefore you cannot view the reference contours in this manner.</p></li>
+<li><p>Once the run has completed you can view the following results in the ARTwarp window by going to ‘Analyse’ and clicking ‘Plot Categorisation’</p></li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/PlotCategorisation.png" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Analyse -&gt; Plot Categorisation</figcaption>
+</figure>
+</div>
+<p>This will cause a new window to appear where you can see the reference contour for each category and the contours that are in each of the categories. However, when using larger datasets it is difficult to see the individual contours.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/BusyPlots.png" class="img-fluid figure-img"></p>
+<figcaption>Plots can become difficult to read</figcaption>
+</figure>
+</div>
+<p>Once you have plotted the categorisation if you click on ‘Analyse’ again you will have the following options:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/PlotCategorisation2.png" class="img-fluid figure-img" style="width:50.0%"></p>
+<figcaption>Select Plot Categorisation 2</figcaption>
+</figure>
+</div>
+<p>Clicking on ‘Plot Categorisation 2’ will result in the categories being plotted again but in a different format.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/LessBusyPlots.png" class="img-fluid figure-img"></p>
+<figcaption>2nd Plots Often Clearer</figcaption>
+</figure>
+</div>
+<ol start="8" type="1">
+<li>A MAT file containing the results will be produced for each iteration and for the final iteration and saved in the folder that contains the ARTwarp code. These can be opened in MATLAB by double-clicking.</li>
+</ol>
+<p><img src="images/ARTwarp/OutputInfo.png" class="img-fluid" style="width:25.0%"></p>
+<ol start="9" type="1">
+<li>Within the ‘Data’ tab the category and match for each contour analysed can be found.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/DataTab.png" class="img-fluid figure-img"></p>
+<figcaption>Data Tab</figcaption>
+</figure>
+</div>
+<ol start="10" type="1">
+<li>Within the ‘Net’ tab the contours for the reference contours for each category in the ‘weight’ tab.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ARTwarp/NetTab.png" class="img-fluid figure-img" style="width:25.0%"></p>
+<figcaption>Net Tab</figcaption>
+</figure>
+</div>
+<p>This output can then be used to complete statistical analysis including making Discovery Curves (see @ref(curves))</p>
+<p><strong>This page was adapted from a handbook written by Christina (Rosie) Day-Reader: crdd@st-andrews.ac.uk</strong></p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-BuckandTyack1993" class="csl-entry" role="listitem">
+Buck, JR., and PL Tyack. 1993. <em>A Quantitative Measure of Similarity for Tursiops Truncatus Signature Whistles</em>. MIT, Cambridge 02139-4207. <a href="https://pubmed.ncbi.nlm.nih.gov/8270729/">https://pubmed.ncbi.nlm.nih.gov/8270729/</a>.
+</div>
+<div id="ref-CarpenterGrossberg1987" class="csl-entry" role="listitem">
+Carpenter, GA., and S Grossberg. 1987. <em>ART 2: Self-Organization of Stable Category Recognition Codes for Analogue Input Patterns</em>. <a href="https://sites.bu.edu/steveg/files/2016/06/CarGro1987AppliedOptics.pdf">https://sites.bu.edu/steveg/files/2016/06/CarGro1987AppliedOptics.pdf</a>.
+</div>
+<div id="ref-DeeckeJanik2006" class="csl-entry" role="listitem">
+Deeke, Volker B., and Vincent M Janik. 2006. <em>Automated Categorization of Bioacoustic Signals: Avoiding Perceptual Pitfalls</em>. 2202 Main Mall, Vancouver BC V6T 1Z4 Canada. <a href="https://pubmed.ncbi.nlm.nih.gov/16454318/">https://pubmed.ncbi.nlm.nih.gov/16454318/</a>.
+</div>
+<div id="ref-Rabineretal1978" class="csl-entry" role="listitem">
+Rabiner, L., A. Rosenberg, and S Levinson. 1978. <em>Considerations in Dynamic Time Warping Algorithms for Discrete Word Recognition</em>. Murray Hill, NJ, USA. <a href="https://ieeexplore.ieee.org/document/1163164/authors">https://ieeexplore.ieee.org/document/1163164/authors</a>.
+</div>
+<div id="ref-SakoeChiba1978" class="csl-entry" role="listitem">
+Sakoe, H., and S Chiba. 1978. <em>Dynamic Programming Algorithm Optimization for Spoken Word Recognition</em>. Nippon Electric Company Limited, Japan. <a href="https://ieeexplore.ieee.org/document/1163055/authors">https://ieeexplore.ieee.org/document/1163055/authors</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./ROCCA.html" class="pagination-link" aria-label="Real-time Odontocete Call Classification Algorithm (ROCCA)">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Real-time Odontocete Call Classification Algorithm (ROCCA)</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./DiscoveryCurves.html" class="pagination-link" aria-label="Discovery Curves">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
