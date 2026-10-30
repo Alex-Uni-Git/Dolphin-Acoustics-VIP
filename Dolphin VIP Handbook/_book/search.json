@@ -269,7 +269,7 @@
     "section": "",
     "text": "6.1 Setting Up in R\nA discovery curve is a graph recording the cumulative number of categories within a particular environment. They are commonly used in ecology to model the number of species discovered in an environment (Chao and Shen 2004). In this project we are using discovery curves to record the number of unique whistle categories defined by the number of whistles analysed.\nFirst we want to sure we have all the necessary packages installed in the console. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.\n# This only needs to be done once\ninstall.packages(\"R.matlab\")\ninstall.packages(\"tidyverse\")\ninstall.packages(\"writexl\")\ninstall.packages(\"writecsv\")\nThen we need to set the working directory to somewhere sensible and load all the necessary libraries.\nlibrary(R.matlab)\nlibrary(tidyverse)\nlibrary(writexl)\nlibrary(writecsv)\n\n# You choose the location for the code\nsetwd(\"C:/Users/Example/Documents/ARTwarp/artwarp-stable-1\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -280,7 +280,7 @@
     "section": "6.2 Saving DATA results From Run 1",
     "text": "6.2 Saving DATA results From Run 1\n\n#Read table\nMATLABoutput &lt;- readMat(\"ARTwarp95FINAL-DTW3-1800-contours.mat\")\nstr(MATLABoutput)\n\n#Extract DATA\nDATA &lt;- MATLABoutput$DATA\n\n#Convert into an R data frame\nDATA &lt;- as.data.frame(MATLABoutput$DATA)\n\n#Transpose table\nDATA_transposed &lt;- as.data.frame(t(DATA))\n\n### convert list columns to chatacters\nDATA_transposed[] &lt;- lapply(DATA_transposed, function(x) {\n  if (is.list(x)) sapply(x, toString) else x\n})\n\n### save as a csv\nwrite.csv(DATA_transposed, \"Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -291,7 +291,7 @@
     "section": "6.3 Extracting the Reference Contours of First Run",
     "text": "6.3 Extracting the Reference Contours of First Run\n\n#Extract weight from NET\nstr(MATLABoutput$NET)\n\n#Extract NET\nNET &lt;- MATLABoutput$NET\nstr(NET)\n\n#Convert into an R data frame\nNET &lt;- as.data.frame(MATLABoutput$NET)\n\n#Extract weight matrix\nNET.weight &lt;- NET[[1]]$weight\ncolnames(NET.weight) &lt;- as.character(seq_len(ncol(NET.weight)))\n\nview(colnames)\n\nNET.weight&lt;-as.data.frame(NET.weight)\n\nwrite_csv(NET.weight, \"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -302,7 +302,7 @@
     "section": "6.4 Splitting this into Single csv for Each Reference Contour",
     "text": "6.4 Splitting this into Single csv for Each Reference Contour\n\ndf&lt;-read.csv(\"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv\", header=TRUE) # load csv from previous step\n\n#lapply to make each coloumn into a vector\n\nvector_list &lt;- lapply(df, as.vector)\n\n# Loop through each column, remove NA values, and save it as a separate CSV file\nfor (col_name in names(df)) {\n  # Extract the column as a vector\n  column_vector &lt;- df[[col_name]]\n  \n  # Remove NA values from the vector\n  column_vector &lt;- column_vector[!is.na(column_vector)]\n  \n  # Convert the vector to a data frame and keep the original column name\n  column_df &lt;- data.frame(column_vector)\n  names(column_df) &lt;- col_name\n  \n  # Define the file name\n  file_name &lt;- paste0(col_name, \".csv\")\n  \n  # Save the data frame as a CSV file\n  write.csv(column_df, file = file_name, row.names = FALSE)\n}",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -313,7 +313,7 @@
     "section": "6.5 Returning to Matlab",
     "text": "6.5 Returning to Matlab\nAt this point go back to MATLAB and navigate to code_to_extract_loaded_contours and open it. In line 3 within data=load(…) write the file you are processing results for. Save and then press run.\nOpen the files ‘contourMatrix’ and ‘categoryLabels’ and save them to artwarp-stable-1 as .mat files.\nGo back to R!\n\n#Load files and convert to R data frame\ncontourMatrix &lt;- readMat(\"contourMatrix.mat\")\ncontourMatrix &lt;- as.data.frame(contourMatrix$contourMatrix, check.names = FALSE)\n\ncategoryLabels &lt;- readMat(\"categoryLabels.mat\")\ncategoryLabels &lt;- as.data.frame(categoryLabels$categoryLabels)\ncategoryLabels_transposed &lt;- as.data.frame(t(categoryLabels))\nstr(categoryLabels_transposed)\n\n#Make the category labels the column headings\ncolnames(contourMatrix) &lt;- categoryLabels_transposed\nlibrary(tibble)\ncontourMatrix &lt;- as_tibble(contourMatrix, .name_repair = \"minimal\")\n\n###Save the data used to plot reference contours\nwrite_csv(contourMatrix, \"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-INPUT-CONTOURS.csv\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -324,7 +324,7 @@
     "section": "6.6 2nd ARTwarp Run",
     "text": "6.6 2nd ARTwarp Run\nRUN THE REFERENCE CONTOURS IN ARTWARP AND DO THE NEXT PART WITH THOSE RESULTS\nSaving the results from run 2\n\n#Read table\nMATLABoutput2 &lt;- readMat(\"1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL.mat\")\nstr(MATLABoutput2)\n\n#Extract DATA\nDATA &lt;- MATLABoutput2$DATA\n\n#Convert into an R data frame\nDATA &lt;- as.data.frame(MATLABoutput2$DATA)\n\n#Transpose table\nDATA_transposed &lt;- as.data.frame(t(DATA))\n\n### convert list columns to chatacters\nDATA_transposed[] &lt;- lapply(DATA_transposed, function(x) {\n  if (is.list(x)) sapply(x, toString) else x\n})\n\n## remove the X and .ctr from the name column\nDATA_transposed$name &lt;- gsub(\"^X|\\\\.ctr$\", \"\", DATA_transposed$name)\n\n### save as a csv\nwrite.csv(DATA_transposed, \"Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -335,7 +335,7 @@
     "section": "6.7 Matching the 1st Run to 2nd Run",
     "text": "6.7 Matching the 1st Run to 2nd Run\nCode to match the second run to the 1st run\n\n#Next, all files necessary for the analysis are loaded into R.\ndf1 &lt;- read.table(\"Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv\", header=T, sep=\",\" ) # add the results from run1\ndf2&lt;-read.table(\"Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv\", header=T, sep=\",\")# add the results from run2 (ref run) -the previous step\n\n#### make variables into factors\ndf1$category&lt;-as.factor(df1$category)\ndf2$name&lt;-as.factor(df2$name)\n\n# Make sure dplyr is loaded\nlibrary(dplyr)\n\n# Join based on df1$category and df2$name--&gt; get the referecne contour run category to match the input category from the first run\ndf1_updated &lt;- df1 %&gt;%\n  left_join(df2 %&gt;% select(name, category), by = c(\"category\" = \"name\")) %&gt;%\n  rename(`ref.run.cat` = category.y) #%&gt;%\n\n\n# make a map\ndf1_map &lt;- df1 %&gt;%\n  left_join(df2 %&gt;% select(name, category), by = c(\"category\" = \"name\")) %&gt;%\n  rename(`ref.run.cat` = category.y) %&gt;%\nselect(category = category, match, `ref.run.cat`)\n\n### save as a csv\nwrite.csv(df1_updated,\"Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-joined-RESULTS.csv\")\nwrite.csv(df1_map, \"Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories.csv\")\n\n\n##### Match the input contours from run 1 to the categories they are in run 2\ndf_map &lt;- read.csv(\"Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-matched-categories.csv\")#list of categories  contains coloumns named category (categories from run 1), ref-run-cats (matching categories from run2)\"\ndf_data &lt;- read.csv(\"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-INPUT-CONTOURS.csv\")     # input contours of 1st runcolumns named by category1\n\n\ndf_map &lt;- unique(df_map)## remove the duplicated categories from df_map\ndf_map$category1 &lt;- as.character(df_map$category) ## change category1 to a character \n\n\n\norig_names &lt;- names(df_data)## make a list of the names from df_data\nclean_names &lt;- sub(\"^X\", \"\", orig_names)       # remove leading X\nclean_names &lt;- sub(\"\\\\..*$\", \"\", clean_names) # remove .anything suffix\n\nlookup &lt;- setNames(df_map$ref.run.cat, df_map$category1) # match the categorie3s between the two runs\nnew_names &lt;- lookup[clean_names]\n\nnames(df_data) &lt;- new_names\n\n# Diagnostics\nunmatched &lt;- clean_names[is.na(new_names)]\nif(length(unmatched) &gt; 0){\n  cat(\"\\n⚠️ WARNING: Some column names did not match any category1 value:\\n\")\n  print(unique(unmatched))\n} else {\n  cat(\"\\n✅ All columns successfully matched!\\n\")\n}\n\n# Save renamed file\nwrite.csv(df_data, \"VP95-DTW3VP95-DTW2-1800-contours-matched-Run2-cat-INPUT-CONTOURS.csv\", row.names = FALSE)\ncat(\"\\n✅ Output saved: csv2_renamed.csv\\n\")\n\n\n#Remove single whistle categories\nDATA &lt;- read.csv(\"Sarasota-VP5-DTW3-VP95-DTW2-1800-contours-joined-RESULTS.csv\") # run 1 categories is title and run 2 categories is ref.run.cat\n\n\nDATA_filtered &lt;- DATA %&gt;% \n  group_by(ref.run.cat) %&gt;%\n  filter(n() &gt; 1) %&gt;%\n  ungroup()\n\n# Categories that were deleted (had only one observation)\ndeleted_categories &lt;- DATA %&gt;%\n  group_by(ref.run.cat) %&gt;%\n  filter(n() == 1) %&gt;%\n  pull(ref.run.cat) %&gt;%\n  unique()\ndeleted_categories\n\nwrite.csv(\"sarasora-VP95-DTW3-VP95-DTW2-ARTwarp-run-single-removed.csv\")\n###############################################################################\n###############################################################################\n## get reference contours from run 2\n\n#Extract weight from NET\nstr(MATLABoutput2$NET)\n\n#Extract NET\nNET &lt;- MATLABoutput2$NET\nstr(NET)\n\n#Convert into an R data frame\nNET &lt;- as.data.frame(MATLABoutput2$NET)\n\n#Extract weight matrix\nNET.weight &lt;- NET[[1]]$weight\ncolnames(NET.weight) &lt;- as.character(seq_len(ncol(NET.weight)))\n\nview(colnames)\n\nNET.weight&lt;-as.data.frame(NET.weight)\n\nwrite_csv(NET.weight, \"Sarasota-vp95-DTW3-vp95-dtw2-1800-contours-REFERENCE-CONTOURS.csv\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -346,7 +346,7 @@
     "section": "6.8 Contructing Discovery Curves",
     "text": "6.8 Contructing Discovery Curves\nMake dataframe for discovery curve to make discovery curve in matlab\n\nDATA_DC &lt;- tibble(\n  species = \"Tursiops\", #write the species name\n  category = DATA_filtered$ref.run.cat, \n  random_value = runif(nrow(DATA_filtered))\n)\n\n#Order data by the random value\nDATA_DC &lt;- DATA_DC %&gt;% \n  arrange(random_value)\n\n#Make category a numeric value \nDATA_DC &lt;- DATA_DC %&gt;% \n  mutate(category = as.numeric(as.character(category)))\n\n#Save this dataframe as an excel workbook\n###Use the format ‘species-vigilance#-timewarping#-location/extrainfo-ARTwarp-DC’\n###E.g. 'pc-VP96-DTW3-VIP-TRAINING-DC.xlsx'\nwrite_xlsx(DATA_DC, \"sarasora-VP95-DTW3-VP95-DTW2-ARTwarp-run-DC.xlsx\")",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discovery Curves</span>"
     ]
   },
@@ -357,7 +357,7 @@
     "section": "",
     "text": "Buck, JR., and PL Tyack. 1993. A Quantitative Measure of Similarity\nfor Tursiops Truncatus Signature Whistles. MIT, Cambridge\n02139-4207. https://pubmed.ncbi.nlm.nih.gov/8270729/.\n\n\nCarpenter, GA., and S Grossberg. 1987. ART 2: Self-Organization of\nStable Category Recognition Codes for Analogue Input Patterns. https://sites.bu.edu/steveg/files/2016/06/CarGro1987AppliedOptics.pdf.\n\n\nChao, A., and TJ Shen. 2004. Nonparametric Prediction in Species\nSampling. Hsin-Chu, 30043, Taiwan. https://link.springer.com/article/10.1198/108571104X3262#author-information.\n\n\nCharif, R. A., A. M. Waack, and L. M. Strickman. 2010. Raven Pro 1.4\nUser’s Manual. Ithaca, NY. https://www.ravensoundsoftware.com/wp-content/uploads/2017/11/Raven14UsersManual.pdf.\n\n\nDeeke, Volker B., and Vincent M Janik. 2006. Automated\nCategorization of Bioacoustic Signals: Avoiding Perceptual\nPitfalls. 2202 Main Mall, Vancouver BC V6T 1Z4 Canada. https://pubmed.ncbi.nlm.nih.gov/16454318/.\n\n\nErbe, Christine., and Chong Wei. 2025. Odontocete Sounds.\nPerth, Australia. https://doi.org/10.1007/978-3-031-77022-7_4.\n\n\nGillespie, D., D. K. Mellinger, J. Gordon, et al. 2008. PAMGUARD:\nSemiautomated, Open Source Software for Real- Time Acoustic Detection\nand Localisation of Cetaceans. Curran Associates. https://research-portal.st-andrews.ac.uk/en/publications/pamguard-semiautomated-open-source-software-for-real-time-acousti/.\n\n\nOswald, J. N., and M Oswald. 2013. ROCCA (Real-Time Odontocete Call\nClassification Algorithm) User’s Manual. Norfolk, Virginia. https://manuals.plus/wp-content/sideloads/rocca-user-s-manual-optimized.pdf.\n\n\nRabiner, L., A. Rosenberg, and S Levinson. 1978. Considerations in\nDynamic Time Warping Algorithms for Discrete Word Recognition.\nMurray Hill, NJ, USA. https://ieeexplore.ieee.org/document/1163164/authors.\n\n\nSakoe, H., and S Chiba. 1978. Dynamic Programming Algorithm\nOptimization for Spoken Word Recognition. Nippon Electric Company\nLimited, Japan. https://ieeexplore.ieee.org/document/1163055/authors.",
     "crumbs": [
-      "Part III: Post Analysis",
+      "Part III: Post-analysis",
       "References"
     ]
   }
