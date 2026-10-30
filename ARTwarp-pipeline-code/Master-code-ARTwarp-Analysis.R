@@ -13,8 +13,7 @@ setwd("C:/Users/chris/OneDrive - University of St Andrews/PhD/Chapter-1-ARTwarp 
 #install.packages("writexl")
 library(R.matlab)
 library(tidyverse)
-library(writexl) # :) cora woz ere
-library(writecsv)
+library(writexl) 
 
 #################################################################################
 ################################################################################
@@ -45,7 +44,7 @@ write.csv(DATA_transposed, "Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv")
 ########## extract reference contours of first run 
 
 
-#Extract weight from NET
+#Extract weight from NET  
 str(MATLABoutput$NET)
 
 #Extract NET
@@ -71,7 +70,7 @@ write_csv(NET.weight, "ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv"
 
 df<-read.csv("ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv", header=TRUE) # load csv from previous step
 
-#lapply to make each coloumn into a vector
+#lapply to make each column into a vector
 
 vector_list <- lapply(df, as.vector)
 
