@@ -280,13 +280,69 @@ window.Quarto = {
     
   </div>
   
+<div>
+  <div class="abstract">
+    <div class="block-title">Overview</div>
+    Little summary of what is included in this guide page.
+  </div>
+</div>
 
 
 </header>
 
 
 <p><img src="images/PAMGuard/PAMGuard_icon_fullname.png" class="img-fluid"></p>
-<p>PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution <span class="citation" data-cites="Gillespieetal2008">(<a href="references.html#ref-Gillespieetal2008" role="doc-biblioref">Gillespie et al. 2008</a>)</span>. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species <span class="citation" data-cites="JOswaldOswald2013">(<a href="references.html#ref-JOswaldOswald2013" role="doc-biblioref">Oswald and Oswald 2013</a>)</span>.</p>
+<p>PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution <span class="citation" data-cites="Gillespieetal2008">(<a href="references.html#ref-Gillespieetal2008" role="doc-biblioref">Gillespie et al. 2008</a>)</span>. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species <span class="citation" data-cites="JOswaldOswald2013">(<a href="references.html#ref-JOswaldOswald2013" role="doc-biblioref">Oswald and Oswald 2013</a>)</span>.</p>
+<p>In the Dolphin Acoustics VIP, we use the ROCCA module in PAMGuard to trace whistle selections as contours, and to measure statistics about them. We will take the audio selections created in Raven, upload them to PAMGuard, and configure ROCCA to generate contour files.</p>
+<div class="cell" data-fig-height="1.5" data-fig-width="6" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<svg width="576" height="144" viewbox="0.00 0.00 412.63 50.60" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 46.6)">
+<title>D</title>
+<polygon fill="white" stroke="transparent" points="-4,4 -4,-46.6 408.63,-46.6 408.63,4 -4,4"></polygon>
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<polygon fill="none" stroke="black" points="0,-0.5 0,-42.1 113.2,-42.1 113.2,-0.5 0,-0.5"></polygon>
+<text text-anchor="middle" x="56.6" y="-25.5" font-family="Times,serif" font-size="14.00">whistle selection </text>
+<text text-anchor="middle" x="56.6" y="-8.7" font-family="Times,serif" font-size="14.00"> .wav</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<polygon fill="none" stroke="black" points="149.2,-0.5 149.2,-42.1 262.43,-42.1 262.43,-0.5 149.2,-0.5"></polygon>
+<text text-anchor="middle" x="205.81" y="-25.5" font-family="Times,serif" font-size="14.00">ROCCA module </text>
+<text text-anchor="middle" x="205.81" y="-8.7" font-family="Times,serif" font-size="14.00"> in PAMGuard</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A-&gt;B</title>
+<path fill="none" stroke="black" d="M113.26,-21.3C121.68,-21.3 130.44,-21.3 139.06,-21.3"></path>
+<polygon fill="black" stroke="black" points="139.08,-24.8 149.08,-21.3 139.08,-17.8 139.08,-24.8"></polygon>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<polygon fill="none" stroke="black" points="298.43,-0.5 298.43,-42.1 404.63,-42.1 404.63,-0.5 298.43,-0.5"></polygon>
+<text text-anchor="middle" x="351.53" y="-25.5" font-family="Times,serif" font-size="14.00">whistle contour </text>
+<text text-anchor="middle" x="351.53" y="-8.7" font-family="Times,serif" font-size="14.00"> .csv</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B-&gt;C</title>
+<path fill="none" stroke="black" d="M262.79,-21.3C271.08,-21.3 279.67,-21.3 288.09,-21.3"></path>
+<polygon fill="black" stroke="black" points="288.23,-24.8 298.23,-21.3 288.23,-17.8 288.23,-24.8"></polygon>
+</g>
+</g>
+</svg>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <section id="installation-and-first-opening" class="level2" data-number="3.1">
 <h2 data-number="3.1" class="anchored" data-anchor-id="installation-and-first-opening"><span class="header-section-number">3.1</span> Installation and First Opening</h2>
 <p>Download PAMGuard version 2.02.17 (Windows laptops) or PAMGuard version 2.02.15 (Mac) from the PAMGuard website. Download the ROCCA_Tutorial.psf and the TropPac.model from the VIP Dolphin Acoustics Moodle page.</p>

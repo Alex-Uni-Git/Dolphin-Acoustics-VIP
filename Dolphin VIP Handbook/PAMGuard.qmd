@@ -1,10 +1,28 @@
 ---
 title: "PAMGuard"
+abstract-title: Overview
+abstract: Little summary of what is included in this guide page.
 ---
 
 ![](images/PAMGuard/PAMGuard_icon_fullname.png)
 
-PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution [@Gillespieetal2008]. In this project we use PAMGuard to trace contours and measure whistles. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species [@JOswaldOswald2013].
+PAMGuard is an open-source program designed for passive acoustic monitoring and is free to download. This software is used for acoustic detection, localization and classification of sounds produced by marine mammals. It has been used for research on marine mammal vocalizations as well as their abundance and distribution [@Gillespieetal2008]. The PAMGuard module ROCCA is used to extract and measure whistles contours, as well as to classify whistles to species [@JOswaldOswald2013].
+
+In the Dolphin Acoustics VIP, we use the ROCCA module in PAMGuard to trace whistle selections as contours, and to measure statistics about them. We will take the audio selections created in Raven, upload them to PAMGuard, and configure ROCCA to generate contour files.
+
+```{dot}
+//| fig-height: 1.5
+//| fig-width: 6
+digraph D {
+  rankdir="LR"
+  A [shape=record  label="whistle selection \n .wav"]
+  B [shape=record  label = "ROCCA module \n in PAMGuard"]
+  C [shape=record label = "whistle contour \n .csv"]
+  
+  A -> B -> C
+}
+```
+
 
 ## Installation and First Opening
 
