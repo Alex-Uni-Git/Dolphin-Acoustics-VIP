@@ -6,15 +6,15 @@ book:
   author: ""
   date: "24/09/2026"
   chapters:
-    - index.qmd
-    #- intro.qmd
+    - index.qmd # motivation
     #- summary.qmd
     - part: "Part I: Data Collection & Pre-processing"
       chapters:
       - OCEAN.qmd
       - Raven.qmd
       - PAMGuard.qmd
-      - ROCCA.qmd
+      #- ROCCA.qmd (being merged into PAMGuard)
+      #- AutomatedTracing
     - part: "Part II: Analysis"
       chapters:
       - ARTwarp.qmd

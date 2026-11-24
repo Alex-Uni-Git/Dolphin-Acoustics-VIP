@@ -127,7 +127,7 @@ Click this and the spectrogram will load.
 
 ![Measureable Whistle](images/PAMGuard/MeasureableWhistle.png)
 
-![Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.](images/PAMGuard/UnmeasurableWhistle.png){width="50%"}
+![Unmeasureable Whistle: This is an unclear whistle because one cannot be certain if the whistle at the beginning is connected to the second half as it looks as if there could be a connection, but it is very faint. In addition, the start point of this whistle is not clear, therefore I would not measure this whistle.](images/PAMGuard/UnmeasurableWhistle.png)
 
 10. If the whistle is determined to be measurable click “Select Contour Start” and click on the spectrogram where the whistle begins. The “Select Contour End” will automatically light up and click on the spectrogram where the whistle ends. Now a tracing will appear and as this is automated it will likely not be a good match to the whistle contour, never save this tracing.
 
