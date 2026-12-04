@@ -601,4 +601,4 @@ ggplot(Facet_Plot_Data, aes(x = time, y = frequency, group = interaction(type, c
 
 
 
-Alex! Write/find intro to discovery curves Finish putting in code Add credits
+This code was written edited and compiled by Rosie Day (crdd), Emily McCloskey (egm25), Amelia Goetz(ag410) and TJ (tgj1).
