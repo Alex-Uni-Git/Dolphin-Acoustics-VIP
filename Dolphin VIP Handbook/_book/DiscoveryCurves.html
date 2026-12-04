@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>6&nbsp; Discovery Curves – Dolphin VIP Handbook</title>
+<title>5&nbsp; Discovery Curves – Dolphin VIP Handbook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -142,7 +142,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./DiscoveryCurves.html">Part III: Post-analysis</a></li><li class="breadcrumb-item"><a href="./DiscoveryCurves.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./DiscoveryCurves.html">Part III: Post-analysis</a></li><li class="breadcrumb-item"><a href="./DiscoveryCurves.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Discovery Curves</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -200,12 +200,6 @@ div.csl-indent {
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">PAMGuard</span></span></a>
   </div>
 </li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./ROCCA.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Real-time Odontocete Call Classification Algorithm (ROCCA)</span></span></a>
-  </div>
-</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -220,7 +214,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./ARTwarp.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">ARTwarp</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">ARTwarp</span></span></a>
   </div>
 </li>
       </ul>
@@ -237,7 +231,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./DiscoveryCurves.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Discovery Curves</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -258,24 +252,24 @@ div.csl-indent {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#setting-up-in-r" id="toc-setting-up-in-r" class="nav-link active" data-scroll-target="#setting-up-in-r"><span class="header-section-number">6.1</span> Setting Up in R</a></li>
-  <li><a href="#saving-data-results-from-run-1" id="toc-saving-data-results-from-run-1" class="nav-link" data-scroll-target="#saving-data-results-from-run-1"><span class="header-section-number">6.2</span> Saving DATA results From Run 1</a></li>
-  <li><a href="#extracting-the-reference-contours-of-first-run" id="toc-extracting-the-reference-contours-of-first-run" class="nav-link" data-scroll-target="#extracting-the-reference-contours-of-first-run"><span class="header-section-number">6.3</span> Extracting the Reference Contours of First Run</a></li>
-  <li><a href="#splitting-this-into-single-csv-for-each-reference-contour" id="toc-splitting-this-into-single-csv-for-each-reference-contour" class="nav-link" data-scroll-target="#splitting-this-into-single-csv-for-each-reference-contour"><span class="header-section-number">6.4</span> Splitting this into Single csv for Each Reference Contour</a></li>
-  <li><a href="#returning-to-matlab" id="toc-returning-to-matlab" class="nav-link" data-scroll-target="#returning-to-matlab"><span class="header-section-number">6.5</span> Returning to Matlab</a></li>
-  <li><a href="#nd-artwarp-run" id="toc-nd-artwarp-run" class="nav-link" data-scroll-target="#nd-artwarp-run"><span class="header-section-number">6.6</span> 2nd ARTwarp Run</a></li>
-  <li><a href="#matching-the-1st-run-to-2nd-run" id="toc-matching-the-1st-run-to-2nd-run" class="nav-link" data-scroll-target="#matching-the-1st-run-to-2nd-run"><span class="header-section-number">6.7</span> Matching the 1st Run to 2nd Run</a></li>
-  <li><a href="#contructing-discovery-curves" id="toc-contructing-discovery-curves" class="nav-link" data-scroll-target="#contructing-discovery-curves"><span class="header-section-number">6.8</span> Contructing Discovery Curves</a></li>
-  <li><a href="#discovery-curves-in-r" id="toc-discovery-curves-in-r" class="nav-link" data-scroll-target="#discovery-curves-in-r"><span class="header-section-number">7</span> Discovery Curves in R:</a></li>
+  <li><a href="#setting-up-in-r" id="toc-setting-up-in-r" class="nav-link active" data-scroll-target="#setting-up-in-r"><span class="header-section-number">5.1</span> Setting Up in R</a></li>
+  <li><a href="#saving-data-results-from-run-1" id="toc-saving-data-results-from-run-1" class="nav-link" data-scroll-target="#saving-data-results-from-run-1"><span class="header-section-number">5.2</span> Saving DATA results From Run 1</a></li>
+  <li><a href="#extracting-the-reference-contours-of-first-run" id="toc-extracting-the-reference-contours-of-first-run" class="nav-link" data-scroll-target="#extracting-the-reference-contours-of-first-run"><span class="header-section-number">5.3</span> Extracting the Reference Contours of First Run</a></li>
+  <li><a href="#splitting-this-into-single-csv-for-each-reference-contour" id="toc-splitting-this-into-single-csv-for-each-reference-contour" class="nav-link" data-scroll-target="#splitting-this-into-single-csv-for-each-reference-contour"><span class="header-section-number">5.4</span> Splitting this into Single csv for Each Reference Contour</a></li>
+  <li><a href="#returning-to-matlab" id="toc-returning-to-matlab" class="nav-link" data-scroll-target="#returning-to-matlab"><span class="header-section-number">5.5</span> Returning to Matlab</a></li>
+  <li><a href="#nd-artwarp-run" id="toc-nd-artwarp-run" class="nav-link" data-scroll-target="#nd-artwarp-run"><span class="header-section-number">5.6</span> 2nd ARTwarp Run</a></li>
+  <li><a href="#matching-the-1st-run-to-2nd-run" id="toc-matching-the-1st-run-to-2nd-run" class="nav-link" data-scroll-target="#matching-the-1st-run-to-2nd-run"><span class="header-section-number">5.7</span> Matching the 1st Run to 2nd Run</a></li>
+  <li><a href="#contructing-discovery-curves" id="toc-contructing-discovery-curves" class="nav-link" data-scroll-target="#contructing-discovery-curves"><span class="header-section-number">5.8</span> Contructing Discovery Curves</a></li>
+  <li><a href="#discovery-curves-in-r" id="toc-discovery-curves-in-r" class="nav-link" data-scroll-target="#discovery-curves-in-r"><span class="header-section-number">6</span> Discovery Curves in R:</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./DiscoveryCurves.html">Part III: Post-analysis</a></li><li class="breadcrumb-item"><a href="./DiscoveryCurves.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./DiscoveryCurves.html">Part III: Post-analysis</a></li><li class="breadcrumb-item"><a href="./DiscoveryCurves.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Discovery Curves</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Discovery Curves</span></h1>
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Discovery Curves</span></h1>
 </div>
 
 
@@ -294,8 +288,8 @@ div.csl-indent {
 
 <p><img src="images/Curves2026.jpg" class="img-fluid" style="width:50.0%"></p>
 <p>A discovery curve is a graph recording the cumulative number of categories within a particular environment. They are commonly used in ecology to model the number of species discovered in an environment <span class="citation" data-cites="ChaoShen2004">(<a href="references.html#ref-ChaoShen2004" role="doc-biblioref">Chao and Shen 2004</a>)</span>. In this project we are using discovery curves to record the number of unique whistle categories defined by the number of whistles analysed.</p>
-<section id="setting-up-in-r" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="setting-up-in-r"><span class="header-section-number">6.1</span> Setting Up in R</h2>
+<section id="setting-up-in-r" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="setting-up-in-r"><span class="header-section-number">5.1</span> Setting Up in R</h2>
 <p>First we want to sure we have all the necessary packages installed in the console. To run this code we need the following packages: R.matlab, tidyverse, writexl, writecsv.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># This only needs to be done once</span></span>
@@ -315,8 +309,8 @@ div.csl-indent {
 <span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">setwd</span>(<span class="st">"C:/Users/Example/Documents/ARTwarp/artwarp-stable-1"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="saving-data-results-from-run-1" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="saving-data-results-from-run-1"><span class="header-section-number">6.2</span> Saving DATA results From Run 1</h2>
+<section id="saving-data-results-from-run-1" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="saving-data-results-from-run-1"><span class="header-section-number">5.2</span> Saving DATA results From Run 1</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Read table</span></span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>MATLABoutput <span class="ot">&lt;-</span> <span class="fu">readMat</span>(<span class="st">"ARTwarp95FINAL-DTW3-1800-contours.mat"</span>)</span>
@@ -340,8 +334,8 @@ div.csl-indent {
 <span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(DATA_transposed, <span class="st">"Run1-ARTwarp95FINAL-DTW3-1800-contours-RESULTS.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="extracting-the-reference-contours-of-first-run" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="extracting-the-reference-contours-of-first-run"><span class="header-section-number">6.3</span> Extracting the Reference Contours of First Run</h2>
+<section id="extracting-the-reference-contours-of-first-run" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="extracting-the-reference-contours-of-first-run"><span class="header-section-number">5.3</span> Extracting the Reference Contours of First Run</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Extract weight from NET</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">str</span>(MATLABoutput<span class="sc">$</span>NET)</span>
@@ -364,8 +358,8 @@ div.csl-indent {
 <span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(NET.weight, <span class="st">"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="splitting-this-into-single-csv-for-each-reference-contour" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="splitting-this-into-single-csv-for-each-reference-contour"><span class="header-section-number">6.4</span> Splitting this into Single csv for Each Reference Contour</h2>
+<section id="splitting-this-into-single-csv-for-each-reference-contour" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="splitting-this-into-single-csv-for-each-reference-contour"><span class="header-section-number">5.4</span> Splitting this into Single csv for Each Reference Contour</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>df<span class="ot">&lt;-</span><span class="fu">read.csv</span>(<span class="st">"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS.csv"</span>, <span class="at">header=</span><span class="cn">TRUE</span>) <span class="co"># load csv from previous step</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
@@ -393,8 +387,8 @@ div.csl-indent {
 <span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="returning-to-matlab" class="level2" data-number="6.5">
-<h2 data-number="6.5" class="anchored" data-anchor-id="returning-to-matlab"><span class="header-section-number">6.5</span> Returning to Matlab</h2>
+<section id="returning-to-matlab" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="returning-to-matlab"><span class="header-section-number">5.5</span> Returning to Matlab</h2>
 <p>At this point go back to MATLAB and navigate to code_to_extract_loaded_contours and open it. In line 3 within data=load(…) write the file you are processing results for. Save and then press run.</p>
 <p>Open the files ‘contourMatrix’ and ‘categoryLabels’ and save them to artwarp-stable-1 as .mat files.</p>
 <p>Go back to R!</p>
@@ -417,8 +411,8 @@ div.csl-indent {
 <span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(contourMatrix, <span class="st">"ARTwarp95FINAL-DTW3-1800-contours-REFERENCE-CONTOURS-INPUT-CONTOURS.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="nd-artwarp-run" class="level2" data-number="6.6">
-<h2 data-number="6.6" class="anchored" data-anchor-id="nd-artwarp-run"><span class="header-section-number">6.6</span> 2nd ARTwarp Run</h2>
+<section id="nd-artwarp-run" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="nd-artwarp-run"><span class="header-section-number">5.6</span> 2nd ARTwarp Run</h2>
 <p>RUN THE REFERENCE CONTOURS IN ARTWARP AND DO THE NEXT PART WITH THOSE RESULTS</p>
 <p>Saving the results from run 2</p>
 <div class="cell">
@@ -447,8 +441,8 @@ div.csl-indent {
 <span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(DATA_transposed, <span class="st">"Run2-1800-Sarasota-VP95-DTW3-ref-contours-all-ARTwarp95-DTW2-FINAL-RESULTS.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="matching-the-1st-run-to-2nd-run" class="level2" data-number="6.7">
-<h2 data-number="6.7" class="anchored" data-anchor-id="matching-the-1st-run-to-2nd-run"><span class="header-section-number">6.7</span> Matching the 1st Run to 2nd Run</h2>
+<section id="matching-the-1st-run-to-2nd-run" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="matching-the-1st-run-to-2nd-run"><span class="header-section-number">5.7</span> Matching the 1st Run to 2nd Run</h2>
 <p>Code to match the second run to the 1st run</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Next, all files necessary for the analysis are loaded into R.</span></span>
@@ -555,8 +549,8 @@ div.csl-indent {
 <span id="cb10-41"><a href="#cb10-41" aria-hidden="true" tabindex="-1"></a><span class="fu">write_csv</span>(NET.weight, <span class="st">"Sarasota-vp95-DTW3-vp95-dtw2-1800-contours-REFERENCE-CONTOURS.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="contructing-discovery-curves" class="level2" data-number="6.8">
-<h2 data-number="6.8" class="anchored" data-anchor-id="contructing-discovery-curves"><span class="header-section-number">6.8</span> Contructing Discovery Curves</h2>
+<section id="contructing-discovery-curves" class="level2" data-number="5.8">
+<h2 data-number="5.8" class="anchored" data-anchor-id="contructing-discovery-curves"><span class="header-section-number">5.8</span> Contructing Discovery Curves</h2>
 <p>Make dataframe for discovery curve to make discovery curve in matlab</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>DATA_DC <span class="ot">&lt;-</span> <span class="fu">tibble</span>(</span>
@@ -579,8 +573,8 @@ div.csl-indent {
 <span id="cb11-18"><a href="#cb11-18" aria-hidden="true" tabindex="-1"></a><span class="fu">write_xlsx</span>(DATA_DC, <span class="st">"sarasora-VP95-DTW3-VP95-DTW2-ARTwarp-run-DC.xlsx"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="discovery-curves-in-r" class="level1" data-number="7">
-<h1 data-number="7"><span class="header-section-number">7</span> Discovery Curves in R:</h1>
+<section id="discovery-curves-in-r" class="level1" data-number="6">
+<h1 data-number="6"><span class="header-section-number">6</span> Discovery Curves in R:</h1>
 <p>Script by Tom Jenks 28/1/2026</p>
 <p>Can run with any type of discovery curve data really. It assumes you have a data structure that has the following columns: name | category | match | ref_run_cat</p>
 <p>name = file name category = the category the whistle was placed in after the first ARTwarp run match = the % match that was used to place the whistle in that category ref_run_cat = the category the whistle was placed in in the second ARTwarp run</p>
@@ -1552,7 +1546,7 @@ Chao, A., and TJ Shen. 2004. <em>Nonparametric Prediction in Species Sampling</e
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="./ARTwarp.html" class="pagination-link" aria-label="ARTwarp">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">ARTwarp</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">ARTwarp</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
