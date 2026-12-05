@@ -3,8 +3,6 @@ project:
 
 book:
   title: "Dolphin VIP Handbook"
-  author: ""
-  date: "24/09/2026"
   chapters:
     - index.qmd # motivation
     #- summary.qmd

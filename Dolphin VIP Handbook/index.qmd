@@ -1,8 +1,16 @@
-# Motivation {.unnumbered}
+# Welcome to the VIP Handbook {.unnumbered}
 
-This is a Quarto book.
+This is a compilation of many different documents explaining how different areas of the VIP work and the different software and code used.
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
+This is a beta version of the handbook that will be developed and improved in the coming semesters so please give feedback and get in contact if there are any errors!
+
+```{r}
+#| eval: false
+
+# This is an R code chunk that can be copied into RStudio!
+print("Dolphins are awesome!")
+
+```
 
 ```{r}
 #| label: load-packages

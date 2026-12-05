@@ -4,9 +4,9 @@
     "href": "index.html",
     "title": "Dolphin VIP Handbook",
     "section": "",
-    "text": "Motivation\nThis is a Quarto book.\nTo learn more about Quarto books visit https://quarto.org/docs/books.",
+    "text": "Welcome to the VIP Handbook\nThis is a compilation of many different documents explaining how different areas of the VIP work and the different software and code used.\nThis is a beta version of the handbook that will be developed and improved in the coming semesters so please give feedback and get in contact if there are any errors!\n\n# This is an R code chunk that can be copied into RStudio!\nprint(\"Dolphins are awesome!\")",
     "crumbs": [
-      "Motivation"
+      "Welcome to the VIP Handbook"
     ]
   },
   {
