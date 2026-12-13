@@ -1,0 +1,110 @@
+---
+title: Your Title Here
+author: You!
+abstract-title: Summary
+abstract: A summary of what is explained in this page, so a reader knows what they are getting into!
+categories:
+  - Key skills
+  - Key software
+  - e.x. OCEAN
+  - R code
+format: html
+#image: an image for pdf version if wanted 
+---
+
+```{r}
+#| echo: false
+library(webexercises)
+```
+
+
+*You can put in advise or a warning to begin. E.x. Before this page you should read [what you want the text to say](page_qmd_name.qmd).*
+
+
+# Example of Formatting {.unnumbered}
+
+Quarto allows you to make lots of different ways of displaying/interacting with the contents of your document. Here is how to make some elements that may make the handbook more intuitive to read.
+
+
+::: callout-note
+## Callout Note
+
+This is a  **callout note** that puts the contained text in a coloured box.
+Its more visually interesting and can draw attention to important bits!
+:::
+
+
+
+::: {.callout-note appearance="simple"}
+## Simple Version
+
+This is a callout note with appearance="simple". It can be better for longer chunks of text or texts with equations in.
+:::
+
+
+::: callout-tip
+This is a tip! You may want to do what these suggest.
+:::
+
+
+::: callout-important
+This is a caution! You may want to be careful about things mentioned here.
+:::
+
+::: callout-warning
+This is a warning! Don't say I didn't warn you!
+:::
+
+::: callout-warning
+This is a caution! Beware what these say.
+:::
+
+
+::: {.callout-note collapse="true"}
+## Expand To Learn About Collapse
+
+This callout can be expanded and collapsed. You can use `collapse="true"` to collapse it by default or `collapse="false"` to make a collapsible callout that is expanded by default.
+
+You can make these from all types of callout notes, not just the basic type.
+:::
+
+
+::: {.panel-tabset}
+
+## Windows
+
+Tabs are fun!
+
+Some software have slightly different installations for Mac, Windows, etc. But this could be used for any process that has multiple similar versions.
+
+## Mac
+
+Huh. Why do you need to know this? Using a Mac computer? I judge.
+
+:::
+
+
+:::: {.content-visible when-format="html"}
+::: {.webex-check .webex-box data-topic="ITST1"}
+This is a quiz you can interact with! 
+
+1.  Are the following statements true or false?
+
+<!-- -->
+
+(a) You can make TRUE/FALSE questions using r torf().
+    `r torf(TRUE)`
+
+(b) This is quite a nice feature `r torf(TRUE)`
+
+
+<!-- -->
+
+2.  You can specify a typed answer using r fitb("answer") (type: yes!) `r fitb("yes!")`
+
+You need to have library(webexercises) loaded for this to work.
+:::
+::::
+
+
+There are loads of cool options of how to format in Quarto. This guide has info about how to do pretty much everything: https://quarto.org/docs/guide/ 
