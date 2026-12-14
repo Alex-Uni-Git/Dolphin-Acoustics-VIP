@@ -1,9 +1,0 @@
-Aim: Create a package in R that removes the need to explicitly code common
-actions. Will install all necessary packages.
-
-Used libraries in code: R.matlab, tidyverse, writexl, writecsv, viridis, ggpubr
-
-Functions(?): take MATLAB output and convert to csv in correct form, extract
-reference contours of first run, make single csv for each contour, save data
-used to plot reference contours, match 2nd to 1st run, remove single whistle
-categories, create discovery curve from output.
